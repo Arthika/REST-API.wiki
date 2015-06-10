@@ -26,7 +26,7 @@ getOrder takes the following input parameters:
 * **interface**: 	*Optional*.	List of trading interfaces order changes will be streamed.	
 
 ### Output: getOrderResponse
-getOrderResponse objects are continuously streamed. They may consist of a list of order changes or a heartbeat followed by a timestamp.
+getOrderResponse objects are continuously streamed. They may consist of a list of order changes or a heartbeat, both  followed by a timestamp.
 
 **order**: Object that includes a list of orders with the following fields:
 	
