@@ -4,7 +4,7 @@
 * Once an order is accepted, it can be modified or cancelled by the trading strategy.
 * The result of executing an order is a 'trade'. Any trade object has much more properties than the original order sent by the strategy.
 
-###Input: getOrder
+###Input: setOrder | replaceOrderResponse | cancelOrderResponse
 getOrder takes the following input parameters:
 * **user**: 		*Required*.	Trader login name assigned by the backend administrator.
 * **password**: 	*Required*.	SHA256 digest of the trader password.
