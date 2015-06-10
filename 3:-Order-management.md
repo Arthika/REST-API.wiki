@@ -4,25 +4,6 @@
 * Once an order is accepted, it can be modified or cancelled by the trading strategy.
 * The result of executing an order is a 'trade'. Any trade object has much more properties than the original order sent by the strategy.
 
-###CURL Example
-```
-curl -i --data '{"setOrder":
-                  {"user":"login_name",
-                   "password":"2c70e12b7a0646f92279f427c7b38e7334d8e5389cff167a1dc30e73f826b683",
-                   "customer":1,
-                   "order":[
-                        {"security":"EUR_USD",
-                         "interface":"TI1",
-                         "quantity":100000,
-                         "side":"buy",
-                         "type":"limit",
-                         "price":1.11475,
-                         "expiration":0.0300000,
-                         "reserved":"test"}]
-                }' https://api.arthikatrading.com/poll/setOrder --header 'Content-Type: application/json'
-```
-
-
 ###Input: getOrder
 getOrder takes the following input parameters:
 * **user**: 		*Required*.	Trader login name assigned by the backend administrator.
