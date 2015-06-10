@@ -8,7 +8,6 @@
 * Cancelling pending orders will give more margin for trading.
 
 ###CURL Example
-
 ```
 curl -i --data '{"getOrder":
 {"user":"login_name",
@@ -47,4 +46,14 @@ getOrderResponse objects are continuously streamed. They may consist of a list o
 
 **timestamp**:		Epoch time of the orders or heartbeat. Decimals define the number of micro-seconds. Integer part represents the seconds from "epoch" time.
 
+###Output Example
+```
+{"getOrderResponse":{
+   "order":[ ... ],
+   "timestamp":"1430489371.836482"}}
+{"getOrderResponse":{
+   "heartbeat":[{"interface":"TI1"},{"interface":"TI2"}]
+   "timestamp":"1430489367.384523"}}
 
+... more JSON objects ...
+```
