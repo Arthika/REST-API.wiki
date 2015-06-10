@@ -29,7 +29,7 @@ getOrder takes the following input parameters:
 ### Output: getOrderResponse
 getOrderResponse objects are continuously streamed. They may consist of a list of order changes or a heartbeat followed by a timestamp.
 
-** order **: Object that includes a list of orders with the following fields:
+**order**: Object that includes a list of orders with the following fields:
 	
 * security:	Instrument name.
 * interface:	Trading intarface name where price has been reported.
@@ -41,9 +41,7 @@ getOrderResponse objects are continuously streamed. They may consist of a list o
 * providers:	Only available with FDB granularity. List with liquidity provider names associated to each quote.
 * depth:	Only available with FDB granularity. Liquidity/depth associated to eacg quote.
 
-**heartbeat**: 	Keep alive object which is sent when there is no change in orders during 500ms.
-
-It includes a list of all trading interfaces associated to the streaming with following fields:
+**heartbeat**: 	Keep alive object which is sent when there is no change in orders during 500ms. It includes a list of all trading interfaces associated to the streaming with following fields:
 
 * interface:	Trading interface from which price is being reported.
 
