@@ -26,11 +26,10 @@ getOrder takes the following input parameters:
 * **customer**: 	*Required*.	Customer code (an integer) assigned by Arthika Trading Solutions.
 * **interface**: 	*Optional*.	List of trading interfaces order changes will be streamed.	
 
-###Output: getOrderResponse
+### Output: getOrderResponse
+getOrderResponse objects are continuously streamed. They may consist of a list of order changes or a heartbeat followed by a timestamp.
 
-getOrderResponse objects are continuously streamed. It can include a list of order changes or a heartbeat followed by a timestamp.
-
-** order**: 			Object that includes a list of order with following fields:
+** order**: Object that includes a list of order with following fields:
 	
 * security:	Instrument name.
 * interface:	Trading intarface name where price has been reported.
