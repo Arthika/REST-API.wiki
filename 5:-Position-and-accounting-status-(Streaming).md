@@ -20,15 +20,13 @@ curl -i --data '{"getPosition":
 
 ### Input parameters: getOrder
 
-* **user**: 		Required.	Trader login name assigned by the backend administrator.
-* **password**: 	Required.	SHA256 digest of the trader password.
-* ***customer***: 	Required.	Customer code (an integer) assigned by Arthika Trading Solutions.
-* Non-required.	At some broker customizations this parameter is internally set by the server.
-* account: 	Optional.	List of accounts where detected accounting changes/events will be streamed.	
-* Default value: 	All enabled trading interfaces	
+* **user**: 	*Required.*	Trader login name assigned by the backend administrator.
+* **password**: *Required.*	SHA256 digest of the trader password.
+* **customer**: *Required.*	Customer code (an integer) assigned by Arthika Trading Solutions.
+* **account**: 	*Optional.*	List of accounts where detected accounting changes/events will be streamed.	
 
 ### Output parameters: getPositionResponse
-*getPositionResponse*: 	Response object which is continuously streamed. It can include a list of accounting changes/event or heartbeats. It also includes a timestamp.
+*getPositionResponse* is continuously streamed. It can include a list of accounting changes/event or heartbeats. It also includes a timestamp.
 
 * assetposition: 	Object that includes a list of open 'cash' positions with following fields:	
 * strategyid:	Strategy code of the strategy which has this opened position.
