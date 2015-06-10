@@ -29,7 +29,7 @@ getOrder takes the following input parameters:
 ### Output: getOrderResponse
 getOrderResponse objects are continuously streamed. They may consist of a list of order changes or a heartbeat followed by a timestamp.
 
-** order**: Object that includes a list of order with following fields:
+** order **: Object that includes a list of orders with the following fields:
 	
 * security:	Instrument name.
 * interface:	Trading intarface name where price has been reported.
