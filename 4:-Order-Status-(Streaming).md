@@ -28,30 +28,22 @@ getOrder takes the following input parameters:
 
 ###Output: getOrderResponse
 
-getOrderResponse objects are continuously streamed. It can include a list of order changes or a heartbeat.
-It also include a timestamp.
+getOrderResponse objects are continuously streamed. It can include a list of order changes or a heartbeat followed by a timestamp.
 
-order: 			Object that includes a list of order with following fields:
-	•	
-	•	security:	Instrument name.
-	•	interface:	Trading intarface name where price has been reported.
-	•	price:		Price or "level" of the instrument.
-	•	pips:		Number of decimals that defines the "pips" of the price.
-	•	liquidity:	Total depth for this level.
-	•	side:		"ask" or "bid".
-	•	quotes:	Only available with FDB granularity.
-Number of orders/quotes detected at this level.
-	•	providers:	Only available with FDB granularity.
-	•	List with liquidity provider names associated to each quote.
-	•	depth:		Only available with FDB granularity.
-	•	Liquidity/depth associated to eacg quote.
-	•	
-heartbeat: 		Keep alive object which is sent when there is no change in orders during 500ms.
+** order**: 			Object that includes a list of order with following fields:	
+* security:	Instrument name.
+* interface:	Trading intarface name where price has been reported.
+* price:		Price or "level" of the instrument.
+* pips:		Number of decimals that defines the "pips" of the price.
+* liquidity:	Total depth for this level.
+* side:		"ask" or "bid".
+* quotes:	Only available with FDB granularity. Number of orders/quotes detected at this level.
+* providers:	Only available with FDB granularity. List with liquidity provider names associated to each quote.
+* depth:	Only available with FDB granularity. Liquidity/depth associated to eacg quote.
+**heartbeat**: 	Keep alive object which is sent when there is no change in orders during 500ms.
 It includes a list of all trading interfaces associated to the streaming with following fields:
 
-	•	interface:	Trading intarface name where price is being reported.
-
-	•	timestamp:		Epoch time of the orders or heartbeat.
-	•	Decimals define the number of micro-seconds. Integer part represents the seconds from "epoch" time.
+* interface:	Trading intarface name where price is being reported.
+	•	timestamp:		Epoch time of the orders or heartbeat. Decimals define the number of micro-seconds. Integer part represents the seconds from "epoch" time.
 
 
