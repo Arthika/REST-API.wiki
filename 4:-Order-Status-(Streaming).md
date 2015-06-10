@@ -19,7 +19,48 @@ curl -i --data '{"getOrder":
 ```
 
 
-###Input:
-getOrder
+###Input: getOrder
+getOrder takes the following input parameters:
+
+
+	•	user: 		Required.	Trader login name assigned by the backend administrator.
+	•	password: 	Required.	SHA256 digest of the trader password.
+	•	customer: 	Required.	Customer code (an integer) assigned by Arthika Trading Solutions.
+	•	
+	•	Non-required.	At some broker customizations this parameter is internally set by the server.
+	•	
+	•	interface: 	Optional.	List of trading interfaces order changes will be streamed.
+	•	
+	•	Default value: 	All enabled trading interfaces
+	•	
+
 ###Output:
 getOrderResponse
+
+getOrderResponse: 		Response object which is continuously streamed. It can include a list of order changes or a heartbeat.
+It also include a timestamp.
+
+order: 			Object that includes a list of order with following fields:
+	•	
+	•	security:	Instrument name.
+	•	interface:	Trading intarface name where price has been reported.
+	•	price:		Price or "level" of the instrument.
+	•	pips:		Number of decimals that defines the "pips" of the price.
+	•	liquidity:	Total depth for this level.
+	•	side:		"ask" or "bid".
+	•	quotes:	Only available with FDB granularity.
+Number of orders/quotes detected at this level.
+	•	providers:	Only available with FDB granularity.
+	•	List with liquidity provider names associated to each quote.
+	•	depth:		Only available with FDB granularity.
+	•	Liquidity/depth associated to eacg quote.
+	•	
+heartbeat: 		Keep alive object which is sent when there is no change in orders during 500ms.
+It includes a list of all trading interfaces associated to the streaming with following fields:
+
+	•	interface:	Trading intarface name where price is being reported.
+
+	•	timestamp:		Epoch time of the orders or heartbeat.
+	•	Decimals define the number of micro-seconds. Integer part represents the seconds from "epoch" time.
+
+
