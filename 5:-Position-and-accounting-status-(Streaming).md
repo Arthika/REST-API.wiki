@@ -28,27 +28,27 @@ curl -i --data '{"getPosition":
 ### Output parameters: getPositionResponse
 *getPositionResponse* is continuously streamed. It can include a list of accounting changes/event or heartbeats. It also includes a timestamp.
 
-* assetposition: 	Object that includes a list of open 'cash' positions with following fields:	
-* strategyid:	Strategy code of the strategy which has this opened position.
-* epoolid:	Equity pool code of the pool where the position is opened. Any trading strategy always operates inside a pool.
-* accountid:	Account code of the prime broker account where position is opened.
-* assetid:	Asset code of the asset with the opened 'cash' position.
-* amount:	Total amount of the opened position.
-* equity:		M2M of the position.
-* totalexposure:Total position amount considering all security positions based on this asset.
-* freemargin:	Available margin for trading (available equity).	
-* securityposition: 	Object that includes a list of open 'swap' positions with following fields:	
-* strategyid:	Strategy code of the strategy which has this opened position.
-* epoolid:	Equity pool code of the pool where the position is opened. Any trading strategy always operates inside a pool.
-* accountid:	Account code of the prime broker account where position is opened.
-* securityid:	Security code of the security with the opened 'swap' position.
-* amount:	Total amount of the opened position.
-* side:		Side of the position ("ask" or "bid").
-* price:		Closed price of the position.
-* pips:		Number of decimals that defines the "pips" of the price.
-* equity:		M2M of the position.
-* freemargin:	Available margin for trading (available equity).	
-* heartbeat: 		Keep alive object which is sent when there is no change in orders during 50ms.
+* **assetposition**: 	Object that includes a list of open 'cash' positions with following fields:	
+* **strategyid**:	Strategy code of the strategy which has this opened position.
+* **epoolid**:	Equity pool code of the pool where the position is opened. Any trading strategy always operates inside a pool.
+* **accountid**:	Account code of the prime broker account where position is opened.
+* **assetid**:	Asset code of the asset with the opened 'cash' position.
+* **amount**:	Total amount of the opened position.
+* **equity**:		M2M of the position.
+* **totalexposure**:Total position amount considering all security positions based on this asset.
+* **freemargin**:	Available margin for trading (available equity).	
+* **securityposition**: 	Object that includes a list of open 'swap' positions with following fields:	
+* **strategyid**:	Strategy code of the strategy which has this opened position.
+* **epoolid**:	Equity pool code of the pool where the position is opened. Any trading strategy always operates inside a pool.
+* **accountid:	Account code of the prime broker account where position is opened.
+* **securityid:	Security code of the security with the opened 'swap' position.
+* **amount**:	Total amount of the opened position.
+* **side**:		Side of the position ("ask" or "bid").
+* **price**:		Closed price of the position.
+* **pips**:		Number of decimals that defines the "pips" of the price.
+* **equity**:		M2M of the position.
+* **freemargin**:	Available margin for trading (available equity).	
+* **heartbeat**: 	Keep alive object which is sent when there is no change in orders during 50ms.
 It includes a list of all accounts associated to the streaming with following fields:
 
 	•	account:	Account code list where accounting events/changes are being reported.
