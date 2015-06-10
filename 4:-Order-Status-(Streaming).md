@@ -21,23 +21,14 @@ curl -i --data '{"getOrder":
 
 ###Input: getOrder
 getOrder takes the following input parameters:
+* **user**: 		*Required*.	Trader login name assigned by the backend administrator.
+* **password**: 	*Required*.	SHA256 digest of the trader password.
+* **customer**: 	*Required*.	Customer code (an integer) assigned by Arthika Trading Solutions.
+* **interface**: 	*Optional*.	List of trading interfaces order changes will be streamed.	
 
+###Output: getOrderResponse
 
-	•	user: 		Required.	Trader login name assigned by the backend administrator.
-	•	password: 	Required.	SHA256 digest of the trader password.
-	•	customer: 	Required.	Customer code (an integer) assigned by Arthika Trading Solutions.
-	•	
-	•	Non-required.	At some broker customizations this parameter is internally set by the server.
-	•	
-	•	interface: 	Optional.	List of trading interfaces order changes will be streamed.
-	•	
-	•	Default value: 	All enabled trading interfaces
-	•	
-
-###Output:
-getOrderResponse
-
-getOrderResponse: 		Response object which is continuously streamed. It can include a list of order changes or a heartbeat.
+getOrderResponse objects are continuously streamed. It can include a list of order changes or a heartbeat.
 It also include a timestamp.
 
 order: 			Object that includes a list of order with following fields:
