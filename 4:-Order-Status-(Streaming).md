@@ -8,6 +8,7 @@
 * Cancelling pending orders will give more margin for trading.
 
 ###CURL Example
+
 ```curl -i --data '{"getOrder":
 {"user":"login_name",
  "password":"2c70e12b7a0646f92279f427c7b38e7334d8e5389cff167a1dc30e73f826b683",
