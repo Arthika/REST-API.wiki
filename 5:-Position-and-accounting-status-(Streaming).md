@@ -20,9 +20,9 @@ curl -i --data '{"getPosition":
 
 ### Input parameters: getOrder
 
-* user: 		Required.	Trader login name assigned by the backend administrator.
-* password: 	Required.	SHA256 digest of the trader password.
-* customer: 	Required.	Customer code (an integer) assigned by Arthika Trading Solutions.
+* **user**: 		Required.	Trader login name assigned by the backend administrator.
+* **password**: 	Required.	SHA256 digest of the trader password.
+* ***customer***: 	Required.	Customer code (an integer) assigned by Arthika Trading Solutions.
 * Non-required.	At some broker customizations this parameter is internally set by the server.
 * account: 	Optional.	List of accounts where detected accounting changes/events will be streamed.	
 * Default value: 	All enabled trading interfaces	
