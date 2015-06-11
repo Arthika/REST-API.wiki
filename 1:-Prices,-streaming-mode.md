@@ -9,14 +9,14 @@ If a trading interface is configured in 'top of book' subscription mode, receive
 
 ###Input: GetPrice
 GetPrice takes the following input parameters:
-* user: 	Required.	Trader login name assigned by the backend administrator.
-* password: 	Required.	SHA256 digest of the trader password.
-* customer: 	Required:	Customer code (an integer) assigned by Arthika Trading Solutions.
+* **user**: 	Required.	Trader login name assigned by the backend administrator.
+* **password**: 	Required.	SHA256 digest of the trader password.
+* **customer**: 	Required:	Customer code (an integer) assigned by Arthika Trading Solutions.
  	 	Non-required:	At some broker customizations this parameter is internally set by the server.
-* security: 	Required.	List of securities/instruments whose prices will be streamed.
-* interface: 	Optional.	List of trading interfaces whose prices will be streamed.	
+* **security**: 	Required.	List of securities/instruments whose prices will be streamed.
+* **interface**: 	Optional.	List of trading interfaces whose prices will be streamed.	
  	 	Default value: 	All enabled trading interfaces	
-* granularity: 	Optional.	Aggregation level while streaming: "tob" (top of book) "fab" (full aggregated book) "fdb" (disaggregated)
+* **granularity**: 	Optional.	Aggregation level while streaming: "tob" (top of book) "fab" (full aggregated book) "fdb" (disaggregated)
  	 	When TOB granularity is set, a single level ASK and BID level are streamed.
  	 	When FAB granularity is set, ASK price levels and BID price levels are streamed on any price/liquidity change for selected levels.
  	 	When FDB granularity is set, ASK price levels and BID price levels are streamed on any price/liquidity change for selected levels OR on any provider/depth change on any affected quote.
