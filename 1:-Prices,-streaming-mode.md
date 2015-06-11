@@ -17,6 +17,7 @@ GetPrice takes the following input parameters:
 * **interface**: 	Optional.	List of trading interfaces whose prices will be streamed.	
  	 	Default value: 	All enabled trading interfaces	
 * **granularity**: 	Optional.	Aggregation level while streaming: "tob" (top of book) "fab" (full aggregated book) "fdb" (disaggregated)
+
  	 	When TOB granularity is set, a single level ASK and BID level are streamed.
  	 	When FAB granularity is set, ASK price levels and BID price levels are streamed on any price/liquidity change for selected levels.
  	 	When FDB granularity is set, ASK price levels and BID price levels are streamed on any price/liquidity change for selected levels OR on any provider/depth change on any affected quote.
