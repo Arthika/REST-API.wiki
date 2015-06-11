@@ -5,7 +5,11 @@ Welcome to Arthika's API-REST wiki!
 
 [2. Prices, Polling mode](https://github.com/Arthika/API-REST/wiki/2:-Prices,-polling-mode)
 
-[3. Prices, Polling mode](https://github.com/Arthika/API-REST/wiki/2:-Prices,-polling-mode)
+[3. Order management](https://github.com/Arthika/API-REST/wiki/3:-Order-management)
+
+[4. Order management](https://github.com/Arthika/API-REST/wiki/3:-Order-management)
+
+[5. Order management](https://github.com/Arthika/API-REST/wiki/3:-Order-management)
 
 
 ### General API considerations
