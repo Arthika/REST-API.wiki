@@ -7,7 +7,7 @@ Welcome to Arthika's API-REST wiki!
 
 [3. Order management](https://github.com/Arthika/API-REST/wiki/3:-Order-management)
 
-[4. Order management](https://github.com/Arthika/API-REST/wiki/3:-Order-management)
+[4. Order status streaming](https://github.com/Arthika/API-REST/wiki/4:-Order-Status-(Streaming))
 
 [5. Order management](https://github.com/Arthika/API-REST/wiki/3:-Order-management)
 
