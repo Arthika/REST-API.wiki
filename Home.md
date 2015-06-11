@@ -1,6 +1,9 @@
 Welcome to Arthika's API-REST wiki!
 ### API-REST contents:
 
+[Prices, streaming mode](https://github.com/Arthika/API-REST/wiki/1:-Prices,-streaming-mode)
+https://github.com/Arthika/API-REST/wiki/1:-Prices,-streaming-mode
+
 ### General API considerations
 * This API is a group of web services that can be called according to the REST architecture by using JSON objects for requests and replies.
 * All services can be divided in two groups: "Streaming services" and "Non-streaming (polling) services".
