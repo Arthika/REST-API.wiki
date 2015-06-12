@@ -6,4 +6,9 @@
 
 * [Price Streaming, Php](https://github.com/Arthika/Price-Streaming-php)
 
+* [Price Streaming, Java](https://github.com/Arthika/Price-Streaming-java)
+
+* [Price Streaming, C#](https://github.com/Arthika/Price-Streaming-C-)
+
 ### 2. Price polling
+* *Coming soon*
