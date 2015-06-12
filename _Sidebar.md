@@ -2,7 +2,7 @@
 ### 1. Price streaming:
 * [Price Streaming, curl](https://github.com/Arthika/Price-Streaming-Curl)
 
-* [Price Streaming, http](https://github.com/Arthika/Price-Streaming-http)
+* [Price Streaming, http](https://github.com/Arthika/Price-Streaming-html)
 
 * [Price Streaming, Php](https://github.com/Arthika/Price-Streaming-php)
 
