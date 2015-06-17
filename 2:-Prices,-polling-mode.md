@@ -43,8 +43,7 @@ When TOB granularity is set, a single level ASK and BID level are streamed.
   * pips:		Number of decimals that defines the "pips" of the price.
   * liquidity:	Total depth for this level.
   * side:		"ask" or "bid".
-  * quotes:	Only available with FDB granularity.
-  * Number of orders/quotes detected at this level.
+  * quotes:	Only available with FDB granularity. Number of orders/quotes detected at this level.
   * providers:	Only available with FDB granularity. List with liquidity provider names associated to each quote.
   * depth:	Only available with FDB granularity. Liquidity/depth associated to each quote.
   * timestamp:	Epoch time. Decimals define the number of micro-seconds. Integer part represents the seconds from "epoch" time.
