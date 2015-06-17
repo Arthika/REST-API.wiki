@@ -38,7 +38,7 @@ When TOB granularity is set, a single level ASK and BID level are streamed.
 * **resultString**: 		String with the result message of the operation.
 
 * **tick**: 			List of price tick objects with following fields:	
-security:	Instrument name.
+  * security:	Instrument name.
 interface:	Trading intarface name where price has been reported.
 price:		Price or "level" of the instrument.
 pips:		Number of decimals that defines the "pips" of the price.
