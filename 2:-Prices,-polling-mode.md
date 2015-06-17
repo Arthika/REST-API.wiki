@@ -26,30 +26,6 @@ GetPrice takes the following input parameters:
  	 	Default value: 	3
 
 ### Output: GetPriceResponse
-resultString: order:
-• security:
-• interface:
-• quantity:
-• side:
-• type:
-• price:
-• expiration:
-• reserved:
-• id:
-Response object.
-If positive: Number of created orders. Zero should never be returned. If negative: Error code.
-String with the result message of the operation. List of created orders with following fields:
-Security/instrument applied for the order.
-Trading interface where order will be routed through.
-Number of security items to be bought/sell.
-"buy" or "sell".
-"market" or "limit".
-Only present on "limit" orders.
-Defines the price to be reached before executing the order.
-If price is not reached, order will remain "pending" till expiration time will be reached. Only present on "limit" orders.
-Defines the maximum time that order can exist as 'pending'. It is defined in seconds. When expiration time is reached, order is auto-destroyed.
-Private string defined by the user for custom usage.
-Temporary order ID assigned by Arthika server.
 
 ###Output Example
 ```
