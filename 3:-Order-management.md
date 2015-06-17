@@ -11,7 +11,14 @@ getOrder takes the following input parameters:
 * **customer**: 	*Required*.	Customer code (an integer) assigned by Arthika Trading Solutions.
 * **interface**: 	*Optional*.	List of trading interfaces order changes will be streamed.	
 * **order**:            *Required*. List of orders to be created (one or more orders). Each order will have following fields:
-  * 
+    * security: 	Required.	Security/instrument to be applied for this order.
+    * interface: 	Optional.	Trading interface where order will be routed through. Default value: 	Trading interface with the top-of-book price (best price).
+    * quantity: 	Required.	Number of security items to be bought/sell.
+    * side: 		Required.	"buy" or "sell".
+    * type: 		Required.	"market" or "limit".
+    * price: 		Optional.	Can be set only with "limit" orders. Defines the price to be reached before executing the order. If price is not reached, order will remain "pending" till expiration time will be reached. Default value: 	Trading interface with the top-of-book price (best price).
+    * expiration: 	Optional.	Can be set only with "limit" orders. Defines the maximum time in seconds that order can exist as 'pending'. When expiration time is reached, order is self-destroyed. Default value: 	Trading interface with the top-of-book price (best price).
+    * reserved: 	Optional.	Private string defined by the user for custom usage.
 
 ### Output: setOrderResponse | replaceOrderResponse | cancelOrderResponse
 resultString: order:
