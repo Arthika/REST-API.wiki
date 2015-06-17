@@ -35,23 +35,20 @@ When TOB granularity is set, a single level ASK and BID level are streamed.
 * **result**: 		If positive: Number of returned ticks. Zero represents a successful execution without data to be returned.
 			If negative: Error code.
 
-* **resultString**: 		String with the result message of the operation.
+* **resultString**: 	String with the result message of the operation.
 
-* **tick**: 			List of price tick objects with following fields:	
+* **tick**: 		List of price tick objects with following fields:	
   * security:	Instrument name.
-interface:	Trading intarface name where price has been reported.
-price:		Price or "level" of the instrument.
-pips:		Number of decimals that defines the "pips" of the price.
-liquidity:	Total depth for this level.
-side:		"ask" or "bid".
-quotes:	Only available with FDB granularity.
-Number of orders/quotes detected at this level.
-providers:	Only available with FDB granularity.
-List with liquidity provider names associated to each quote.
-depth:		Only available with FDB granularity.
-Liquidity/depth associated to eacg quote.
-timestamp:	Epoch time. 
-Decimals define the number of micro-seconds. Integer part represents the seconds from "epoch" time.
+  * interface:	Trading intarface name where price has been reported.
+  * price:		Price or "level" of the instrument.
+  * pips:		Number of decimals that defines the "pips" of the price.
+  * liquidity:	Total depth for this level.
+  * side:		"ask" or "bid".
+  * quotes:	Only available with FDB granularity.
+  * Number of orders/quotes detected at this level.
+  * providers:	Only available with FDB granularity. List with liquidity provider names associated to each quote.
+  * depth:	Only available with FDB granularity. Liquidity/depth associated to each quote.
+  * timestamp:	Epoch time. Decimals define the number of micro-seconds. Integer part represents the seconds from "epoch" time.
 
 ###Output Example
 ```
