@@ -1,6 +1,5 @@
-GetPrice, GetPriceResponse
 ### General Information:
-* This pricing/rates service provides the same information as the 'streaming' service but under request (a 'poll')
+* This pricing/rates service provides the same information as the 'streaming' service but on request (a 'poll')
 * It is recommended the streaming pricing/rates service rather than this to obtain a low tick-to-trade latency.
 * Maximum granularity depends on the 'maximum subscription mode' configured on each trading interface.
 * If a trading interface is configured in 'top of book' subscription mode, received ticks in the streaming will have a 'top of book' granularity.
