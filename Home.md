@@ -9,7 +9,7 @@ Welcome to Arthika's API-REST wiki!
 
 [4. Order status streaming](https://github.com/Arthika/API-REST/wiki/4:-Order-Status-(Streaming))
 
-[5. Position and accounting status streaming](https://github.com/Arthika/API-REST/wiki/5%3A-Position-and-accounting-status-%28Streaming%29/_edit)
+[5. Position and accounting status streaming](https://github.com/Arthika/API-REST/wiki/5:-)
 
 
 ### General API considerations
