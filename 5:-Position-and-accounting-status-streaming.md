@@ -18,7 +18,7 @@ curl -i --data '{"getPosition":
     }' https://api.arthikatrading.com/stream/getPosition --header 'Content-Type: application/json'
 ```
 
-### Input parameters: getOrder
+### Input parameters: getPosition
 
 * **user**: 	*Required.*	Trader login name assigned by the backend administrator.
 * **password**: *Required.*	SHA256 digest of the trader password.
