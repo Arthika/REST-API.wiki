@@ -63,38 +63,6 @@ Temporary order ID assigned by Arthika server.
 
 ###Output Example
 ```
-{"getPriceResponse":{
-   "tick":[
-      {"security":"EUR_USD","interface":"TI1","price":"1.11529","pips":"4","liquidity":"800000","side":"ask"},
-      {"security":"EUR_USD","interface":"TI1","price":"1.11530","pips":"4","liquidity":"1000000","side":"ask"},
-      {"security":"EUR_USD","interface":"TI1","price":"1.11525","pips":"4","liquidity":"500000","side":"bid"},
-      {"security":"EUR_USD","interface":"TI1","price":"1.11524","pips":"4","liquidity":"1500000","side":"bid"},
-      {"security":"GBP_USD","interface":"TI1","price":"1.55183","pips":"4","liquidity":"3000000","side":"ask"},
-      {"security":"GBP_USD","interface":"TI1","price":"1.55182","pips":"4","liquidity":"1500000","side":"ask"},
-      {"security":"GBP_USD","interface":"TI1","price":"1.55177","pips":"4","liquidity":"1000000","side":"bid"},
-      {"security":"GBP_USD","interface":"TI1","price":"1.55176","pips":"4","liquidity":"200000","side":"bid"},
-      {"security":"EUR_USD","interface":"TI2","price":"1.11527","pips":"4","liquidity":"800000","side":"ask"},
-      {"security":"EUR_USD","interface":"TI2","price":"1.11528","pips":"4","liquidity":"1000000","side":"ask"},
-      {"security":"EUR_USD","interface":"TI2","price":"1.11523","pips":"4","liquidity":"1500000","side":"bid"},
-      {"security":"EUR_USD","interface":"TI2","price":"1.11522","pips":"4","liquidity":"2000000","side":"bid"},
-      {"security":"GBP_USD","interface":"TI2","price":"1.55184","pips":"4","liquidity":"500000","side":"ask"},
-      {"security":"GBP_USD","interface":"TI2","price":"1.55183","pips":"4","liquidity":"1000000","side":"ask"},
-      {"security":"GBP_USD","interface":"TI2","price":"1.55177","pips":"4","liquidity":"1500000","side":"bid"},
-      {"security":"GBP_USD","interface":"TI2","price":"1.55177","pips":"4","liquidity":"250000","side":"bid"}],
-   "timestamp":"1430489317.357843"}}
-{"getPriceResponse":{
-   "heartbeat":[
-      {"security":"EUR_USD","interface":"TI1"},
-      {"security":"GBP_USD","interface":"TI1"},
-      {"security":"EUR_USD","interface":"TI2"},
-      {"security":"GBP_USD","interface":"TI2"}]
-   "timestamp":"1430489367.384523"}}
-{"getPriceResponse":{
-   "tick":[
-      ... ],
-   "timestamp":"1430489371.836482"}}
-... more JSON objects ...
-
 {"getPriceResponse":{"tick":[{"security":"EUR_GBP","interface":"Baxter_CNX","price":"0.712010","pips":"5","liquidity":"1000000","side":"ASK"},{"security":"EUR_GBP","interface":"Baxter_CNX","price":"0.711920","pips":"5","liquidity":"11000000","side":"BID"}],"timestamp":"1435317972.144547"}}
 {"getPriceResponse":{"tick":[{"security":"EUR_GBP","interface":"Baxter_CNX","price":"0.712010","pips":"5","liquidity":"1000000","side":"ASK"},{"security":"EUR_GBP","interface":"Baxter_CNX","price":"0.711920","pips":"5","liquidity":"11000000","side":"BID"}],"timestamp":"1435317972.145519"}}
 {"getPriceResponse":{"heartbeat":{"security":["EUR_USD","EUR_GBP"],"interface":"Baxter_CNX"},"timestamp":"1435317973.146112"}}
