@@ -94,4 +94,10 @@ Temporary order ID assigned by Arthika server.
       ... ],
    "timestamp":"1430489371.836482"}}
 ... more JSON objects ...
+
+{"getPriceResponse":{"tick":[{"security":"EUR_GBP","interface":"Baxter_CNX","price":"0.712010","pips":"5","liquidity":"1000000","side":"ASK"},{"security":"EUR_GBP","interface":"Baxter_CNX","price":"0.711920","pips":"5","liquidity":"11000000","side":"BID"}],"timestamp":"1435317972.144547"}}
+{"getPriceResponse":{"tick":[{"security":"EUR_GBP","interface":"Baxter_CNX","price":"0.712010","pips":"5","liquidity":"1000000","side":"ASK"},{"security":"EUR_GBP","interface":"Baxter_CNX","price":"0.711920","pips":"5","liquidity":"11000000","side":"BID"}],"timestamp":"1435317972.145519"}}
+{"getPriceResponse":{"heartbeat":{"security":["EUR_USD","EUR_GBP"],"interface":"Baxter_CNX"},"timestamp":"1435317973.146112"}}
+{"getPriceResponse":{"tick":[{"security":"EUR_GBP","interface":"Baxter_CNX","price":"0.712000","pips":"5","liquidity":"1000000","side":"ASK"},{"security":"EUR_GBP","interface":"Baxter_CNX","price":"0.711920","pips":"5","liquidity":"12000000","side":"BID"}],"timestamp":"1435317973.146915"}}
+{"getPriceResponse":{"tick":[{"security":"EUR_GBP","interface":"Baxter_CNX","price":"0.712000","pips":"5","liquidity":"1000000","side":"ASK"},{"security":"EUR_GBP","interface":"Baxter_CNX","price":"0.711920","pips":"5","liquidity":"12000000","side":"BID"}],"timestamp":"1435317973.147625"}}
 ```
