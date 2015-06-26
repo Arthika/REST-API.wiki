@@ -1,4 +1,4 @@
-### General Information:
+## General Information:
 * This pricing/rates service provides a constant flow of ticks when there is a change in the price of selected securities.
 * Trading strategies should open a single stream to receive all ticks from different trading interfaces.
 * Minimum latency is provided by this service to increase execution probability and minimize tick-to-trade time.
@@ -6,7 +6,10 @@
 * Maximum granularity depends on the 'maximum subscription mode' configured on each trading interface.
 If a trading interface is configured in 'top of book' subscription mode, received ticks in the streaming will have a 'top of book' granularity.
 * Tipically a trading strategy will send new orders when a price change is detected.
+## Examples:
 
+
+### Reference:
 ###Input: GetPrice
 GetPrice takes the following input parameters:
 * **user**: 	Required.	Trader login name assigned by the backend administrator.
