@@ -63,66 +63,35 @@ Temporary order ID assigned by Arthika server.
 
 ###Output Example
 ```
-curl -i --data '{"setOrder":
-                  {"user":"login_name",
-                   "password":"2c70e12b7a0646f92279f427c7b38e7334d8e5389cff167a1dc30e73f826b683",
-                   "customer":1,
-                   "order":[
-                        {"security":"EUR_USD",
-                         "interface":"TI1",
-                         "quantity":100000,
-                         "side":"buy",
-                         "type":"limit",
-                         "price":1.11475,
-                         "expiration":0.0300000,
-                         "reserved":"test"}]
-                }' https://api.arthikatrading.com/poll/setOrder --header 'Content-Type: application/json'
-curl -i --data '{"replaceOrder":
-                  {"user":"login_name",
-                   "password":"2c70e12b7a0646f92279f427c7b38e7334d8e5389cff167a1dc30e73f826b683",
-                   "customer":1,
-                   "order":[
-                        {"orderid":"TRD_20150519113012865_1024",
-                         "quantity":200000,
-                         "price":1.11475,
-                         "expiration":0.0300000}]
-                }' https://api.arthikatrading.com/poll/replaceOrder --header 'Content-Type: application/json'
-curl -i --data '{"cancelOrder":
-                  {"user":"login_name",
-                   "password":"2c70e12b7a0646f92279f427c7b38e7334d8e5389cff167a1dc30e73f826b683",
-                   "customer":1,
-                   "orderid":["TRD_20150519113012865_1024","TRD_20150519113012866_1024"]
-                }' https://api.arthikatrading.com/poll/cancelOrder --header 'Content-Type: application/json'
-{"setOrderResponse":{
-   "result":1,
-   "resultString":"OK",
-   "order":[
-      {"security":"EUR_USD",
-       "interface":"TI1",
-       "quantity":100000,
-       "side":"buy",
-       "type":"limit",
-       "price":1.11475,
-       "expiration":0.030000,
-       "reserved":"test",
-       "orderid","TRD_20150519113012865_1024"}]
-}}
-{"replaceOrderResponse":{
-   "result":1,
-   "resultString":"OK",
-   "order":[
-      {"security":"EUR_USD",
-       "interface":"TI1",
-       "quantity":200000,
-       "side":"buy",
-       "type":"limit",
-       "price":1.11475,
-       "expiration":0.030000,
-       "reserved":"test",
-       "orderid","TRD_20150519113012866_1024"}]
-}}
-{"cancelOrderResponse":{
-   "result":1,
-   "resultString":"OK",
-}}
+{"getPriceResponse":{
+   "tick":[
+      {"security":"EUR_USD","interface":"TI1","price":"1.11529","pips":"4","liquidity":"800000","side":"ask"},
+      {"security":"EUR_USD","interface":"TI1","price":"1.11530","pips":"4","liquidity":"1000000","side":"ask"},
+      {"security":"EUR_USD","interface":"TI1","price":"1.11525","pips":"4","liquidity":"500000","side":"bid"},
+      {"security":"EUR_USD","interface":"TI1","price":"1.11524","pips":"4","liquidity":"1500000","side":"bid"},
+      {"security":"GBP_USD","interface":"TI1","price":"1.55183","pips":"4","liquidity":"3000000","side":"ask"},
+      {"security":"GBP_USD","interface":"TI1","price":"1.55182","pips":"4","liquidity":"1500000","side":"ask"},
+      {"security":"GBP_USD","interface":"TI1","price":"1.55177","pips":"4","liquidity":"1000000","side":"bid"},
+      {"security":"GBP_USD","interface":"TI1","price":"1.55176","pips":"4","liquidity":"200000","side":"bid"},
+      {"security":"EUR_USD","interface":"TI2","price":"1.11527","pips":"4","liquidity":"800000","side":"ask"},
+      {"security":"EUR_USD","interface":"TI2","price":"1.11528","pips":"4","liquidity":"1000000","side":"ask"},
+      {"security":"EUR_USD","interface":"TI2","price":"1.11523","pips":"4","liquidity":"1500000","side":"bid"},
+      {"security":"EUR_USD","interface":"TI2","price":"1.11522","pips":"4","liquidity":"2000000","side":"bid"},
+      {"security":"GBP_USD","interface":"TI2","price":"1.55184","pips":"4","liquidity":"500000","side":"ask"},
+      {"security":"GBP_USD","interface":"TI2","price":"1.55183","pips":"4","liquidity":"1000000","side":"ask"},
+      {"security":"GBP_USD","interface":"TI2","price":"1.55177","pips":"4","liquidity":"1500000","side":"bid"},
+      {"security":"GBP_USD","interface":"TI2","price":"1.55177","pips":"4","liquidity":"250000","side":"bid"}],
+   "timestamp":"1430489317.357843"}}
+{"getPriceResponse":{
+   "heartbeat":[
+      {"security":"EUR_USD","interface":"TI1"},
+      {"security":"GBP_USD","interface":"TI1"},
+      {"security":"EUR_USD","interface":"TI2"},
+      {"security":"GBP_USD","interface":"TI2"}]
+   "timestamp":"1430489367.384523"}}
+{"getPriceResponse":{
+   "tick":[
+      ... ],
+   "timestamp":"1430489371.836482"}}
+... more JSON objects ...
 ```
