@@ -6,7 +6,7 @@
 * Maximum granularity depends on the 'maximum subscription mode' configured on each trading interface.
 If a trading interface is configured in 'top of book' subscription mode, received ticks in the streaming will have a 'top of book' granularity.
 * Tipically a trading strategy will send new orders when a price change is detected.
-## Examples
+## Examples  
 ### Top of Book (TOB) Streaming request
 ```bash
 curl -i --data '{"getPrice":{"user":"fedenice","password":"fedenice","customer":11,"security":["EUR_USD","EUR_GBP"],"interface":"Baxter_CNX"}}' http://certification.arthikatrading.com:81/cgi-bin/IHFTRestStreamer.cgi/getPrice --header 'Content-Type: application/json'
