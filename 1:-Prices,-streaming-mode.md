@@ -49,8 +49,13 @@ GetPriceResponse objects are continuously streamed. They can be of 'tick' or 'he
   * **providers:** List with liquidity provider names associated to each quote. Only available with FDB granularity.
   * **depth :** Liquidity/depth associated to each quote. Only available with FDB granularity.
 
-* **Heartbeat**: Keep alive object which is sent when there is no change in pricing during 50ms.
+* **heartbeat**: Keep alive object which is sent when there is no change in pricing during 50ms.
 It includes a list with all securities associated to the streaming with following fields:
+
+  * **security**: Instrument name.
+  * **interface**: Trading intarface name where price is being reported.
+
+* **timestamp**: Epoch time of the tick or heartbeat. Decimals define the number of micro-seconds. Integer part represents the seconds from "epoch" time.
 
 ###Output Example
 ```
