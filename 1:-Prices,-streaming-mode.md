@@ -39,17 +39,16 @@ GetPrice takes the following input parameters:
 GetPriceResponse objects are continuously streamed. They can be of 'tick' or 'heartbeat' type and will always include a timestamp.
 
 * tick
-  * Instrument name.
-  * Trading intarface name where price has been reported.
-  * Price or "level" of the instrument.
-  * Number of decimals that defines the "pips" of the price
-  * Total depth for this level.
-  * "ask" or "bid".
-  * Only available with FDB granularity.
-  * Number of orders/quotes detected at this level.
-  * Only available with FDB granularity.
-  * List with liquidity provider names associated to each quote. Only available with FDB granularity.
-  * Liquidity/depth associated to each quote.
+  * **security:** Instrument name.
+  * **interface:**  Trading intarface name where price has been reported.
+  * **price:** Price or "level" of the instrument.
+  * **pips:** Number of decimals that defines the "pips" of the price
+  * **liquidity:** Total depth for this level.
+  * **side:** "ask" or "bid".
+  * **quotes :** Number of orders/quotes detected at this level. Only available with FDB granularity.
+  * ** :** Only available with FDB granularity.
+  * **providers:** List with liquidity provider names associated to each quote. Only available with FDB granularity.
+  * **depth :** Liquidity/depth associated to each quote.
 
 * Heartbeat
 
