@@ -46,9 +46,8 @@ GetPriceResponse objects are continuously streamed. They can be of 'tick' or 'he
   * **liquidity:** Total depth for this level.
   * **side:** "ask" or "bid".
   * **quotes :** Number of orders/quotes detected at this level. Only available with FDB granularity.
-  * ** :** Only available with FDB granularity.
   * **providers:** List with liquidity provider names associated to each quote. Only available with FDB granularity.
-  * **depth :** Liquidity/depth associated to each quote.
+  * **depth :** Liquidity/depth associated to each quote. Only available with FDB granularity.
 
 * Heartbeat
 
