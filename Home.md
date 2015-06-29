@@ -1,7 +1,7 @@
 Welcome to Arthika's API-REST wiki!
 ### API-REST Overview:
 
-[1. Prices, streaming mode](https://github.com/Arthika/API-REST/wiki/1:-Prices,-streaming-mode)
+[1. Prices, streaming mode](https://github.com/Arthika/API-REST/wiki/1:-Prices,-streaming-mode)  
 getPrice implemented    
 [2. Prices, Polling mode](https://github.com/Arthika/API-REST/wiki/2:-Prices,-polling-mode)
 Under development  
