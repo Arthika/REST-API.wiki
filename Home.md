@@ -2,7 +2,7 @@ Welcome to Arthika's API-REST wiki!
 ### API-REST Overview:
 
 [1. Prices, streaming mode](https://github.com/Arthika/API-REST/wiki/1:-Prices,-streaming-mode)  
-Done (**getPrice**)    
+Done (**getPrice**: Configurable price depth, Top Of Book, Full Book Aggregated, Full Desagregated Book)    
 [2. Prices, Polling mode](https://github.com/Arthika/API-REST/wiki/2:-Prices,-polling-mode)  
 Under development  
 [3. Order management](https://github.com/Arthika/API-REST/wiki/3:-Order-management)  
