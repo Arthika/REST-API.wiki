@@ -5,13 +5,15 @@
 * The result of executing an order is a 'trade'. Any trade object has much more properties than the original order sent by the strategy.
 ## Examples
 ### setOrder
+Sending a 100,000 EUR-USD 'ask' order of type market, using a given venue connection and Prime Broker:  
 ```
 curl -i --data '{"setOrder":{"user":"fedenice","password":"fedenice","customer":11,"order":[{"security":"EUR_USD","interface":"Baxter_CNX","quantity":100000,"side":"ask","type":"market"}]}}' http://certification.arthikatrading.com:81/cgi-bin/IHFTRestStreamer.cgi/setOrder --header 'Content-Type: application/json'
 ```
+Sending a 100,000 EUR-USD 'bid' order of type market, using a given venue connection and Prime Broker:
 ```
 curl -i --data '{"setOrder":{"user":"fedenice","password":"fedenice","customer":11,"order":[{"security":"EUR_USD","interface":"Baxter_CNX","quantity":100000,"side":"bid","type":"market"}]}}' http://certification.arthikatrading.com:81/cgi-bin/IHFTRestStreamer.cgi/setOrder --header 'Content-Type: application/json'
 ```
-
+## Reference
 ###Input: setOrder | replaceOrder | cancelOrder
 setOrder, replaceOrder and cancelOrder take the following input parameters:
 * **user**: 		*Required*.	Trader login name assigned by the backend administrator.
