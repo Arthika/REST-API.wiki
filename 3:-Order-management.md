@@ -47,18 +47,16 @@ setOrder, replaceOrder and cancelOrder take the following input parameters:
 
   * order: 		List of created orders with following fields:
       * security: 	Security/instrument applied for the order.
-      * interface: 		Trading interface where order will be routed through.
-	•	quantity: 		Number of security items to be bought/sell.
-	•	side: 			"buy" or "sell".
-	•	type: 			"market" or "limit".
-	•	price: 			Only present on "limit" orders.
+      * interface: 	Trading interface where order will be routed through.
+      * quantity: 	Number of security items to be bought/sell.
+      * side: 		"buy" or "sell".
+      * type: 		"market" or "limit".
+      * price: 		Only present on "limit" orders.
 	Defines the price to be reached before executing the order.
 	If price is not reached, order will remain "pending" till expiration time will be reached.
-	•	expiration: 		Only present on "limit" orders.
-	•		Defines the maximum time that order can exist as 'pending'. It is defined in seconds.
-	•		When expiration time is reached, order is auto-destroyed.
-	•	reserved: 		Private string defined by the user for custom usage.
-	•	id: 			Temporary order ID assigned by Arthika server.
+      * expiration: 	Only present on "limit" orders. Defines the maximum time that order can exist as 'pending'. It is defined in seconds. When expiration time is reached, order is self-destructed.
+      * reserved: 	Private string defined by the user for custom usage.
+      * id: 		Temporary order ID assigned by Arthika server.
 ### Example
 ```
 curl -i --data '{"setOrder":
