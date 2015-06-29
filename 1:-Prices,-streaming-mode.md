@@ -10,7 +10,6 @@ If a trading interface is configured in 'top of book' subscription mode, receive
 ## Examples  
 ### Top of Book (TOB) Streaming request
 ```bash
-curl -i --data '{"getPrice":{"user":"fedenice","password":"fedenice","customer":11,"security":["EUR_USD","EUR_GBP"],"interface":"Baxter_CNX"}}' http://certification.arthikatrading.com:81/cgi-bin/IHFTRestStreamer.cgi/getPrice --header 'Content-Type: application/json'
 $ curl -i --data '{"getPrice":{"user":"fedenice","password":"fedenice","customer":11,"security":["EUR_USD","EUR_GBP"],"interface":"Baxter_CNX"}}' http://certification.arthikatrading.com:81/cgi-bin/IHFTRestStreamer.cgi/getPrice --header 'Content-Type: application/json'
 HTTP/1.1 200 OK
 Date: Mon, 29 Jun 2015 12:49:23 GMT
@@ -27,6 +26,11 @@ Content-Type: application/json;charset=iso-8859-1
 ### Full Book Aggregated (FBA) Streaming request:
 ```
 $ curl -i --data '{"getPrice":{"user":"fedenice","password":"fedenice","customer":11,"security":["EUR_USD"],"interface":"Baxter_CNX","granularity":"FBA","levels":3}}' http://certification.arthikatrading.com:81/cgi-bin/IHFTRestStreamer.cgi/getPrice --header 'Content-Type: application/json'
+HTTP/1.1 200 OK
+Date: Mon, 29 Jun 2015 12:51:28 GMT
+Server: Apache/2.4.7 (Ubuntu)
+Transfer-Encoding: chunked
+Content-Type: application/json;charset=iso-8859-1
 
 {"getPriceResponse":{"heartbeat":{"security":"EUR_USD","interface":"Baxter_CNX"},"timestamp":"1435582289.578496"}}
 {"getPriceResponse":{"heartbeat":{"security":"EUR_USD","interface":"Baxter_CNX"},"timestamp":"1435582290.579494"}}
