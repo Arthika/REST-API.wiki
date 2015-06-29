@@ -9,15 +9,8 @@
 
 ###CURL Example
 ```
-curl -i --data '{"getOrder":
-{"user":"login_name",
- "password":"2c70e12b7a0646f92279f427c7b38e7334d8e5389cff167a1dc30e73f826b683",
- "customer":1,
- "interface":["TI1","TI2"]}
-    }' https://api.arthikatrading.com/stream/getOrder --header 'Content-Type: application/json'
+curl -i --data '{"getOrder":{"user":"fedenice","password":"fedenice","customer":11}}' http://certification.arthikatrading.com:81/cgi-bin/IHFTRestStreamer.cgi/getOrder --header 'Content-Type: application/json'
 ```
-
-
 ###Input: getOrder
 getOrder takes the following input parameters:
 * **user**: 		*Required*.	Trader login name assigned by the backend administrator.
