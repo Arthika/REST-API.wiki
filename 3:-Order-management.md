@@ -31,8 +31,7 @@ setOrder, replaceOrder and cancelOrder take the following input parameters:
     * expiration: 	Optional.	Can be set only with "limit" orders. Defines the maximum time in seconds that order can exist as 'pending'. When expiration time is reached, order is self-destroyed. Default value: 	Trading interface with the top-of-book price (best price).
     * reserved: 	Optional.	Private string defined by the user for custom usage.
 
-### Output:
-setOrderResponse, replaceOrderResponse and cancelOrderResponse
+### Output: setOrderResponse
 result: 		If positive: Number of created orders. Zero should never be returned.
 			If negative: Error code.
 
