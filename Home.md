@@ -7,7 +7,7 @@ getPrice implemented
 Under development  
 [3. Order management](https://github.com/Arthika/API-REST/wiki/3:-Order-management)  
 setOrder: implemented
-replaceOrder, cancelOrder: under development
+replaceOrder, cancelOrder: under development  
 [4. Order status streaming](https://github.com/Arthika/API-REST/wiki/4:-Order-Status-(Streaming))  
 getOrder: Implemented  
 [5. Position and accounting status streaming](https://github.com/Arthika/API-REST/wiki/5:-Position-and-accounting-status-Streaming)  
