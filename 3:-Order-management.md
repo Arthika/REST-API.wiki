@@ -2,9 +2,10 @@
 * Order services allow a trading strategy to send buy or sell orders, modidy (replace) or cancel them or check the status of any order.
 * Any order can be accepted (before generating a 'trade') or refused by many reasons (not enough margin, invalid trading interface or security, ...) After an order is accepted, it will remain in a 'pending order' state, till it will be executed.
 * Once an order is accepted, it can be modified or cancelled by the trading strategy.
-* The result of executing an order is a 'trade'. Any trade object has much more properties than the original order sent by the strategy.  
+* The result of executing an order is a 'trade'. Any trade object has much more properties than the original order sent by the strategy. 
+ 
 ## Examples  
-### setOrder
+
 Sending a 100,000 EUR-USD 'ask' order of type market, using a given venue connection and Prime Broker:  
 ```
 curl -i --data '{"setOrder":{"user":"fedenice","password":"fedenice","customer":11,"order":[{"security":"EUR_USD","interface":"Baxter_CNX","quantity":100000,"side":"ask","type":"market"}]}}' http://certification.arthikatrading.com:81/cgi-bin/IHFTRestStreamer.cgi/setOrder --header 'Content-Type: application/json'
