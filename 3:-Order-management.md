@@ -6,13 +6,21 @@
  
 ## Examples  
 
-Sending a 100,000 EUR-USD 'ask' order of type market, using a given venue connection and Prime Broker:  
+*  Sending a 100,000 EUR-USD 'ask' order of type market, using a given venue connection and Prime Broker:  
 ```
 curl -i --data '{"setOrder":{"user":"fedenice","password":"fedenice","customer":11,"order":[{"security":"EUR_USD","interface":"Baxter_CNX","quantity":100000,"side":"ask","type":"market"}]}}' http://certification.arthikatrading.com:81/cgi-bin/IHFTRestStreamer.cgi/setOrder --header 'Content-Type: application/json'
 ```
-Sending a 100,000 EUR-USD 'bid' order of type market, using a given venue connection and Prime Broker:
+And its response:
+```
+{"setOrderResponse":{"result":"0","message":"OK","timestamp":"1435574616.335822"}}
+```
+*  Sending a 100,000 EUR-USD 'bid' order of type market, using a given venue connection and Prime Broker:
 ```
 curl -i --data '{"setOrder":{"user":"fedenice","password":"fedenice","customer":11,"order":[{"security":"EUR_USD","interface":"Baxter_CNX","quantity":100000,"side":"bid","type":"market"}]}}' http://certification.arthikatrading.com:81/cgi-bin/IHFTRestStreamer.cgi/setOrder --header 'Content-Type: application/json'
+```
+And its response:
+```
+{"setOrderResponse":{"result":"0","message":"OK","timestamp":"1435574789.723362"}}
 ```
 ## Reference
 ###Input: setOrder | replaceOrder | cancelOrder
