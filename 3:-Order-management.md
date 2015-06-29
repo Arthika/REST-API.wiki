@@ -40,15 +40,14 @@ setOrder, replaceOrder and cancelOrder take the following input parameters:
     * reserved: 	Optional.	Private string defined by the user for custom usage.
 
 ### Output: setOrderResponse
-result: 		If positive: Number of created orders. Zero should never be returned.
+  * result: 		If positive: Number of created orders. Zero should never be returned.
 			If negative: Error code.
 
-resultString: 		String with the result message of the operation.
+  * resultString: 	String with the result message of the operation.
 
-order: 			List of created orders with following fields:
-	•	
-	•	security: 		Security/instrument applied for the order.
-	•	interface: 		Trading interface where order will be routed through.
+  * order: 		List of created orders with following fields:
+      * security: 	Security/instrument applied for the order.
+      * interface: 		Trading interface where order will be routed through.
 	•	quantity: 		Number of security items to be bought/sell.
 	•	side: 			"buy" or "sell".
 	•	type: 			"market" or "limit".
