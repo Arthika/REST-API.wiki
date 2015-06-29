@@ -2,12 +2,12 @@ Welcome to Arthika's API-REST wiki!
 ### API-REST Overview:
 
 [1. Prices, streaming mode](https://github.com/Arthika/API-REST/wiki/1:-Prices,-streaming-mode)  
-getPrice implemented    
+Done (**getPrice**)    
 [2. Prices, Polling mode](https://github.com/Arthika/API-REST/wiki/2:-Prices,-polling-mode)  
 Under development  
 [3. Order management](https://github.com/Arthika/API-REST/wiki/3:-Order-management)  
-setOrder: implemented
-replaceOrder, cancelOrder: under development  
+Done (**setOrder**)  
+Under development: replaceOrder, cancelOrder  
 [4. Order status streaming](https://github.com/Arthika/API-REST/wiki/4:-Order-Status-(Streaming))  
 getOrder: Implemented  
 [5. Position and accounting status streaming](https://github.com/Arthika/API-REST/wiki/5:-Position-and-accounting-status-Streaming)  
