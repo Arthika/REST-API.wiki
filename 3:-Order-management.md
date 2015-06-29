@@ -1,5 +1,5 @@
 ## General Information:
-* Order services allow a trading strategy to send buy or sell orders, modidy (replace) or cancel them or check the status of any order.
+* Order services allow a trading strategy to send buy or sell orders, modify (replace) or cancel them or check the status of any order.
 * Any order can be accepted (before generating a 'trade') or refused by many reasons (not enough margin, invalid trading interface or security, ...) After an order is accepted, it will remain in a 'pending order' state, till it will be executed.
 * Once an order is accepted, it can be modified or cancelled by the trading strategy.
 * The result of executing an order is a 'trade'. Any trade object has much more properties than the original order sent by the strategy. 
