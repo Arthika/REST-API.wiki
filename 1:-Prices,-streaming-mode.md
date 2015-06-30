@@ -79,7 +79,7 @@ It includes a list with all securities associated to the streaming with followin
 * **timestamp**: Epoch time of the tick or heartbeat. Decimals define the number of micro-seconds. Integer part represents the seconds from "epoch" time.
 
 ###Output Example
-```
+```json
 {"getPriceResponse":{"tick":[{"security":"EUR_GBP","interface":"Baxter_CNX","price":"0.712010","pips":"5","liquidity":"1000000","side":"ASK"},{"security":"EUR_GBP","interface":"Baxter_CNX","price":"0.711920","pips":"5","liquidity":"11000000","side":"BID"}],"timestamp":"1435317972.144547"}}
 {"getPriceResponse":{"tick":[{"security":"EUR_GBP","interface":"Baxter_CNX","price":"0.712010","pips":"5","liquidity":"1000000","side":"ASK"},{"security":"EUR_GBP","interface":"Baxter_CNX","price":"0.711920","pips":"5","liquidity":"11000000","side":"BID"}],"timestamp":"1435317972.145519"}}
 {"getPriceResponse":{"heartbeat":{"security":["EUR_USD","EUR_GBP"],"interface":"Baxter_CNX"},"timestamp":"1435317973.146112"}}
