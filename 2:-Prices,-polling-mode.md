@@ -1,4 +1,4 @@
-### General Information:
+## General Information:
 * This pricing/rates service provides the same information as the 'streaming' service but on request (a 'poll')
 * It is recommended the streaming pricing/rates service rather than this to obtain a low tick-to-trade latency.
 * Maximum granularity depends on the 'maximum subscription mode' configured on each trading interface.
