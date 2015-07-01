@@ -11,8 +11,13 @@
 ### Order Streaming request
 ```bash
 $ curl -i --data '{"getOrder":{"user":"fedenice","password":"fedenice","customer":11}}' http://certification.arthikatrading.com:81/fcgi-bin/IHFTRestAPI/getOrder --header 'Content-Type: application/json'
+HTTP/1.1 200 OK
+Date: Wed, 01 Jul 2015 16:36:40 GMT
+Server: Apache/2.4.7 (Ubuntu)
+Transfer-Encoding: chunked
+Content-Type: application/json;charset=iso-8859-1
 
-
+{"getOrderResponse":{"timestamp":"1435768600.736587"}}
 ```
 
 ###Input: getOrder
