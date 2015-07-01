@@ -35,21 +35,6 @@ Content-Type: application/json;charset=iso-8859-1
 {"getPriceResponse":{"heartbeat":{"security":"EUR_USD","interface":"Baxter_CNX"},"timestamp":"1435766908.408251"}}
 {"getPriceResponse":{"tick":[{"security":"EUR_USD","interface":"Baxter_CNX","price":"1.107670","pips":"5","liquidity":"4000000","side":"ask"},{"security":"EUR_USD","interface":"Baxter_CNX","price":"1.107680","pips":"5","liquidity":"11000000","side":"ask"},{"security":"EUR_USD","interface":"Baxter_CNX","price":"1.107740","pips":"5","liquidity":"1500000","side":"ask"},{"security":"EUR_USD","interface":"Baxter_CNX","price":"1.107570","pips":"5","liquidity":"11000000","side":"bid"},{"security":"EUR_USD","interface":"Baxter_CNX","price":"1.107550","pips":"5","liquidity":"3000000","side":"bid"},{"security":"EUR_USD","interface":"Baxter_CNX","price":"1.107520","pips":"5","liquidity":"2500000","side":"bid"}],"timestamp":"1435766908.409753"}}
 ```
-
-```bash
-$ curl -i --data '{"getPrice":{"user":"fedenice","password":"fedenice","customer":11,"security":["EUR_USD"],"interface":"Baxter_CNX","granularity":"FBA","levels":3}}' http://certification.arthikatrading.com:81/cgi-bin/IHFTRestStreamer.cgi/getPrice --header 'Content-Type: application/json'
-HTTP/1.1 200 OK
-Date: Mon, 29 Jun 2015 12:51:28 GMT
-Server: Apache/2.4.7 (Ubuntu)
-Transfer-Encoding: chunked
-Content-Type: application/json;charset=iso-8859-1
-
-{"getPriceResponse":{"heartbeat":{"security":"EUR_USD","interface":"Baxter_CNX"},"timestamp":"1435582289.578496"}}
-{"getPriceResponse":{"heartbeat":{"security":"EUR_USD","interface":"Baxter_CNX"},"timestamp":"1435582290.579494"}}
-{"getPriceResponse":{"heartbeat":{"security":"EUR_USD","interface":"Baxter_CNX"},"timestamp":"1435582291.580257"}}
-{"getPriceResponse":{"heartbeat":{"security":"EUR_USD","interface":"Baxter_CNX"},"timestamp":"1435582292.580974"}}
-```
-
 ## Reference:
 ###Input: GetPrice
 GetPrice takes the following input parameters:
