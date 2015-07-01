@@ -6,6 +6,7 @@
 * Typically a trading strategy will send new orders when a price change is detected, but also when an order is executed and more margin is available for trading.
 * Typically a trading strategy will cancel a 'pending order' on a price change if order would be 'unexecutable' because of a far price.
 * Cancelling pending orders will give more margin for trading.
+
 ## Examples  
 ### Order Streaming request
 ```bash
