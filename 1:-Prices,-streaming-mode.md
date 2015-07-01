@@ -10,6 +10,7 @@ If a trading interface is configured in 'top of book' subscription mode, receive
 ## Examples  
 ### Top of Book (TOB) Streaming request
 ```bash
+$ curl -i --data '{"getPrice":{"user":"fedenice","password":"fedenice","customer":11,"security":["EUR_USD","EUR_GBP"],"interface":"Baxter_CNX"}}' http://certification.arthikatrading.com:81/cgi-bin/IHFTRestStreamer/getPrice --header 'Content-Type: application/json
 $ curl -i --data '{"getPrice":{"user":"fedenice","password":"fedenice","customer":11,"security":["EUR_USD","EUR_GBP"],"interface":"Baxter_CNX"}}' http://certification.arthikatrading.com:81/cgi-bin/IHFTRestStreamer.cgi/getPrice --header 'Content-Type: application/json'
 HTTP/1.1 200 OK
 Date: Mon, 29 Jun 2015 12:49:23 GMT
