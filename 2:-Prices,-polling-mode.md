@@ -4,9 +4,9 @@
 * Maximum granularity depends on the 'maximum subscription mode' configured on each trading interface.
 * If a trading interface is configured in 'top of book' subscription mode, received ticks in the streaming will have a 'top of book' granularity.
 * Typically a trading strategy will send new orders when a price change is detected.
-* This service only provides up-to-date prices/rates. To request historical ticks please refer to 'getHistoricalPrice' service.
-## Examples  
-### Coming soon
+* This service only provides up-to-date prices/rates. To request historical ticks please refer to 'getHistoricalPrice' service.  
+## Examples   
+### Coming soon  
 ```bash
 $ 
 ```
