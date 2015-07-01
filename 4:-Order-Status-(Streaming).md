@@ -1,4 +1,4 @@
-### General Information:
+## General Information:
 * This streaming order service provides a constant flow of events when there is a change in the status of an order or a trade.
 * Trading strategies should open a single stream to receive all order events from different trading interfaces.
 * Minimum latency is provided by this service to increase execution probability of a cancel or modification on an order.
@@ -7,10 +7,7 @@
 * Typically a trading strategy will cancel a 'pending order' on a price change if order would be 'unexecutable' because of a far price.
 * Cancelling pending orders will give more margin for trading.
 
-###CURL Example
-```
-curl -i --data '{"getOrder":{"user":"fedenice","password":"fedenice","customer":11}}' http://certification.arthikatrading.com:81/cgi-bin/IHFTRestStreamer.cgi/getOrder --header 'Content-Type: application/json'
-```
+
 ###Input: getOrder
 getOrder takes the following input parameters:
 * **user**: 		*Required*.	Trader login name assigned by the backend administrator.
