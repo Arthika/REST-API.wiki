@@ -9,7 +9,7 @@
 
 ## Examples  
 ### Order Streaming request
-```bash
+```javascript
 $ curl -i --data '{"getOrder":{"user":"fedenice","password":"fedenice","customer":11}}' http://certification.arthikatrading.com:81/fcgi-bin/IHFTRestAPI/getOrder --header 'Content-Type: application/json'
 HTTP/1.1 200 OK
 Date: Wed, 01 Jul 2015 16:36:40 GMT
@@ -20,7 +20,7 @@ Content-Type: application/json;charset=iso-8859-1
 {"getOrderResponse":{"timestamp":"1435768600.736587"}}
 ```
 ### Order Streaming request
-```bash
+```javascript
 $ curl -i --data '{"getOrder":{"user":"fedenice","password":"fedenice","customer":11}}' http://certification.arthikatrading.com:81/fcgi-bin/IHFTRestAPI/getOrder --header 'Content-Type: application/json'
 HTTP/1.1 200 OK
 Date: Thu, 02 Jul 2015 07:13:43 GMT
