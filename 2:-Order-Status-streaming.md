@@ -21,7 +21,7 @@ Content-Type: application/json;charset=iso-8859-1
 {"getOrderResponse":{"order":{"tempid":"2","orderid":"TRD_20150701231612203_0128","fixid":"TRD_20150701231612203_0128","account":"Baxter","interface":"Baxter_CNX","security":"EUR_USD","pips":"5","quantity":"100000","side":"ask","type":"market","finishedprice":"1.104590","finishedquantity":"100000","commcurrency":"USD","commission":"10.000000","priceatstart":"1.104590","userparam":"0","status":"executed"},"timestamp":"1435821223.136320"}}
 ```
 ### Order Streaming request (Empty)
-```bash
+```javascript
 $ curl -i --data '{"getOrder":{"user":"fedenice","password":"fedenice","customer":11,"security":["EUR_USD","EUR_GBP"],"interface":"Baxter_CNX"}}' http://certification.arthikatrading.com:81/cgi-bin/IHFTRestStreamer/getOrder --header 'Content-Type: application/json'
 
 HTTP/1.1 200 OK
