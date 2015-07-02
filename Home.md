@@ -2,14 +2,10 @@ Welcome to Arthika's API-REST wiki!
 ### API-REST Overview:
 
 [1. Prices, streaming mode](https://github.com/Arthika/API-REST/wiki/1:-Prices,-streaming-mode)  
-[2. Order status streaming](https://github.com/Arthika/API-REST/wiki/2:-Order-Status-Streaming)
-[3. Order management](https://github.com/Arthika/API-REST/wiki/3:-Order-management)  
-Done (**setOrder**)  
-Under development: replaceOrder, cancelOrder  
-[4. Order status streaming](https://github.com/Arthika/API-REST/wiki/4:-Order-Status-(Streaming))  
+[2. Order status streaming](https://github.com/Arthika/API-REST/wiki/2:-Order-Status-Streaming)  
+[3. Order management](https://github.com/Arthika/API-REST/wiki/3:-Order-management)      
+[4. Position and accounting status streaming](https://github.com/Arthika/API-REST/wiki/4:-Position-and-accounting-status-Streaming)  
   
-[5. Position and accounting status streaming](https://github.com/Arthika/API-REST/wiki/5:-Position-and-accounting-status-Streaming)  
-Under development  
 
 ### General API considerations
 * This API is a group of web services that can be called according to the REST architecture by using JSON objects for requests and replies.
