@@ -19,7 +19,17 @@ Content-Type: application/json;charset=iso-8859-1
 
 {"getOrderResponse":{"timestamp":"1435768600.736587"}}
 ```
+### Order Streaming request
+```bash
+$ curl -i --data '{"getOrder":{"user":"fedenice","password":"fedenice","customer":11}}' http://certification.arthikatrading.com:81/fcgi-bin/IHFTRestAPI/getOrder --header 'Content-Type: application/json'
+HTTP/1.1 200 OK
+Date: Thu, 02 Jul 2015 07:13:43 GMT
+Server: Apache/2.4.7 (Ubuntu)
+Transfer-Encoding: chunked
+Content-Type: application/json;charset=iso-8859-1
 
+{"getOrderResponse":{"order":{"tempid":"2","orderid":"TRD_20150701231612203_0128","fixid":"TRD_20150701231612203_0128","account":"Baxter","interface":"Baxter_CNX","security":"EUR_USD","pips":"5","quantity":"100000","side":"ask","type":"market","finishedprice":"1.104590","finishedquantity":"100000","commcurrency":"USD","commission":"10.000000","priceatstart":"1.104590","userparam":"0","status":"executed"},"timestamp":"1435821223.136320"}}
+```
 ###Input: getOrder
 getOrder takes the following input parameters:
 * **user**: 		*Required*.	Trader login name assigned by the backend administrator.
