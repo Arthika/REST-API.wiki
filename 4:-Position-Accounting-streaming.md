@@ -11,7 +11,15 @@
 ### CURL example
 ```javascript
 $ curl -i --data '{"getPosition":{"user":"PL_LOGIN_1429880303838","password":"PL_PWD_1429880303838","customer":11}}' http://certification.arthikatrading.com:81/cgi-bin/IHFTRestStreamer/getPosition --header 'Content-Type: application/json'
-$ curl -i --data '{"getPosition":{"user":"fedenice","fedenice":"PL_PWD_1429880303838","customer":11}}' http://certification.arthikatrading.com:81/cgi-bin/IHFTRestStreamer/getPosition --header 'Content-Type: application/json'
+$ curl -i --data '{"getPosition":{"user":"fedenice","password":"fedenice","customer":11}}' http://certification.arthikatrading.com:81/cgi-bin/IHFTRestStreamer/getPosition --header 'Content-Type: application/json'
+HTTP/1.1 200 OK
+Date: Thu, 02 Jul 2015 15:16:05 GMT
+Server: Apache/2.4.7 (Ubuntu)
+Transfer-Encoding: chunked
+Content-Type: application/json;charset=iso-8859-1
+
+{"getPositionResponse":{"heartbeat":{"asset":"ALL","security":"ALL","account":"ALL"},"timestamp":"1435850166.201552"}}
+{"getPositionResponse":{"heartbeat"{"asset":"ALL","security":"ALL","account":"ALL"},"timestamp":"1435850167.202402"}}
 ```
 
 ### Input parameters: getPosition
