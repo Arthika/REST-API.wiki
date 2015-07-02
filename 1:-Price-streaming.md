@@ -9,7 +9,7 @@ If a trading interface is configured in 'top of book' subscription mode, receive
 
 ## Examples  
 ### Top of Book (TOB) Streaming request
-```bash
+```javascript
 $ curl -i --data '{"getPrice":{"user":"fedenice","password":"fedenice","customer":11,"security":["EUR_USD","EUR_GBP"],"interface":"Baxter_CNX"}}' http://certification.arthikatrading.com:81/cgi-bin/IHFTRestStreamer/getPrice --header 'Content-Type: application/json'
 
 Date: Wed, 01 Jul 2015 16:04:25 GMT
@@ -22,7 +22,7 @@ Content-Type: application/json;charset=iso-8859-1
 {"getPriceResponse":{"tick":[{"security":"EUR_GBP","interface":"Baxter_CNX","price":"0.709830","pips":"5","liquidity":"1000000","side":"ask"},{"security":"EUR_GBP","interface":"Baxter_CNX","price":"0.709760","pips":"5","liquidity":"10000000","side":"bid"}],"timestamp":"1435766667.828558"}}
 ```
 ### Full Book Aggregated (FBA) Streaming request:
-```bash
+```javascript
 $ curl -i --data '{"getPrice":{"user":"fedenice","password":"fedenice","customer":11,"security":["EUR_USD"],"interface":"Baxter_CNX","granularity":"FBA","levels":3}}' http://certification.arthikatrading.com:81/cgi-bin/IHFTRestStreamer/getPrice --header 'Content-Type: application/json'
 
 HTTP/1.1 200 OK
