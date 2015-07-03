@@ -1,7 +1,7 @@
 Welcome to Arthika's API-REST wiki!
 ### API-REST Overview:
 
-[1. Prices, streaming mode](https://github.com/Arthika/API-REST/wiki/1:-Prices,-streaming-mode)  
+[1. Prices, streaming mode](https://github.com/Arthika/API-REST/wiki/1:-Price-streaming) 
 [2. Order status streaming](https://github.com/Arthika/API-REST/wiki/2:-Order-Status-Streaming)  
 [3. Order management](https://github.com/Arthika/API-REST/wiki/3:-Order-management)      
 [4. Position and accounting status streaming](https://github.com/Arthika/API-REST/wiki/4:-Position-Accounting-streaming)  
