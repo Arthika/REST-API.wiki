@@ -15,19 +15,19 @@ Server: Apache/2.4.7 (Ubuntu)
 Transfer-Encoding: chunked
 Content-Type: application/json;charset=iso-8859-1
 
-{"setOrderResponse":{"order":{"security":"EUR_USD","interface":"Baxter_CNX","quantity":"100000","side":"sell","type":"market","tempid":"1"},"timestamp":"1435823250.578115"}}
+{"setOrderResponse":{"order":{"security":"EUR_USD","interface":"Baxter_CNX","quantity":"100000","side":"buy","type":"market","tempid":"1"},"timestamp":"1435823250.578115"}}
 ```
 
-*  Sending a 100,000 EUR-USD 'Buy' order of type market, using a given venue connection and Prime Broker:
+*  Sending a 100,000 EUR-USD 'Sell' order of type market, using a given venue connection and Prime Broker:
 ```javascript
-$ curl -i --data '{"setOrder":{"user":"fedenice","password":"fedenice","customer":11,"order":[{"security":"EUR_USD","interface":"Baxter_CNX","quantity":100000,"side":"buy","type":"market"}]}}' http://certification.arthikatrading.com:81/fcgi-bin/IHFTRestAPI/setOrder --header 'Content-Type: application/json'
+$ curl -i --data '{"setOrder":{"user":"fedenice","password":"fedenice","customer":11,"order":[{"security":"EUR_USD","interface":"Baxter_CNX","quantity":100000,"side":"sell","type":"market"}]}}' http://certification.arthikatrading.com:81/fcgi-bin/IHFTRestAPI/setOrder --header 'Content-Type: application/json'
 HTTP/1.1 200 OK
 Date: Thu, 02 Jul 2015 15:23:19 GMT
 Server: Apache/2.4.7 (Ubuntu)
 Transfer-Encoding: chunked
 Content-Type: application/json;charset=iso-8859-1
 
-{"setOrderResponse":{"order":{"security":"EUR_USD","interface":"Baxter_CNX","quantity":"100000","side":"bid","type":"market","tempid":"2"},"timestamp":"1435850599.775699"}}
+{"setOrderResponse":{"order":{"security":"EUR_USD","interface":"Baxter_CNX","quantity":"100000","side":"sell","type":"market","tempid":"2"},"timestamp":"1435850599.775699"}}
 ```
 
 ## Reference
