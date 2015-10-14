@@ -21,7 +21,7 @@ Content-Type: application/json;charset=iso-8859-1
 {"getPriceResponse":{"heartbeat":{"security":["EUR_USD","EUR_GBP"],"tinterface":"Baxter_CNX"},"timestamp":"1435766667.326753"}}
 {"getPriceResponse":{"tick":[{"security":"EUR_GBP","tinterface":"Baxter_CNX","price":"0.709830","pips":"5","liquidity":"1000000","side":"ask"},{"security":"EUR_GBP","tinterface":"Baxter_CNX","price":"0.709760","pips":"5","liquidity":"10000000","side":"bid"}],"timestamp":"1435766667.828558"}}
 ```
-### Full Book Aggregated (FBA) Streaming request:
+### Full Aggregated Book (FAB) Streaming request:
 ```javascript
 $ curl -i --data '{"getPrice":{"user":"demo","token":"2CED987C005B12A7C45EE8009EC2797B1C8DACFF","security":["EUR_USD"],"tinterface":"Baxter_CNX","granularity":"FAB","levels":3}}' http://demo.arthikatrading.com:81/cgi-bin/IHFTRestStreamer/getPrice --header 'Content-Type: application/json'
 
