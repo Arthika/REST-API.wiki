@@ -38,40 +38,36 @@ Content-Type: application/json;charset=iso-8859-1
 ## Reference:
 ###Input: GetPrice
 GetPrice takes the following input parameters:
-* **user**: 	Required.	Trader login name assigned by the backend administrator.
-* **password**: 	Required.	SHA256 digest of the trader password.
-* **customer**: 	Required:	Customer code (an integer) assigned by Arthika Trading Solutions.
- 	 	Non-required:	At some broker customizations this parameter is internally set by the server.
+* **user**: 		Required.	Strategy login assigned by the backend administrator.
+* **token**: 		Required.	SHA1 digest of a challenge+password (please refer to authentication procedure).
 * **security**: 	Required.	List of securities/instruments whose prices will be streamed.
-* **interface**: 	Optional.	List of trading interfaces whose prices will be streamed.	
+* **tinterface**:	Optional.	List of trading interfaces whose prices will be streamed.	
  	 	Default value: 	All enabled trading interfaces	
 * **granularity**: 	Optional.	Aggregation level while streaming: "tob" (top of book) "fab" (full aggregated book) "fdb" (disaggregated)
    * When TOB granularity is set, single level ASK and BID level are streamed.
    * When FAB granularity is set, ASK price levels and BID price levels are streamed on any price/liquidity change for selected levels.
-   * When FDB granularity is set, ASK price levels and BID price levels are streamed on any price/liquidity change for selected levels OR on any provider/depth change on any affected quote.
-   * Default value: 	"TOB"	
-* **levels**: 	Optional.	Number of prices levels to be streamed for ASK and BID rates when a full book granularity is set.	
+   * Default value: 	"TOB" (top-of-book)	
+* **levels**: 		Optional.	Number of prices levels to be streamed for ASK and BID rates when a full book granularity is set.
  	 	Default value: 	3
+* **interval**: 	Optional.	Inter-message time interval (in milliseconds). When defined streamed prices are sent at a given rate to prevent high throughputs and overkilling a mobile data plan.
+ 	 	Default value: 	Prices are streamed in real-time (no interval is defined)
 
 ### Output: GetPriceResponse
 GetPriceResponse objects are continuously streamed. They can be of 'tick' or 'heartbeat' type and will always include a timestamp.
 
 * **tick:** Price tick object that includes a list of prices with following fields:
-  * **security:** Instrument name.
-  * **interface:**  Trading intarface name where price has been reported.
-  * **price:** Price or "level" of the instrument.
-  * **pips:** Number of decimals that defines the "pips" of the price
-  * **liquidity:** Total depth for this level.
-  * **side:** "ask" or "bid".
-  * **quotes :** Number of orders/quotes detected at this level. Only available with FDB granularity.
-  * **providers:** List with liquidity provider names associated to each quote. Only available with FDB granularity.
-  * **depth :** Liquidity/depth associated to each quote. Only available with FDB granularity.
+  * **security:** 	Instrument name.
+  * **tinterface:**  	Trading intarface name where price has been reported.
+  * **price:** 		Price or "level" of the instrument.
+  * **pips:** 		Number of decimals that defines the "pips" of the price
+  * **liquidity:** 	Total depth for this level.
+  * **side:** 		"ask" or "bid".
 
 * **heartbeat**: Keep alive object which is sent when there is no change in pricing during 50ms.
 It includes a list with all securities associated to the streaming with following fields:
 
-  * **security**: Instrument name.
-  * **interface**: Trading intarface name where price is being reported.
+  * **security**: 	List of instrument names.
+  * **tinterface**: 	List of trading intarface names where prices are being reported.
 
 * **timestamp**: Epoch time of the tick or heartbeat. Decimals define the number of micro-seconds. Integer part represents the seconds from "epoch" time.
 
