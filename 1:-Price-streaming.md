@@ -10,20 +10,20 @@ If a trading interface is configured in 'top of book' subscription mode, receive
 ## Examples  
 ### Top of Book (TOB) Streaming request
 ```javascript
-$ curl -i --data '{"getPrice":{"user":"fedenice","password":"fedenice","customer":11,"security":["EUR_USD","EUR_GBP"],"interface":"Baxter_CNX"}}' http://certification.arthikatrading.com:81/cgi-bin/IHFTRestStreamer/getPrice --header 'Content-Type: application/json'
+$ curl -i --data '{"getPrice":{"user":"demo","token":"2CED987C005B12A7C45EE8009EC2797B1C8DACFF","security":["EUR_USD","EUR_GBP"],"tinterface":"Baxter_CNX"}}' http://demo.arthikatrading.com:81/cgi-bin/IHFTRestStreamer/getPrice --header 'Content-Type: application/json'
 
 Date: Wed, 01 Jul 2015 16:04:25 GMT
 Server: Apache/2.4.7 (Ubuntu)
 Transfer-Encoding: chunked
 Content-Type: application/json;charset=iso-8859-1
 
-{"getPriceResponse":{"tick":[{"security":"EUR_GBP","interface":"Baxter_CNX","price":"0.709810","pips":"5","liquidity":"1000000","side":"ask"},{"security":"EUR_GBP","interface":"Baxter_CNX","price":"0.709740","pips":"5","liquidity":"500000","side":"bid"}],"timestamp":"1435766666.325391"}}
-{"getPriceResponse":{"heartbeat":{"security":["EUR_USD","EUR_GBP"],"interface":"Baxter_CNX"},"timestamp":"1435766667.326753"}}
-{"getPriceResponse":{"tick":[{"security":"EUR_GBP","interface":"Baxter_CNX","price":"0.709830","pips":"5","liquidity":"1000000","side":"ask"},{"security":"EUR_GBP","interface":"Baxter_CNX","price":"0.709760","pips":"5","liquidity":"10000000","side":"bid"}],"timestamp":"1435766667.828558"}}
+{"getPriceResponse":{"tick":[{"security":"EUR_GBP","tinterface":"Baxter_CNX","price":"0.709810","pips":"5","liquidity":"1000000","side":"ask"},{"security":"EUR_GBP","tinterface":"Baxter_CNX","price":"0.709740","pips":"5","liquidity":"500000","side":"bid"}],"timestamp":"1435766666.325391"}}
+{"getPriceResponse":{"heartbeat":{"security":["EUR_USD","EUR_GBP"],"tinterface":"Baxter_CNX"},"timestamp":"1435766667.326753"}}
+{"getPriceResponse":{"tick":[{"security":"EUR_GBP","tinterface":"Baxter_CNX","price":"0.709830","pips":"5","liquidity":"1000000","side":"ask"},{"security":"EUR_GBP","tinterface":"Baxter_CNX","price":"0.709760","pips":"5","liquidity":"10000000","side":"bid"}],"timestamp":"1435766667.828558"}}
 ```
 ### Full Book Aggregated (FBA) Streaming request:
 ```javascript
-$ curl -i --data '{"getPrice":{"user":"fedenice","password":"fedenice","customer":11,"security":["EUR_USD"],"interface":"Baxter_CNX","granularity":"FBA","levels":3}}' http://certification.arthikatrading.com:81/cgi-bin/IHFTRestStreamer/getPrice --header 'Content-Type: application/json'
+$ curl -i --data '{"getPrice":{"user":"demo","token":"2CED987C005B12A7C45EE8009EC2797B1C8DACFF","security":["EUR_USD"],"tinterface":"Baxter_CNX","granularity":"FAB","levels":3}}' http://demo.arthikatrading.com:81/cgi-bin/IHFTRestStreamer/getPrice --header 'Content-Type: application/json'
 
 HTTP/1.1 200 OK
 Date: Wed, 01 Jul 2015 16:08:26 GMT
@@ -31,9 +31,9 @@ Server: Apache/2.4.7 (Ubuntu)
 Transfer-Encoding: chunked
 Content-Type: application/json;charset=iso-8859-1
 
-{"getPriceResponse":{"tick":[{"security":"EUR_USD","interface":"Baxter_CNX","price":"1.107730","pips":"5","liquidity":"1000000","side":"ask"},{"security":"EUR_USD","interface":"Baxter_CNX","price":"1.107750","pips":"5","liquidity":"11000000","side":"ask"},{"security":"EUR_USD","interface":"Baxter_CNX","price":"1.107760","pips":"5","liquidity":"2000000","side":"ask"},{"security":"EUR_USD","interface":"Baxter_CNX","price":"1.107680","pips":"5","liquidity":"1000000","side":"bid"},{"security":"EUR_USD","interface":"Baxter_CNX","price":"1.107670","pips":"5","liquidity":"1000000","side":"bid"},{"security":"EUR_USD","interface":"Baxter_CNX","price":"1.107650","pips":"5","liquidity":"10000000","side":"bid"}],"timestamp":"1435766907.407126"}}
-{"getPriceResponse":{"heartbeat":{"security":"EUR_USD","interface":"Baxter_CNX"},"timestamp":"1435766908.408251"}}
-{"getPriceResponse":{"tick":[{"security":"EUR_USD","interface":"Baxter_CNX","price":"1.107670","pips":"5","liquidity":"4000000","side":"ask"},{"security":"EUR_USD","interface":"Baxter_CNX","price":"1.107680","pips":"5","liquidity":"11000000","side":"ask"},{"security":"EUR_USD","interface":"Baxter_CNX","price":"1.107740","pips":"5","liquidity":"1500000","side":"ask"},{"security":"EUR_USD","interface":"Baxter_CNX","price":"1.107570","pips":"5","liquidity":"11000000","side":"bid"},{"security":"EUR_USD","interface":"Baxter_CNX","price":"1.107550","pips":"5","liquidity":"3000000","side":"bid"},{"security":"EUR_USD","interface":"Baxter_CNX","price":"1.107520","pips":"5","liquidity":"2500000","side":"bid"}],"timestamp":"1435766908.409753"}}
+{"getPriceResponse":{"tick":[{"security":"EUR_USD","tinterface":"Baxter_CNX","price":"1.107730","pips":"5","liquidity":"1000000","side":"ask"},{"security":"EUR_USD","tinterface":"Baxter_CNX","price":"1.107750","pips":"5","liquidity":"11000000","side":"ask"},{"security":"EUR_USD","tinterface":"Baxter_CNX","price":"1.107760","pips":"5","liquidity":"2000000","side":"ask"},{"security":"EUR_USD","tinterface":"Baxter_CNX","price":"1.107680","pips":"5","liquidity":"1000000","side":"bid"},{"security":"EUR_USD","tinterface":"Baxter_CNX","price":"1.107670","pips":"5","liquidity":"1000000","side":"bid"},{"security":"EUR_USD","tinterface":"Baxter_CNX","price":"1.107650","pips":"5","liquidity":"10000000","side":"bid"}],"timestamp":"1435766907.407126"}}
+{"getPriceResponse":{"heartbeat":{"security":"EUR_USD","tinterface":"Baxter_CNX"},"timestamp":"1435766908.408251"}}
+{"getPriceResponse":{"tick":[{"security":"EUR_USD","tinterface":"Baxter_CNX","price":"1.107670","pips":"5","liquidity":"4000000","side":"ask"},{"security":"EUR_USD","tinterface":"Baxter_CNX","price":"1.107680","pips":"5","liquidity":"11000000","side":"ask"},{"security":"EUR_USD","tinterface":"Baxter_CNX","price":"1.107740","pips":"5","liquidity":"1500000","side":"ask"},{"security":"EUR_USD","tinterface":"Baxter_CNX","price":"1.107570","pips":"5","liquidity":"11000000","side":"bid"},{"security":"EUR_USD","tinterface":"Baxter_CNX","price":"1.107550","pips":"5","liquidity":"3000000","side":"bid"},{"security":"EUR_USD","tinterface":"Baxter_CNX","price":"1.107520","pips":"5","liquidity":"2500000","side":"bid"}],"timestamp":"1435766908.409753"}}
 ```
 ## Reference:
 ###Input: GetPrice
