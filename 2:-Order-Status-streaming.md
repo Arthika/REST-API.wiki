@@ -46,8 +46,8 @@ getOrderResponse objects are continuously streamed. They may consist of a list o
 **order**: Object that includes a list of orders with the following fields:
 
 * **tempid**:	Temporary ID assigned to order when 'setOrder' web-service was invoked.
-* **orderid**:	ID assigned by Arthika's system to identify this order. This ID must be used to cancel or replace this order (by 'cancelOrder' and 'modifyOrder' web services)
-* **fixid**:	ID assined by the venue to this order. Only relevant for backoffice management.
+* **orderid**:	ID assigned by Arthika's system to identify this order. This ID is always the same after an order cancelation or modification ('cancelOrder' and 'modifyOrder' web services), so user can always identify uniquely each order.
+* **fixid**:	ID assined by the venue to this order. This ID must be used to cancel or replace this order (by 'cancelOrder' and 'modifyOrder' web services)
 * **account**:	Name of the account where settlement whill be done after order execution.
 * **tinterface**:	Name of the trading intarface used to route the order.
 * **security**:	Instrument name.
