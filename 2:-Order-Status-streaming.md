@@ -11,18 +11,18 @@
 
 ### Order status request, polling
 ```javascript
-$ curl -i --data '{"getOrder":{"user":"fedenice","password":"fedenice","customer":11}}' http://certification.arthikatrading.com:81/fcgi-bin/IHFTRestAPI/getOrder --header 'Content-Type: application/json'
+$ curl -i --data '{"getOrder":{"user":"demo","token":"FD4EAB8DF82691E8942F1A0C314FD48F6563B994"}}' http://demo.arthikatrading.com:81/fcgi-bin/IHFTRestAPI/getOrder --header 'Content-Type: application/json'
 HTTP/1.1 200 OK
 Date: Thu, 02 Jul 2015 07:13:43 GMT
 Server: Apache/2.4.7 (Ubuntu)
 Transfer-Encoding: chunked
 Content-Type: application/json;charset=iso-8859-1
 
-{"getOrderResponse":{"order":{"tempid":"2","orderid":"TRD_20150701231612203_0128","fixid":"TRD_20150701231612203_0128","account":"Baxter","interface":"Baxter_CNX","security":"EUR_USD","pips":"5","quantity":"100000","side":"ask","type":"market","finishedprice":"1.104590","finishedquantity":"100000","commcurrency":"USD","commission":"10.000000","priceatstart":"1.104590","userparam":"0","status":"executed"},"timestamp":"1435821223.136320"}}
+{"getOrderResponse":{"order":{"tempid":"2","orderid":"TRD_20150701231612203_0128","fixid":"TRD_20150701231612203_0128","account":"Baxter","tinterface":"Baxter_CNX","security":"EUR_USD","pips":"5","quantity":"100000","side":"buy","type":"market","finishedprice":"1.104590","finishedquantity":"100000","commcurrency":"USD","commission":"10.000000","priceatstart":"1.104590","userparam":"0","status":"executed"},"timestamp":"1435821223.136320"}}
 ```
 ### Order status request, streaming (Only changes)
 ```javascript
-$ curl -i --data '{"getOrder":{"user":"fedenice","password":"fedenice","customer":11,"security":["EUR_USD","EUR_GBP"],"interface":"Baxter_CNX"}}' http://certification.arthikatrading.com:81/cgi-bin/IHFTRestStreamer/getOrder --header 'Content-Type: application/json'
+$ curl -i --data '{"getOrder":{"user":"demo","password":"FD4EAB8DF82691E8942F1A0C314FD48F6563B994","security":["EUR_USD","EUR_GBP"],"tinterface":"Baxter_CNX"}}' http://demo.arthikatrading.com:81/cgi-bin/IHFTRestStreamer/getOrder --header 'Content-Type: application/json'
 
 HTTP/1.1 200 OK
 Date: Thu, 02 Jul 2015 07:44:58 GMT
@@ -36,29 +36,38 @@ Content-Type: application/json;charset=iso-8859-1
 
 ###Input: getOrder
 getOrder takes the following input parameters:
-* **user**: 		*Required*.	Trader login name assigned by the backend administrator.
-* **password**: 	*Required*.	SHA256 digest of the trader password.
-* **customer**: 	*Required*.	Customer code (an integer) assigned by Arthika Trading Solutions.
-* **interface**: 	*Optional*.	List of trading interfaces order changes will be streamed.	
+* **user**: 		*Required*.	Strategy login assigned by the backend administrator.
+* **token**: 		*Required*.	SHA1 digest of a challenge + strategy password (please refer to authentication procedure)
+* **tinterface**: 	*Optional*.	List of trading interfaces whose order changes will be streamed.	
 
 ### Output: getOrderResponse
 getOrderResponse objects are continuously streamed. They may consist of a list of order changes or a heartbeat, both  followed by a timestamp.
 
 **order**: Object that includes a list of orders with the following fields:
-	
+
+* tempid:	Temporary ID assigned to order when 'setOrder' web-service was invoked.
+* orderid:	ID assigned by Arthika's system to identify this order. This ID must be used to cancel or replace this order (by 'cancelOrder' and 'modifyOrder' web services)
+* fixid:	ID assined by the venue to this order. Only relevant for backoffice management.
+* account:	Name of the account where settlement whill be done after order execution.
+* tinterface:	Name of the trading intarface used to route the order.
 * security:	Instrument name.
-* interface:	Trading intarface name where price has been reported.
-* price:		Price or "level" of the instrument.
 * pips:		Number of decimals that defines the "pips" of the price.
-* liquidity:	Total depth for this level.
-* side:		"ask" or "bid".
-* quotes:	Only available with FDB granularity. Number of orders/quotes detected at this level.
-* providers:	Only available with FDB granularity. List with liquidity provider names associated to each quote.
-* depth:	Only available with FDB granularity. Liquidity/depth associated to eacg quote.
+* quantity:	Amount of the order (of the security).
+* side:		"buy" or "sell".
+* type:		"market" or "limit".
+* limitprice:	Limit price assigned to a 'limit' order.
+* timeinforce:	"day", "good till cancel", "inmediate or cancel" or "fill or kill".
+* finishedprice:	Final negotiated price when an order has been executed.
+* finishedquantity:	Final negotiated quantity when an order has been executed.
+* commcurrency:	Asset to be used to apply the commission ("EUR", "USD", ...)
+* commission:	Commission amount to be applied to an executed order (at defined 'commcurrency' asset/currency).
+* userparam:	User-defined parameter (an integer) that user defined when order was placed (with 'setOrder' web service)
+* status:	Current status of the order: "invalid", "in flux", "pending", "indetermined", "executed", "canceled", "rejected", "error while sending", "replaced to a new order", "replaced to cancel status" or "cancelled by user".
+* reason:	(When defined) a descriptive message indicating why the order reached defined 'status'.
 
-**heartbeat**: 	Keep alive object which is sent when there is no change in orders during 500ms. It includes a list of all trading interfaces associated to the streaming with following fields:
+**heartbeat**: 	Keep alive object which is sent when there is no change in orders during 1000ms. It includes a list of all trading interfaces associated to the streaming with following fields:
 
-* interface:	Trading interface from which price is being reported.
+* tinterface:	List of trading interface whose orders are being reported.
 
 **timestamp**:		Epoch time of the orders or heartbeat. Decimals define the number of micro-seconds. Integer part represents the seconds from "epoch" time.
 
