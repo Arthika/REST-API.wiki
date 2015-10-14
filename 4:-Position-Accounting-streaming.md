@@ -50,7 +50,7 @@ Content-Type: application/json;charset=iso-8859-1
     * **equity**:	M2M of the position.
     * **freemargin**:	Available margin for trading, in percent (available equity).	
 
-* **heartbeat**: 	Keep alive object which is sent when there is no change in orders during 50ms.
+* **heartbeat**: 	Keep alive object which is sent when there is no change in orders during 1000ms.
 It includes a list of all accounts associated to the streaming with following fields:
 
-* *timestamp*:		Epoch time of the orders or heartbeat. Decimals define the number of micro-seconds. Integer part represents the seconds from "epoch" time.
+* **timestamp**:	Epoch time of the orders or heartbeat. Decimals define the number of micro-seconds. Integer part represents the seconds from "epoch" time.
