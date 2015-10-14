@@ -63,7 +63,7 @@ GetPriceResponse objects are continuously streamed. They can be of 'tick' or 'he
   * **liquidity:** 	Total depth for this level.
   * **side:** 		"ask" or "bid".
 
-* **heartbeat**: Keep alive object which is sent when there is no change in pricing during 50ms.
+* **heartbeat**: Keep alive object which is sent when there is no change in pricing during 1000ms.
 It includes a list with all securities associated to the streaming with following fields:
 
   * **security**: 	List of instrument names.
