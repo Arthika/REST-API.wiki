@@ -8,7 +8,7 @@
 
 *  Sending a 100,000 EUR-USD 'Buy' order of type market, using a given venue connection and Prime Broker:  
 ```javascript
-$ curl -i --data '{"setOrder":{"user":"demo","password":"FD4EAB8DF82691E8942F1A0C314FD48F6563B994","order":[{"security":"EUR_USD","tinterface":"Baxter_CNX","quantity":100000,"side":"buy","type":"market"}]}}' http://demo.arthikatrading.com:81/fcgi-bin/IHFTRestAPI/setOrder --header 'Content-Type: application/json'
+$ curl -i --data '{"setOrder":{"user":"demo","token":"FD4EAB8DF82691E8942F1A0C314FD48F6563B994","order":[{"security":"EUR_USD","tinterface":"Baxter_CNX","quantity":100000,"side":"buy","type":"market"}]}}' http://demo.arthikatrading.com:81/fcgi-bin/IHFTRestAPI/setOrder --header 'Content-Type: application/json'
 HTTP/1.1 200 OK
 Date: Thu, 02 Jul 2015 07:47:30 GMT
 Server: Apache/2.4.7 (Ubuntu)
