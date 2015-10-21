@@ -42,15 +42,14 @@ setOrder take the following input parameters:
     * **quantity**: 	Required.	Number of security items to be bought/sell.
     * **side**: 		Required.	"buy" or "sell".
     * **type**: 		Required.	"market" or "limit".
-    * **timeinforce**:	Optional.	"day", "good till cancel", "inmediate or cancel" or "fill or kill".
-    * **price**: 		Optional.	Can be set only with "limit" orders. Defines the price to be reached before executing the order. If price is not reached, order will remain "pending" till expiration time will be reached. Default value: 	Trading interface with the top-of-book price (best price).
+    * **timeinforce**:	Optional.	"day", "good till cancel", "inmediate or cancel" or "fill or kill". Default value: "fill or kill".
+    * **price**: 		Optional.	Can be set only with "limit" orders. Defines the price to be reached before executing the order. If price is not reached, order will remain "pending" till expiration time will be reached. Default value: Trading interface with the top-of-book price (best price).
     * **expiration**: 	Optional.	Can be set only with "limit" orders. Defines the maximum time in seconds that order can exist as 'pending'. When expiration time is reached, order is self-destroyed. Default value: 	Trading interface with the top-of-book price (best price).
     * **param**: 	 	Optional.	Private parameter defined by the user for custom usage (must be an integer).
 
 ### Output: setOrderResponse
   * **result**: 	Error code.
   * **message**: 	String with the result message in case of error.
-
   * **order**: 		List of created orders with following fields:
       * **security**: 	Security/instrument applied for the order.
       * **tinterface**: 	Trading interface where order will be routed through.
@@ -75,7 +74,6 @@ cancelOrder take the following input parameters:
 ### Output: cancelOrderResponse
   * **result**: 	Error code.
   * **message**: 	String with the result message in case of error.
-
   * **order**: 		List of cancelled orders with following fields:
       * **fixid**: 		Fix ID identifiying the order to be cancelled.
       * **result**: 		String indicating the result of this operation, that can be an error or "cancel requested" if cancelation is in progress.
@@ -92,7 +90,6 @@ cancelOrder take the following input parameters:
 ### Output: modifyOrderResponse
   * **result**: 	Error code.
   * **message**: 	String with the result message in case of error.
-
   * **order**: 		List of modified orders with following fields:
       * **fixid**: 		Fix ID identifiying the order to be modified.
       * **result**: 		String indicating the result of this operation, that can be an error or "modify requested" if modification is in progress.
