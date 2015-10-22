@@ -47,8 +47,8 @@ Content-Type: application/json;charset=iso-8859-1
     * **pips**:		Number of decimals that defines the "pips" of the price.
 
 * **accounting**: Object that includes global accounting information. The currency of these fields depends on the denomination currency (usually USD):
-    * **strategyPL**:	Equity of the strategy (that can be considered the strategy P&L).
-    * **totalequity**:	Total equity of all user strategies (that can be considered the user P&L).
+    * **strategyPL**:	Equity of the strategy (that can be considered the 'strategy P&L').
+    * **totalequity**:	Total equity from all user strategies (that can be considered the final 'user P&L').
     * **usedmargin**:	Equity used in open positions (considering all asset and security positions).
     * **freemargin**:	Equity available for trading (this equals to 'totalequity' minus 'usedmargin'). All strategies of the same user share the equity (and therefore the 'freemargin').
 
