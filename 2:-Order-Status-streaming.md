@@ -39,6 +39,7 @@ getOrder takes the following input parameters:
 * **user**: 		*Required*.	Strategy login assigned by the backend administrator.
 * **token**: 		*Required*.	SHA1 digest of a challenge + strategy password (please refer to authentication procedure)
 * **tinterface**: 	*Optional*.	List of trading interfaces whose order changes will be streamed.	
+* **interval**:         *Optional*.     Inter-message time interval (in milliseconds). When defined streamed orders are sent at a given rate to prevent high throughputs and overkilling a mobile data plan. Default value: Orders are streamed in real-time (no interval is defined) when any change in an order is detected.
 
 ### Output: getOrderResponse
 getOrderResponse objects are continuously streamed. They may consist of a list of order changes or a heartbeat, both  followed by a timestamp.
