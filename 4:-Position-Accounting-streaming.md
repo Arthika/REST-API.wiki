@@ -35,20 +35,22 @@ Content-Type: application/json;charset=iso-8859-1
 * **assetposition**: 	Object that includes a list of open 'cash' positions with following fields:	
     * **account**:	Account name of the prime broker account where position is opened.
     * **asset**:	Name of the asset with the opened 'cash' position.
-    * **exposure**:	Total amount of the opened position.
-    * **equity**:		M2M of the opened position.
-    * **totalexposure**:Total position amount considering all security positions based on this asset.
-    * **freemargin**:	Available margin for trading, in percent (available equity).	
+    * **exposure**:	Total amount of the opened position (in 'asset' units).
+    * **totalrisk**:    Total position amount considering the asset exposure and all security positions based on this asset (see 'securityposition' object).
 
-* **securityposition**: 	Object that includes a list of open 'swap' positions with following fields:	
-    * **account**:	Account name of the prime broker account where position is opened.
+* **securityposition**: Object that includes a list 'swap' positions with following fields:	
+    * **account**:	Account name of the prime broker account where position is opened. A special '<AGGREGATED>' account will be provided with the sum of all account positions.
     * **security**:	Name of the security with the opened 'swap' position.
     * **exposure**:	Total amount of the opened position.
     * **side**:		Side of the position ("buy" or "sell").
     * **price**:	Closed price of the position.
     * **pips**:		Number of decimals that defines the "pips" of the price.
-    * **equity**:	M2M of the position.
-    * **freemargin**:	Available margin for trading, in percent (available equity).	
+
+* **accounting**: Object that includes global accounting information. The currency of these fields depends on the denomination currency (usually USD):
+    * **strategyPL**:	Equity of the strategy (that can be considered the strategy P&L).
+    * **totalequity**:	Total equity of all user strategies (that can be considered the user P&L).
+    * **usedmargin**:	Equity used in open positions (considering all asset and security positions).
+    * **freemargin**:	Equity available for trading (this equals to 'totalequity' minus 'usedmargin'). All strategies of the same user share the equity (and therefore the 'freemargin').
 
 * **heartbeat**: 	Keep alive object which is sent when there is no change in orders during 1000ms.
 It includes a list of all accounts associated to the streaming with following fields:
