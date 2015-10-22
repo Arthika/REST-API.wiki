@@ -28,6 +28,7 @@ Content-Type: application/json;charset=iso-8859-1
 * **asset**: 	*Optional.*	List of assets where detected accounting changes/events will be streamed. When non defined all assets will be used.
 * **security**: *Optional.*	List of securities where detected accounting changes/events will be streamed. When non defined all securities will be used.
 * **account**: 	*Optional.*	List of accounts where detected accounting changes/events will be streamed. When non defined all accounts will be used.
+* **interval**:         *Optional*.     Inter-message time interval (in milliseconds). When defined streamed positions are sent at a given rate to prevent high throughputs and overkilling a mobile data plan. Default value: Positions are streamed in real-time (no interval is defined) when any change on a position is detected.
 
 ### Output parameters: getPositionResponse
 *getPositionResponse* is continuously streamed. It can include a list of accounting changes/event or heartbeats. It also includes a timestamp.
