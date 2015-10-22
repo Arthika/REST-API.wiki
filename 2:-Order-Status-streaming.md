@@ -70,6 +70,7 @@ getOrderResponse objects are continuously streamed. They may consist of a list o
 
 **heartbeat**: 	Keep alive object which is sent when there is no change in orders during 1000ms. It includes a list of all trading interfaces associated to the streaming with following fields:
 
+* **security**:	        List of securitoes whose orders are being reported.
 * **tinterface**:	List of trading interface whose orders are being reported.
 
 **timestamp**:		Epoch time of the orders or heartbeat. Decimals define the number of micro-seconds. Integer part represents the seconds from "epoch" time.
