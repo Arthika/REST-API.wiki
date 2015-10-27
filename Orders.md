@@ -98,8 +98,9 @@ Content-Type: application/json;charset=iso-8859-1
 
 ... more responses ...
 ```
+## getOrder web-service:  
 
-###Input: getOrder
+###Request: getOrder
 getOrder takes the following input parameters:
 * **user**: 		*Required*.	Strategy login assigned by the backend administrator.
 * **token**: 		*Required*.	SHA1 digest of a challenge + strategy password (please refer to authentication procedure)
@@ -108,7 +109,7 @@ getOrder takes the following input parameters:
 * **type**:             *Optional*.     List of types that will be streamed. It can be "pending", "indetermined", "executed", "canceled" and "rejected". For example: To stream only executed order, set 'type' to 'executed'. Default value: All defined types.
 * **interval**:         *Optional*.     Inter-message time interval (in milliseconds). When defined streamed orders are sent at a given rate to prevent high throughputs and overkilling a mobile data plan. Default value: Orders are streamed in real-time (no interval is defined) when any change in an order is detected.
 
-### Output: getOrderResponse
+### Response: getOrderResponse
 getOrderResponse objects are continuously streamed. They may consist of a list of order changes or a heartbeat, both  followed by a timestamp.
 
 **order**: Object that includes a list of orders with the following fields:
@@ -139,15 +140,3 @@ getOrderResponse objects are continuously streamed. They may consist of a list o
 * **tinterface**:	List of trading interface whose orders are being reported.
 
 **timestamp**:		Epoch time of the orders or heartbeat. Decimals define the number of micro-seconds. Integer part represents the seconds from "epoch" time.
-
-###Output Example
-```
-{"getOrderResponse":{
-   "order":[ ... ],
-   "timestamp":"1430489371.836482"}}
-{"getOrderResponse":{
-   "heartbeat":[{"interface":"TI1"},{"interface":"TI2"}]
-   "timestamp":"1430489367.384523"}}
-
-... more JSON objects ...
-```
