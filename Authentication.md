@@ -14,10 +14,11 @@
 Authentication calculation sample for user 'demo' and password 'demo':
 
     * Returned challenge : 8508C8D20447C2F5008FB6276DEB30CA73B57AE0
-    * Challenge response : SHA1 ( 8508C8D20447C2F5008FB6276DEB30CA73B57AE0 concatenated with 64656D6F ) = D211D1D54391DA4C00538DA273F38E400D597527
-    * Returned token : **927814C103AAF349D435659059BCCEAD9A91C8E9**
+    * Challenge response : SHA1 ( 8508C8D20447C2F5008FB6276DEB30CA73B57AE0 concatenated with 64656D6F ) 
+                         = D211D1D54391DA4C00538DA273F38E400D597527
+    * Returned token     : 927814C103AAF349D435659059BCCEAD9A91C8E9
 
-Challenge responde can be calculated at <http://cnp-wireless.com/Tools/sha1-luhn.php>
+Challenge responde can be calculated at:  <http://cnp-wireless.com/Tools/sha1-luhn.php>
 
 ## Examples  
 
