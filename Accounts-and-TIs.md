@@ -57,14 +57,13 @@ Content-Type: application/json;charset=iso-8859-1
 }
 ```
 
-## getAccount() web-service  
+## getAccount()  
 
 ###Request: getAccount object  
 
 * **user**: 		Required.	Strategy login assigned by the backend administrator.
 * **token**: 		Required.	SHA1 digest of a challenge+password (please refer to authentication procedure).
-* **account**:		Optional.	List of accounts to ask for.  
-					Default value: 	All enabled accounts	
+* **account**:		Optional.	List of accounts to ask for. _Default value_: All  
 
 ### Response: getAccountResponse object  
 
@@ -79,14 +78,13 @@ Content-Type: application/json;charset=iso-8859-1
 
 * **timestamp**: Epoch time of the response. Decimals define the number of micro-seconds. Integer part represents the seconds from "epoch" time.
 
-## getInterface() web-service  
+## getInterface()  
 
 ###Request: getInterface object  
 
 * **user**: 		Required.	Strategy login assigned by the backend administrator.
 * **token**: 		Required.	SHA1 digest of a challenge+password (please refer to authentication procedure).
-* **tinterface**:	Optional.	List of trading interfaces (TIs) to ask for.  
-					Default value: 	All enabled trading interfaces.
+* **tinterface**:	Optional.	List of trading interfaces (TIs) to ask for. _Default value_: All.  
 
 ### Response: getInterfaceResponse object  
 
