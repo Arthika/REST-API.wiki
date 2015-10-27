@@ -2,7 +2,7 @@
 
 * Streaming order service provides a constant flow of events when there is a change in the status of any order or trade.
 * Polling (non-streaming) order service provides a list with current pending orders and last executed trades.
-* The first streaming response will be a message with all pending and executed orders (a snapshot), so user do not need to call previously the polling service.
+* The first streaming response will be a message with all pending and executed orders (a snapshot), so user does not need to call previously the polling service.
 * Trading strategies should open a single stream to receive all order events from different trading interfaces.
 * Minimum latency is provided by this service to increase execution probability and cancel/modification latency of any order.
 * While streaming, JSON heartbeat objects are sent if there are no changes on any order during a second.
