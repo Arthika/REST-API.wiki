@@ -71,7 +71,7 @@ Content-Type: application/json;charset=iso-8859-1
 ###Request: getAuthorizationToken object  
 
 * **user**: 		Required.	Strategy login assigned by the backend administrator.
-* **challengeresp**: 	Required.	SHA1 ( 'challenge' concatenated with 'strategy_password' )
+* **challengeresp**: 	Required.	SHA1('challenge' concatenated with 'strategy_password')
 
 ### Response: getAuthorizationTokenResponse object  
 
