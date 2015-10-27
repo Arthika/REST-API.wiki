@@ -62,7 +62,7 @@ Content-Type: application/json;charset=iso-8859-1
 ###Request: getAccount object  
 
 * **user**: 		Required.	Strategy login assigned by the backend administrator.
-* **token**: 		Required.	SHA1 digest of a challenge+password (please refer to authentication procedure).
+* **token**: 		*Required*.	Token obtained during the [authentication procedure](https://github.com/Arthika/API-REST/wiki/Authentication).
 * **account**:		Optional.	List of accounts to ask for. _Default value_: All  
 
 ### Response: getAccountResponse object  
@@ -83,7 +83,7 @@ Content-Type: application/json;charset=iso-8859-1
 ###Request: getInterface object  
 
 * **user**: 		Required.	Strategy login assigned by the backend administrator.
-* **token**: 		Required.	SHA1 digest of a challenge+password (please refer to authentication procedure).
+* **token**: 		*Required*.	Token obtained during the [authentication procedure](https://github.com/Arthika/API-REST/wiki/Authentication).
 * **tinterface**:	Optional.	List of trading interfaces (TIs) to ask for. _Default value_: All.  
 
 ### Response: getInterfaceResponse object  
