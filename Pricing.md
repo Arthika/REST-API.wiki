@@ -61,6 +61,8 @@ Content-Type: application/json;charset=iso-8859-1
       "tinterface": [ "Baxter_CNX" ] }, 
    "timestamp": "1445950415.901413" } 
 }
+
+... more responses ...
 ```
 
 ### Full Aggregated Book (FAB) streaming request:
@@ -126,6 +128,52 @@ Content-Type: application/json;charset=iso-8859-1
       "security": [ "EUR_USD" ], 
       "tinterface": [ "Baxter_CNX" ] }, 
    "timestamp": "1445950618.953761" } 
+}
+
+... more responses ...
+```
+
+### Top of Book (TOB) polling request  
+
+```javascript
+$ curl -i --data '{"getPrice":{"user":"demo","token":"927814C103AAF349D435659059BCCEAD9A91C8E9","security":["EUR_USD","EUR_GBP"]}}' http://demo.arthikatrading.com:81/fcgi-bin/IHFTRestAPI/getPrice --header 'Content-Type: application/json'
+
+Date: Wed, 01 Jul 2015 00:00:00 GMT
+Server: Apache/2.4.7 (Ubuntu)
+Transfer-Encoding: chunked
+Content-Type: application/json;charset=iso-8859-1
+
+{ "getPriceResponse": { 
+   "tick": [ 
+      { "security": "EUR_USD", 
+        "tinterface": "Baxter_CNX", 
+        "price": 1.105680, 
+        "pips": 5, 
+        "liquidity": 1000000, 
+        "side": "ask" },  
+        
+      { "security": "EUR_USD", 
+        "tinterface": "Baxter_CNX", 
+        "price": 1.105850, 
+        "pips": 5, 
+        "liquidity": 10000000, 
+        "side": "bid" },  
+        
+      { "security": "EUR_GBP", 
+        "tinterface": "Baxter_CNX", 
+        "price": 0.721250, 
+        "pips": 5, 
+        "liquidity": 10000000, 
+        "side": "ask" },  
+        
+      { "security": "EUR_GBP", 
+        "tinterface": "Baxter_CNX", 
+        "price": 0.721220, 
+        "pips": 5, 
+        "liquidity": 1000000, 
+        "side": "bid" } ], 
+        
+   "timestamp": "1445950414.901344" }
 }
 ```
 
