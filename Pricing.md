@@ -190,12 +190,10 @@ Content-Type: application/json;charset=iso-8859-1
    * When TOB granularity is set, single level ASK and BID level are returned.
    * When FAB granularity is set, ASK price levels and BID price levels are streamed on any price/liquidity change for selected levels.
    * Default value: 	"TOB" (top-of-book)	
-* **levels**: 		Optional.	Number of prices levels to be returned for ASK and BID rates when a full book granularity is set.    
-					Default value: 	3
-* **interval**: 	Optional.	Only available for streaming service. Inter-message time interval (in milliseconds). When defined streamed prices are sent at a given rate to prevent high throughputs and overkilling a mobile data plan. Minimum value: 100, Maximum value: 10000. If a zero value is set, real-time pricing is returned.
-					Default value: 	Prices are streamed in real-time (interval==0)
+* **levels**: 		Optional.	Number of prices levels to be returned for ASK and BID rates when a full book granularity is set. Default value: 	3
+* **interval**: 	Optional.	Only available for streaming service. Inter-message time interval (in milliseconds). When defined streamed prices are sent at a given rate to prevent high throughputs and overkilling a mobile data plan. Minimum value: 100, Maximum value: 10000. If a zero value is set, real-time pricing is returned. Default value: 	Prices are streamed in real-time (interval==0)
 
-### Output: getPriceResponse  
+### Response: getPriceResponse  
 
 getPriceResponse objects can contain a 'tick', a 'heartbeat' and a 'timestamp' object. Heartbeat objects are only returned on streaming services.
 
