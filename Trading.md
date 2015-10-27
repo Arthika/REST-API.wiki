@@ -63,7 +63,7 @@ Content-Type: application/json;charset=iso-8859-1
 ###Request: setOrder
 
 * **user**: 		*Required*.	Strategy login assigned by the backend administrator.
-* **token**: 		*Required*.	Token obtained during the (Authentication [authentication procedure])
+* **token**: 		*Required*.	Token obtained during the [authentication procedure](https://github.com/Arthika/API-REST/wiki/Authentication)
 * **order**:            *Required*.	List of orders to be created (one or more orders). Each order will have following fields:
     * **security**: 	Required.	Security/instrument to be applied for this order.
     * **tinterface**: 	Optional.	Trading interface where order will be routed through. Default value: 	Trading interface with the best top-of-book price (best price).
