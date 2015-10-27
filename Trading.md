@@ -63,7 +63,7 @@ Content-Type: application/json;charset=iso-8859-1
 ###Request: setOrder
 
 * **user**: 		*Required*.	Strategy login assigned by the backend administrator.
-* **token**: 		*Required*.	Token obtained during the [authentication procedure](https://github.com/Arthika/API-REST/wiki/Authentication)
+* **token**: 		*Required*.	Token obtained during the [authentication procedure](https://github.com/Arthika/API-REST/wiki/Authentication).
 * **order**:            *Required*.	List of orders to be created (one or more orders). Each order will have following fields:
     * **security**: 	Required.	Security/instrument to be applied for this order.
     * **tinterface**: 	Optional.	Trading interface where order will be routed through. Default value: 	Trading interface with the best top-of-book price (best price).
@@ -75,7 +75,8 @@ Content-Type: application/json;charset=iso-8859-1
     * **expiration**: 	Optional.	Can be set only with "limit" orders. Defines the maximum time in seconds that order can exist as 'pending'. When expiration time is reached, order is self-destroyed. Default value: 	Trading interface with the top-of-book price (best price).
     * **param**: 	Optional.	Private parameter defined by the user for custom usage (must be an integer).
 
-### Output: setOrderResponse
+### Response: setOrderResponse
+
   * **result**: 	Error code.
   * **message**: 	String with the result message in case of error.
   * **order**: 		List of created orders with following fields:
@@ -93,29 +94,34 @@ Content-Type: application/json;charset=iso-8859-1
       * **tempid**: 	Temporary order ID assigned by Arthika system.
       * **result**: 	"order requested" when order was received by Arthika system to be processed, or an error.
 
-###Input: cancelOrder
-cancelOrder take the following input parameters:
+## cancelOrder()
+
+###Request: cancelOrder
+
 * **user**: 		*Required*.	Strategy login assigned by the backend administrator.
-* **token**: 		*Required*.	SHA1 digest of the challenge + strategy password (please refer to authentication procedure)
+* **token**: 		*Required*.	Token obtained during the [authentication procedure](https://github.com/Arthika/API-REST/wiki/Authentication).
 * **fixid**:            *Required*. 	List of orders to be cancelled (one or more orders). Each order will be defined by the Fix ID field returned by getOrder web service (streaming or polling)
 
-### Output: cancelOrderResponse
+### Response: cancelOrderResponse
   * **result**: 	Error code.
   * **message**: 	String with the result message in case of error.
   * **order**: 		List of cancelled orders with following fields:
       * **fixid**: 		Fix ID identifiying the order to be cancelled.
       * **result**: 		String indicating the result of this operation, that can be an error or "cancel requested" if cancelation is in progress.
 
-###Input: modifyOrder
-cancelOrder take the following input parameters:
+## modifyOrder()
+
+###Request: modifyOrder
+
 * **user**: 		*Required*.	Strategy login assigned by the backend administrator.
-* **token**: 		*Required*.	SHA1 digest of the challenge + strategy password (please refer to authentication procedure)
+* **token**: 		*Required*.	Token obtained during the [authentication procedure](https://github.com/Arthika/API-REST/wiki/Authentication).
 * **order**:            *Required*. 	List of pending orders to be modified (one or more orders). Each order will have following fields:
       * **fixid**:            *Required*. 	Fix ID field returned by getOrder web service (streaming or polling) after order was launched by 'setOrder' web service.
       * **price**:            *Required*. 	New price to be applied in the order.
       * **quantity**:         *Required*. 	New quantity to be applied in the order.
 
-### Output: modifyOrderResponse
+### Response: modifyOrderResponse
+
   * **result**: 	Error code.
   * **message**: 	String with the result message in case of error.
   * **order**: 		List of modified orders with following fields:
