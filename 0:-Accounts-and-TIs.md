@@ -57,26 +57,43 @@ Content-Type: application/json;charset=iso-8859-1
 }
 ```
 
-## Reference:  
+## getAccount() web-service  
 
-###Input: getAccount  
+###Request: getAccount object  
 
-GetPrice takes the following input parameters:
 * **user**: 		Required.	Strategy login assigned by the backend administrator.
 * **token**: 		Required.	SHA1 digest of a challenge+password (please refer to authentication procedure).
 * **account**:		Optional.	List of accounts to ask for.  
 					Default value: 	All enabled accounts	
 
-### Output: getAccountResponse
+### Response: getAccountResponse object  
 
 * **account:** Object that includes a list of accounts with following fields:  
 
-  * **name:**		Account name. This name will be used by many API web-services.
+  * **name:**		Account name. This name will be used by other web-services.
   * **description:**  	Account description (usually a null string).
-  * **style:** 		Style of accounting used by this account. It can be 'treasury' or 'margin'.
+  * **style:** 		Style of accounting used by this account. It can be "treasury" or "margin".
   * **leverage:** 	Global leverage that is used for margin calculation.
-  * **settlement:** 	Settlement mode used when orders are executed. It can be 'spot' or 'single swap'.
-  * **rollover:** 	When settlement mode is 'single swap', this field defines the rollover period for each swap.
+  * **settlement:** 	Settlement mode used when orders are executed. It can be "spot" or "single swap".
+  * **rollover:** 	When settlement mode is "single swap", this field defines the rollover period for each swap. It can be "no rollover", "daily", "weekly" or "monthly".
 
 * **timestamp**: Epoch time of the response. Decimals define the number of micro-seconds. Integer part represents the seconds from "epoch" time.
 
+## getInterface() web-service  
+
+###Request: getInterface object  
+
+* **user**: 		Required.	Strategy login assigned by the backend administrator.
+* **token**: 		Required.	SHA1 digest of a challenge+password (please refer to authentication procedure).
+* **tinterface**:	Optional.	List of trading interfaces (TIs) to ask for.  
+					Default value: 	All enabled trading interfaces.
+
+### Response: getInterfaceResponse object  
+
+* **tinterface:** Object that includes a list of trading interfaces with following fields:  
+
+  * **name:**		Trading interface name. This name will be used by other web-services.
+  * **description:**  	Trading interface description (usually a null string).
+  * **commissions:** 	Method applied to calculate commissions. It can be "charged at denomination currency", "charged at base asset on each trade", "charged at term asset on each trade", "charged in USD" or "no commissions are calculated".
+
+* **timestamp**: Epoch time of the response. Decimals define the number of micro-seconds. Integer part represents the seconds from "epoch" time.
