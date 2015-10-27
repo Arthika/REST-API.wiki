@@ -184,7 +184,7 @@ Content-Type: application/json;charset=iso-8859-1
 * **user**: 		Required.	Strategy login assigned by the backend administrator.
 * **token**: 		Required.	SHA1 digest of a challenge+password (please refer to authentication procedure).
 * **security**: 	Required.	List of securities/instruments whose prices will be returned.
-* **tinterface**:	Optional.	List of trading interfaces whose prices will be returned. _Default value_: All	
+* **tinterface**:	Optional.	List of trading interfaces whose prices will be returned. _Default value_: All
 * **granularity**: 	Optional.	Aggregation level of the prices: "tob" (top of book) "fab" (full aggregated book). _Default value_: "tob" (top-of-book).  
 
    * When TOB granularity is set, single level ASK and BID level are returned.
