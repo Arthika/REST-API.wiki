@@ -2,6 +2,7 @@
 
 * Streaming pricing/rates service provides a constant flow of ticks when there is a change in the price of selected securities.
 * Polling (non-streaming) pricing/rates service provides most current pricing for all selected securities.
+* The first streaming response will be a message with all prices (a snapshot), so user does not need to call previously the polling service (initial prices).
 * Trading strategies should open a single stream to receive all ticks from different trading interfaces.
 * Minimum latency is provided by this service to increase execution probability and minimize tick-to-trade time.
 * While streaming, JSON heartbeat objects are sent if there is no price change during a second.
