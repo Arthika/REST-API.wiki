@@ -183,7 +183,7 @@ Content-Type: application/json;charset=iso-8859-1
 ###Request: getPrice  
 
 * **user**: 		Required.	Strategy login assigned by the backend administrator.
-* **token**: 		Required.	SHA1 digest of a challenge+password (please refer to authentication procedure).
+* **token**: 		*Required*.	Token obtained during the [authentication procedure](https://github.com/Arthika/API-REST/wiki/Authentication).
 * **security**: 	Required.	List of securities/instruments whose prices will be returned.
 * **tinterface**:	Optional.	List of trading interfaces whose prices will be returned. _Default value_: All
 * **granularity**: 	Optional.	Aggregation level of the prices: "tob" (top of book) "fab" (full aggregated book). _Default value_: "tob" (top-of-book).  
