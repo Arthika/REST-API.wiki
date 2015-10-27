@@ -197,7 +197,7 @@ Content-Type: application/json;charset=iso-8859-1
 
 ### Output: getPriceResponse  
 
-In streaming service getPriceResponse objects are continuously returned. They can contain a 'tick' or 'heartbeat' object and it will always include a timestamp.
+getPriceResponse objects can contain a 'tick', a 'heartbeat' and a 'timestamp' object. Heartbeat objects are only returned on streaming services.
 
 * **tick:** Price tick object that includes a list of prices with following fields:  
 
@@ -208,11 +208,10 @@ In streaming service getPriceResponse objects are continuously returned. They ca
   * **liquidity:** 	Total depth for this level.
   * **side:** 		"ask" or "bid".
 
-* **heartbeat**: Keep alive object which is sent when there is no change in pricing during 1000ms.
+* **heartbeat**: Keep alive object which is sent when there is no change in pricing during a second.
 It includes a list with all securities associated to the streaming with following fields:
 
   * **security**: 	List of instrument names.
   * **tinterface**: 	List of trading intarface names where prices are being reported.
 
 * **timestamp**: Epoch time of the tick or heartbeat. Decimals define the number of micro-seconds. Integer part represents the seconds from "epoch" time.
-
