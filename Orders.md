@@ -104,7 +104,7 @@ Content-Type: application/json;charset=iso-8859-1
 ###Request: getOrder
 getOrder takes the following input parameters:
 * **user**: 		*Required*.	Strategy login assigned by the backend administrator.
-* **token**: 		*Required*.	SHA1 digest of a challenge + strategy password (please refer to authentication procedure)
+* **token**: 		*Required*.	Token obtained during the [authentication procedure](https://github.com/Arthika/API-REST/wiki/Authentication).
 * **security**: 	*Optional*.	List of securities whose order changes will be streamed. Default value: All securities.	
 * **tinterface**: 	*Optional*.	List of trading interfaces whose order changes will be streamed. Default value: All trading interfaces.
 * **type**:             *Optional*.     List of types that will be streamed. It can be "pending", "indetermined", "executed", "canceled" and "rejected". For example: To stream only executed order, set 'type' to 'executed'. Default value: All defined types.
