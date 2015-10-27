@@ -2,11 +2,12 @@ Welcome to Arthika's API-REST wiki!
 
 ### API-REST Overview:
 
+[1. Authentication](https://github.com/Arthika/API-REST/wiki/Authentication)    
 [2. Accounts and trading interfaces](https://github.com/Arthika/API-REST/wiki/Accounts-and-TIs)    
-[3. Price streaming](https://github.com/Arthika/API-REST/wiki/1:-Price-streaming)    
-[4. Order status streaming](https://github.com/Arthika/API-REST/wiki/2:-Order-Status-Streaming)    
-[5. Order management](https://github.com/Arthika/API-REST/wiki/3:-Order-placing)    
-[6. Position and accounting status streaming](https://github.com/Arthika/API-REST/wiki/4:-Position-Accounting-streaming)    
+[3. Pricing](https://github.com/Arthika/API-REST/wiki/Pricing)    
+[4. Order status](https://github.com/Arthika/API-REST/wiki/Orders)    
+[5. Trading](https://github.com/Arthika/API-REST/wiki/Trading)    
+[6. Position and accounting](https://github.com/Arthika/API-REST/wiki/Position-and-Accounting)    
 
 ### General API considerations
 
