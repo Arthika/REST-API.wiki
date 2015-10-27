@@ -128,31 +128,35 @@ Content-Type: application/json;charset=iso-8859-1
    "timestamp": "1445950618.953761" } 
 }
 ```
-## Reference:
-###Input: GetPrice
-GetPrice takes the following input parameters:
+
+## getPrice web-service:  
+
+###Request: getPrice  
+
 * **user**: 		Required.	Strategy login assigned by the backend administrator.
 * **token**: 		Required.	SHA1 digest of a challenge+password (please refer to authentication procedure).
-* **security**: 	Required.	List of securities/instruments whose prices will be streamed.
-* **tinterface**:	Optional.	List of trading interfaces whose prices will be streamed.	
- 	 	Default value: 	All enabled trading interfaces	
-* **granularity**: 	Optional.	Aggregation level while streaming: "tob" (top of book) "fab" (full aggregated book) "fdb" (disaggregated)
-   * When TOB granularity is set, single level ASK and BID level are streamed.
+* **security**: 	Required.	List of securities/instruments whose prices will be returned.
+* **tinterface**:	Optional.	List of trading interfaces whose prices will be returned.	
+ 	 				Default value: 	All enabled trading interfaces	
+* **granularity**: 	Optional.	Aggregation level of the prices: "tob" (top of book) "fab" (full aggregated book).  
+   * When TOB granularity is set, single level ASK and BID level are returned.
    * When FAB granularity is set, ASK price levels and BID price levels are streamed on any price/liquidity change for selected levels.
    * Default value: 	"TOB" (top-of-book)	
-* **levels**: 		Optional.	Number of prices levels to be streamed for ASK and BID rates when a full book granularity is set.
- 	 	Default value: 	3
-* **interval**: 	Optional.	Inter-message time interval (in milliseconds). When defined streamed prices are sent at a given rate to prevent high throughputs and overkilling a mobile data plan.
- 	 	Default value: 	Prices are streamed in real-time (no interval is defined)
+* **levels**: 		Optional.	Number of prices levels to be returned for ASK and BID rates when a full book granularity is set.    
+					Default value: 	3
+* **interval**: 	Optional.	Only available for streaming service. Inter-message time interval (in milliseconds). When defined streamed prices are sent at a given rate to prevent high throughputs and overkilling a mobile data plan. Minimum value: 100, Maximum value: 10000. If a zero value is set, real-time pricing is returned.
+					Default value: 	Prices are streamed in real-time (interval==0)
 
-### Output: GetPriceResponse
-GetPriceResponse objects are continuously streamed. They can be of 'tick' or 'heartbeat' type and will always include a timestamp.
+### Output: getPriceResponse  
 
-* **tick:** Price tick object that includes a list of prices with following fields:
+In streaming service getPriceResponse objects are continuously returned. They can contain a 'tick' or 'heartbeat' object and it will always include a timestamp.
+
+* **tick:** Price tick object that includes a list of prices with following fields:  
+
   * **security:** 	Instrument name.
-  * **tinterface:**  	Trading intarface name where price has been reported.
+  * **tinterface:**  	Trading intarface name where price has been reported. Please refer to getInterface() web-service.
   * **price:** 		Price or "level" of the instrument.
-  * **pips:** 		Number of decimals that defines the "pips" of the price
+  * **pips:** 		Number of decimals that defines the "pips" of the price.
   * **liquidity:** 	Total depth for this level.
   * **side:** 		"ask" or "bid".
 
