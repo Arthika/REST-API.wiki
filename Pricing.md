@@ -177,21 +177,21 @@ Content-Type: application/json;charset=iso-8859-1
 }
 ```
 
-## getPrice web-service:  
+## getPrice()
 
 ###Request: getPrice  
 
 * **user**: 		Required.	Strategy login assigned by the backend administrator.
 * **token**: 		Required.	SHA1 digest of a challenge+password (please refer to authentication procedure).
 * **security**: 	Required.	List of securities/instruments whose prices will be returned.
-* **tinterface**:	Optional.	List of trading interfaces whose prices will be returned.	
- 	 				Default value: 	All enabled trading interfaces	
-* **granularity**: 	Optional.	Aggregation level of the prices: "tob" (top of book) "fab" (full aggregated book).  
+* **tinterface**:	Optional.	List of trading interfaces whose prices will be returned. _Default value_: All	
+* **granularity**: 	Optional.	Aggregation level of the prices: "tob" (top of book) "fab" (full aggregated book). _Default value_: "tob" (top-of-book).  
+
    * When TOB granularity is set, single level ASK and BID level are returned.
    * When FAB granularity is set, ASK price levels and BID price levels are streamed on any price/liquidity change for selected levels.
-   * Default value: 	"TOB" (top-of-book)	
-* **levels**: 		Optional.	Number of prices levels to be returned for ASK and BID rates when a full book granularity is set. Default value: 	3
-* **interval**: 	Optional.	Only available for streaming service. Inter-message time interval (in milliseconds). When defined streamed prices are sent at a given rate to prevent high throughputs and overkilling a mobile data plan. Minimum value: 100, Maximum value: 10000. If a zero value is set, real-time pricing is returned. Default value: 	Prices are streamed in real-time (interval==0)
+
+* **levels**: 		Optional.	Number of prices levels to be returned for ASK and BID rates when a full book granularity is set. _Default value_: 3
+* **interval**: 	Optional.	Only available for streaming service. Inter-message time interval (in milliseconds). When defined streamed prices are sent at a given rate to prevent high throughputs and overkilling a mobile data plan. Minimum value: 100, Maximum value: 10000. If a zero value is set, real-time pricing is returned. _Default value_: 0  (prices are streamed in real-time).
 
 ### Response: getPriceResponse  
 
