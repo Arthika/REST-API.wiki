@@ -18,7 +18,7 @@ Authentication calculation sample for user 'demo' and password 'demo':
                          = D211D1D54391DA4C00538DA273F38E400D597527
     * Returned token     : 927814C103AAF349D435659059BCCEAD9A91C8E9
 
-Challenge responde can be calculated at:  <http://cnp-wireless.com/Tools/sha1-luhn.php>
+Challenge response can be easily calculated with this online tool:  <http://cnp-wireless.com/Tools/sha1-luhn.php>
 
 ## Examples  
 
