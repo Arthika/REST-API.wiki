@@ -1,7 +1,7 @@
 ## General Information:
 
-* These services provides global information about the prime broker accounts available in the systems, as well all trading interfaces (TI) available for trading.
-* Rest of web-services objects in the API will refer to these accounts and TIs, so these services will be tipically called at the beginning.
+* These services provides global information about available prime broker accounts in the system, as well all available trading interfaces (TIs) which can be used for trading purposes.
+* Rest of web-services objects in the API will refer to these accounts and TIs, therefore these services will be tipically called at the beginning of the execution.
 
 ## Examples  
 
