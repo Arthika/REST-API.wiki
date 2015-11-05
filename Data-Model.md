@@ -9,6 +9,7 @@ Before operating in these FX markets, any user should first undertand following 
 [3. Trading interface (TI)](https://github.com/Arthika/API-REST/wiki/TI) : Communication channel (often called a FIX connection) between the venue and ACTP. By these channels prices are sent from the venue to ACTP and orders are sent from ACTP to the venues.    
 [4. Strategy (AU or Accounting Unit)](https://github.com/Arthika/API-REST/wiki/AU) : Algorithm or program developed by a trader which receives prices from ACTP and send orders to the ACPT (ACPT will route these prices and orders between the venues to/from the strategy).    
 [5. Equity pool (EP)](https://github.com/Arthika/API-REST/wiki/EP) : Set of strategies who shares equity and margin in order to operate in different markets.    
+[6. Common trading concepts] : Assets(https://github.com/Arthika/API-REST/wiki/Asset), securities(https://github.com/Arthika/API-REST/wiki/Security), trades(https://github.com/Arthika/API-REST/wiki/Trade), orders(https://github.com/Arthika/API-REST/wiki/Order), positions(https://github.com/Arthika/API-REST/wiki/Positions)...    
     
 
 ## Data Model
