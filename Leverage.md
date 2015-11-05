@@ -14,10 +14,10 @@ Leverage allows a trader to open positions with a higher [total-risk](https://gi
 
 If platform denomination currency is EUR, following calculations can be done:
 
-Maximum **total-risk** that trader can reach in USD = 100K x 40 = 4.0M (USD)
-Maximum **total-risk** that trader can reach in EUR = 4.0M x (1 / 1.11111) = 3,600,003 (EUR) (about 3.6M EUR)    
-**Available margin** in USD =  4.0M - 10K = 3990K (USD)
-**Available margin** in EUR = (4.0M - 10K) x (1 / 1.11111) = 3,591,003 (EUR)
+**Maximum total-risk** that trader can reach in USD = 100K x 40 = 4.0M (USD)    
+**Maximum total-risk** that trader can reach in EUR = 4.0M x (1 / 1.11111) = 3,600,003 (EUR) (about 3.6M EUR)    
+**Available margin** in USD =  4.0M - 10K = 3990K (USD)    
+**Available margin** in EUR = (4.0M - 10K) x (1 / 1.11111) = 3,591,003 (EUR)    
 
 This means that trader (the trading strategy) can send an order to buy USD with a maximum quantity of 3990K.
 
