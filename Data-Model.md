@@ -1,8 +1,8 @@
 ## Platform Concepts
 
-Arthika's algorithm currency trading platform (called ACTP) allows any user user can operate in different trading markets (actually FX markets, but upcoming new markets on next releases) by using automated trading algorithms (strategies).
+Arthika's algorithm currency trading platform (called ACTP) allows any user operate in different trading markets  by using automated trading algorithms (trading strategies).
 
-Before operating in these FX markets, any user should first undertand following main concepts used by the Arthika's trading platform (ACTP):
+Before trading in these markets, all users should undertand following main concepts used by the Arthika's trading platform (ACTP):
 
 [1. Prime broker account (PB Account)](https://github.com/Arthika/API-REST/wiki/PB-Account) : Account provided by a licensed brokerage where the trader deposits his funds (used for trading).    
 [2. Venue](https://github.com/Arthika/API-REST/wiki/Venue) : Trading system where orders from traders are matched (executed) and, therefore, traders obtain their profits or their loses.    
