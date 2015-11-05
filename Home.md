@@ -2,12 +2,13 @@ Welcome to Arthika's API-REST wiki!
 
 ### API-REST Overview:
 
-[1. Authentication](https://github.com/Arthika/API-REST/wiki/Authentication)    
-[2. Accounts and trading interfaces](https://github.com/Arthika/API-REST/wiki/Accounts-and-TIs)    
-[3. Pricing](https://github.com/Arthika/API-REST/wiki/Pricing)    
-[4. Order status](https://github.com/Arthika/API-REST/wiki/Orders)    
-[5. Trading](https://github.com/Arthika/API-REST/wiki/Trading)    
-[6. Position and accounting](https://github.com/Arthika/API-REST/wiki/Position-and-Accounting)    
+[1. Trading concepts and data model](https://github.com/Arthika/API-REST/wiki/Data-Model)    
+[2. Authentication](https://github.com/Arthika/API-REST/wiki/Authentication)    
+[3. Accounts and trading interfaces](https://github.com/Arthika/API-REST/wiki/Accounts-and-TIs)    
+[4. Pricing](https://github.com/Arthika/API-REST/wiki/Pricing)    
+[5. Order status](https://github.com/Arthika/API-REST/wiki/Orders)    
+[6. Trading](https://github.com/Arthika/API-REST/wiki/Trading)    
+[7. Position and accounting](https://github.com/Arthika/API-REST/wiki/Position-and-Accounting)    
 
 ### General API considerations
 
