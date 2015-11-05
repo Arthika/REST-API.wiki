@@ -15,4 +15,4 @@ Before operating in these FX markets, any user should first undertand following 
 
 Once previous trading concepts has been understood, the Arthika's data model is shown the following figure:
     
-[[data_model_1.png]]    
+[[images/data_model_1.png]]    
