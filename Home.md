@@ -2,7 +2,7 @@ Welcome to Arthika's API-REST wiki!
 
 ### API-REST Overview:
 
-[1. Platform concepts and datamodel](https://github.com/Arthika/API-REST/wiki/Data-Model)    
+[1. Platform concepts and data-model](https://github.com/Arthika/API-REST/wiki/Data-Model)    
 [2. Authentication](https://github.com/Arthika/API-REST/wiki/Authentication)    
 [3. Accounts and trading interfaces](https://github.com/Arthika/API-REST/wiki/Accounts-and-TIs)    
 [4. Pricing](https://github.com/Arthika/API-REST/wiki/Pricing)    
