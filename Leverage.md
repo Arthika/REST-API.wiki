@@ -1,6 +1,6 @@
-## Leverage
+## Leverage and Maximum total-risk
 
-Leverage is a platform-parameter associated with a [PB account](https://github.com/Arthika/API-REST/wiki/PB-Account).    
+Leverage is a platform-parameter associated with a [PB account](https://github.com/Arthika/API-REST/wiki/PB-Account) that determines the maximum total-risk that a trader can reach.    
 
 The maximum leverage parameter is agreed between the trader and the prime broker.    
 Leverage allows a trader to open positions with a higher [total-risk](https://github.com/Arthika/API-REST/wiki/Total-Risk) than the equity deposited in the [account](https://github.com/Arthika/API-REST/wiki/PB-Account).    
