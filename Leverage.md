@@ -7,18 +7,14 @@ Leverage allows a trader to open positions with a higher [total-risk](https://gi
 
 #### Example
 
-1. Suppose a defined leverage of 40
-2. Suppose that current cash in the account is 100,000 USD (== 100K USD)
-3. Suppose current EUR_USD market price is 1.11111
-4. Suppose there is a cash open position (spot market) of 10,000 USD (== 10K USD)
-
-If platform denomination currency is EUR, following calculations can be done:
-
-**Maximum total-risk** that trader can reach in USD = 100K x 40 = 4.0M (USD)    
-**Maximum total-risk** that trader can reach in EUR = 4.0M x (1 / 1.11111) = 3,600,003 (EUR) (about 3.6M EUR)    
+1. Suppose a defined leverage of 40    
+2. Suppose that current cash in the account is 100K EUR    
+3. Suppose current EUR_USD market price is 1.13200    
+4. Suppose there is a USD cash open position (spot market) of 500K USD    
     
-**Available margin** (calculated in USD) =  4.0M - 10K = 3,990K (USD)    
-**Available margin** (calculated in EUR) = (4.0M - 10K) x (1 / 1.11111) = 3,591,003 (EUR)    
+If platform denomination currency is EUR, following calculations can be done:    
+    
+**Maximum total-risk** that trader can reach in USD = 100K x 1.13200 x 40 = 4,528K USD (about 4.5M USD)   
+**Available margin** (in USD) =  4,528K - 500K = 4,028K USD    
 
-This means that trader (the trading strategy) can send an order to buy USD with a maximum quantity of 3,990K or an order to buy EUR a maximum quantity of 3,590K, **but not both simoultaneously**.
-
+This means that trader (the trading strategy) can send an order to buy USD with a maximum quantity of 4,028K.
