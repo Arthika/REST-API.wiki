@@ -10,7 +10,7 @@ Leverage allows a trader to open positions with a higher [total-risk](https://gi
 1. Suppose a defined leverage of 40
 2. Suppose that current cash in the account is 100,000 USD (== 100K USD)
 3. Suppose current EUR_USD market price is 1.11111
-4. Suppose there are an open position of 10,000 USD (== 10K USD)
+4. Suppose there is a cash open position (spot market) of 10,000 USD (== 10K USD)
 
 If platform denomination currency is EUR, following calculations can be done:
 
