@@ -1,4 +1,4 @@
-## Leverage and Maximum total-risk
+## Leverage and Available Margin
 
 Leverage is a platform-parameter associated with a [PB account](https://github.com/Arthika/API-REST/wiki/PB-Account) that determines the maximum total-risk that a trader can reach.    
 
