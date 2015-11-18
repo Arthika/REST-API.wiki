@@ -23,27 +23,39 @@ Content-Type: application/json;charset=iso-8859-1
 
 { "getPositionResponse": { 
 
+   "accounting": { 
+   
+      "m2mcurrency": "EUR", 
+      "strategyPL": 9.049119, 
+      "totalequity": 9.049119, 
+      "usedmargin": 2499.773772, 
+      "freemargin": -2490.724653 }, 
+
    "assetposition": [ 
    
       { "account": "Baxter", 
         "asset": "EUR", 
         "exposure": 0.000000, 
-        "totalrisk": 100000.000000 }, 
+        "totalrisk": 100000.000000,
+        "pl": 100000.000000 }, 
         
       { "account": "<AGGREGATED>", 
         "asset": "EUR", 
         "exposure": 0.000000, 
-        "totalrisk": 100000.000000 }, 
+        "totalrisk": 100000.000000,
+        "pl": 100000.000000 }, 
         
       { "account": "Baxter", 
         "asset": "USD", 
         "exposure": 21.000000, 
-        "totalrisk": -110498.000000 }, 
+        "totalrisk": -110498.000000,
+        "pl": -103285.242458 }, 
         
       { "account": "<AGGREGATED>", 
         "asset": "USD", 
         "exposure": 21.000000, 
-        "totalrisk": -110498.000000 } ], 
+        "totalrisk": -110498.000000,
+        "pl": -103285.242458 } ], 
 
    "securityposition": [ 
    
@@ -52,21 +64,16 @@ Content-Type: application/json;charset=iso-8859-1
         "exposure": 100000.000000, 
         "side": "buy", 
         "price": 1.105190, 
-        "pips": 5 }, 
+        "pips": 5,
+        "pl": -12.348273 }, 
         
       { "account": "<AGGREGATED>", 
         "security": "EUR_USD", 
         "exposure": 100000.000000, 
         "side": "buy", 
         "price": 1.105190, 
-        "pips": 5 } ], 
-
-   "accounting": { 
-   
-      "strategyPL": 9.049119, 
-      "totalequity": 9.049119, 
-      "usedmargin": 2499.773772, 
-      "freemargin": -2490.724653 }, 
+        "pips": 5,
+        "pl": -12.348273 } ], 
 
    "timestamp": "1445962494.648742" } 
 }
@@ -93,11 +100,19 @@ Content-Type: application/json;charset=iso-8859-1
 
 *getPositionResponse* can include a list of accounting changes/event or heartbeats. It also includes a timestamp.
 
+* **accounting**: Object that includes global accounting information. The currency of these fields depends on the denomination currency (usually USD):
+    * **m2mcurrency**:	Denomination currency of the system (usually 'EUR' or 'USD'). Following amounts are expressed in this asset.
+    * **strategyPL**:	Equity of the strategy (that can be considered the 'strategy P&L').
+    * **totalequity**:	Total equity from all user strategies (that can be considered the final 'user P&L').
+    * **usedmargin**:	Equity used in open positions (considering all asset and security positions).
+    * **freemargin**:	Equity available for trading (this equals to 'totalequity' minus 'usedmargin'). All strategies of the same user share the equity (and therefore the 'freemargin').
+
 * **assetposition**: 	Object that includes a list of open 'cash' positions with following fields:	
     * **account**:	Account name of the prime broker account where position is opened.
     * **asset**:	Name of the asset with the opened 'cash' position.
     * **exposure**:	Total amount of the opened position (in 'asset' units).
     * **totalrisk**:    Total position amount considering the asset exposure and all security positions based on this asset (see 'securityposition' object).
+    * **pl**:		Mark2market of this position calculated in the 'denomiation currency'.
 
 * **securityposition**: Object that includes a list 'swap' positions with following fields:	
     * **account**:	Account name of the prime broker account where position is opened. A special '<AGGREGATED>' account will be provided with the sum of all account positions.
@@ -106,12 +121,7 @@ Content-Type: application/json;charset=iso-8859-1
     * **side**:		Side of the position ("buy" or "sell").
     * **price**:	Closed price of the position.
     * **pips**:		Number of decimals that defines the "pips" of the price.
-
-* **accounting**: Object that includes global accounting information. The currency of these fields depends on the denomination currency (usually USD):
-    * **strategyPL**:	Equity of the strategy (that can be considered the 'strategy P&L').
-    * **totalequity**:	Total equity from all user strategies (that can be considered the final 'user P&L').
-    * **usedmargin**:	Equity used in open positions (considering all asset and security positions).
-    * **freemargin**:	Equity available for trading (this equals to 'totalequity' minus 'usedmargin'). All strategies of the same user share the equity (and therefore the 'freemargin').
+    * **pl**:		Mark2market of profit/loss that will be obtained if the position would be closed (calculated in the 'denomiation currency').
 
 * **heartbeat**: 	Keep alive object which is sent when there is no change in orders during 1000ms.
 It includes a list of all accounts associated to the streaming with following fields:
