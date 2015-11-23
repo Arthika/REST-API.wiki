@@ -8,5 +8,9 @@ A foreign exchange swap has two legs—a spot transaction and a forward transact
 
 In Arthika's trading platform a 'single swap' is a unique foreign exchange swap, for a specific security, which is recalculated when a new swap, over the same security, is traded
 
+Opened swaps can be easily checked at Arthka's Trading Platform GUI:
+
+[[images/gui_au_swap.png]]
+
 
 #### Example
