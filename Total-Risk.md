@@ -10,6 +10,7 @@ Positions are opened per [prime-broker account](https://github.com/Arthika/REST-
 Total-risk is not usually considered for the denomination currency which, by default, is not a risky asset.
 All total-risks (per asset and account and aggregated per asset) can be found in the GUI:
 
+[[images/gui_au_total_risk.png]]
 
 #### Example
 
