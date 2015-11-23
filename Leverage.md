@@ -7,7 +7,7 @@ Leverage allows a trader to open positions with a higher [total-risk](https://gi
 
 Leverage can be easily configured at Arthika's Trading Platform backoffice GUI:
 
-[[images/gui_account_ leverage.png]]
+[[images/gui_account_leverage.png]]
 
 #### Example
 
