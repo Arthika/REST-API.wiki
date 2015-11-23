@@ -1,4 +1,4 @@
-#### Spot
+## Spot
 
 A spot contract, spot transaction, or simply 'spot', is a contract of buying or selling a commodity, security or currency for settlement (payment and delivery) on the spot date. 
 In the spot market, or cash market financial, instruments or commodities are traded for immediate delivery.
