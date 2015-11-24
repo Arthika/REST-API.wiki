@@ -32,7 +32,7 @@ When an order is executed, the resulting **trade** will have the following param
 * **Time-in-force**:	When an order is received by the venue, its execution might take some time. This parameter defines some conditions to control the execution of an order. Typical time-in-force type are: "day", "good till cancel", "inmediate or cancel" or "fill or kill".
 * **Finished price**:	Final negotiated price when the order was executed.
 * **Finished quantity**:	Final negotiated quantity when an order was executed. The finished quantity can differ from the requested amount in the original order depending on the time-in-force applied.
-* **Commission currency**:	Asset to be used to apply the commission ("EUR", "USD", ...)
+* **Commission currency**:	[Asset](https://github.com/Arthika/REST-API/wiki/Asset) to be used to apply the commission ("EUR", "USD", ...)
 * **Commission**:	Commission amount to be applied to an executed order (at defined 'commcurrency' asset/currency).
 * **Status**:	Status of the order or trade: "invalid", "in flux", "pending", "indetermined", "executed", "canceled", "rejected", "error while sending", "replaced to a new order", "replaced to cancel status" or "cancelled by user".
 * **Reason**:	Descriptive message indicating why the order reached defined 'status'.
