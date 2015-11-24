@@ -6,7 +6,7 @@ Each communication channel allow receiving prices from the market and sending [o
 
 All trading interfaces can be easily configured at Arthika's trading platform's GUI:
 
-[[images/gui_account_tis.png]]
+[[images/gui_accounts_tis.png]]
 
 Each TI has many parameters:
 
