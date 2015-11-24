@@ -1,4 +1,4 @@
-## General Information:  
+## General Information:
 
 * Streaming pricing/rates service provides a constant flow of ticks when there is a change in the price of selected securities.
 * Polling (non-streaming) pricing/rates service provides most current pricing for all selected securities.
@@ -9,11 +9,11 @@
 * The "granularity" defines the book levels to be returned in the response.
 * Maximum granularity depends on the 'maximum subscription mode' configured on each trading interface.
 If a trading interface is configured in 'top of book' subscription mode, received ticks in the streaming will have a 'top of book' granularity.
-* Tipically a trading strategy will send new orders when a price change is detected.  
+* Typically a trading strategy will send new orders when a price change is detected.
 
-## Examples  
+## Examples
 
-### Top of Book (TOB) streaming request  
+### Top of Book (TOB) streaming request
 
 ```javascript
 $ curl -i --data '{"getPrice":{"user":"demo","token":"927814C103AAF349D435659059BCCEAD9A91C8E9","security":["EUR_USD","EUR_GBP"],"tinterface":"Baxter_CNX"}}' http://demo.arthikatrading.com:81/cgi-bin/IHFTRestStreamer/getPrice --header 'Content-Type: application/json'
@@ -23,44 +23,44 @@ Server: Apache/2.4.7 (Ubuntu)
 Transfer-Encoding: chunked
 Content-Type: application/json;charset=iso-8859-1
 
-{ "getPriceResponse": { 
-   "tick": [ 
-      { "security": "EUR_USD", 
-        "tinterface": "Baxter_CNX", 
-        "price": 1.105680, 
-        "pips": 5, 
-        "liquidity": 1000000, 
-        "side": "ask" },  
-        
-      { "security": "EUR_USD", 
-        "tinterface": "Baxter_CNX", 
-        "price": 1.105850, 
-        "pips": 5, 
-        "liquidity": 10000000, 
-        "side": "bid" },  
-        
-      { "security": "EUR_GBP", 
-        "tinterface": "Baxter_CNX", 
-        "price": 0.721250, 
-        "pips": 5, 
-        "liquidity": 10000000, 
-        "side": "ask" },  
-        
-      { "security": "EUR_GBP", 
-        "tinterface": "Baxter_CNX", 
-        "price": 0.721220, 
-        "pips": 5, 
-        "liquidity": 1000000, 
-        "side": "bid" } ], 
-        
+{ "getPriceResponse": {
+   "tick": [
+      { "security": "EUR_USD",
+        "tinterface": "Baxter_CNX",
+        "price": 1.105680,
+        "pips": 5,
+        "liquidity": 1000000,
+        "side": "ask" },
+
+      { "security": "EUR_USD",
+        "tinterface": "Baxter_CNX",
+        "price": 1.105850,
+        "pips": 5,
+        "liquidity": 10000000,
+        "side": "bid" },
+
+      { "security": "EUR_GBP",
+        "tinterface": "Baxter_CNX",
+        "price": 0.721250,
+        "pips": 5,
+        "liquidity": 10000000,
+        "side": "ask" },
+
+      { "security": "EUR_GBP",
+        "tinterface": "Baxter_CNX",
+        "price": 0.721220,
+        "pips": 5,
+        "liquidity": 1000000,
+        "side": "bid" } ],
+
    "timestamp": "1445950414.901344" }
 }
- 
-{ "getPriceResponse": {  
-   "heartbeat": { 
-      "security": [ "EUR_USD", "EUR_GBP" ], 
-      "tinterface": [ "Baxter_CNX" ] }, 
-   "timestamp": "1445950415.901413" } 
+
+{ "getPriceResponse": {
+   "heartbeat": {
+      "security": [ "EUR_USD", "EUR_GBP" ],
+      "tinterface": [ "Baxter_CNX" ] },
+   "timestamp": "1445950415.901413" }
 }
 
 ... more responses ...
@@ -76,65 +76,65 @@ Server: Apache/2.4.7 (Ubuntu)
 Transfer-Encoding: chunked
 Content-Type: application/json;charset=iso-8859-1
 
-{ "getPriceResponse": 
-   { "tick": [ 
-      { "security": "EUR_USD", 
-        "tinterface": 
-        "Baxter_CNX", 
-        "price": 1.105760, 
-        "pips": 5, 
-        "liquidity": 1000000, 
-        "side": "ask" }, 
-        
-      { "security": "EUR_USD", 
-        "tinterface": "Baxter_CNX", 
-        "price": 1.105770, 
-        "pips": 5, 
-        "liquidity": 1000000, 
-        "side": "ask" },  
-        
-      { "security": "EUR_USD", 
-        "tinterface": "Baxter_CNX", 
-        "price": 1.105780, 
-        "pips": 5, 
-        "liquidity": 5000000, 
-        "side": "ask" },  
-        
-      { "security": "EUR_USD", 
-        "tinterface": "Baxter_CNX", 
-        "price": 1.105850, 
-        "pips": 5, 
-        "liquidity": 10000000, 
-        "side": "bid" },  
-        
-      { "security": "EUR_USD", 
-        "tinterface" : "Baxter_CNX", 
-        "price": 1.105800, 
-        "pips": 5, 
-        "liquidity": 10000000, 
-        "side": "bid" },  
-        
-      { "security": "EUR_USD", 
-        "tinterface": "Baxter_CNX", 
-        "price": 1.105690, 
-        "pips": 5, 
-        "liquidity": 1000000, 
-        "side": "bid" } ], 
-        
-   "timestamp": "1445950617.953625" } 
+{ "getPriceResponse":
+   { "tick": [
+      { "security": "EUR_USD",
+        "tinterface":
+        "Baxter_CNX",
+        "price": 1.105760,
+        "pips": 5,
+        "liquidity": 1000000,
+        "side": "ask" },
+
+      { "security": "EUR_USD",
+        "tinterface": "Baxter_CNX",
+        "price": 1.105770,
+        "pips": 5,
+        "liquidity": 1000000,
+        "side": "ask" },
+
+      { "security": "EUR_USD",
+        "tinterface": "Baxter_CNX",
+        "price": 1.105780,
+        "pips": 5,
+        "liquidity": 5000000,
+        "side": "ask" },
+
+      { "security": "EUR_USD",
+        "tinterface": "Baxter_CNX",
+        "price": 1.105850,
+        "pips": 5,
+        "liquidity": 10000000,
+        "side": "bid" },
+
+      { "security": "EUR_USD",
+        "tinterface" : "Baxter_CNX",
+        "price": 1.105800,
+        "pips": 5,
+        "liquidity": 10000000,
+        "side": "bid" },
+
+      { "security": "EUR_USD",
+        "tinterface": "Baxter_CNX",
+        "price": 1.105690,
+        "pips": 5,
+        "liquidity": 1000000,
+        "side": "bid" } ],
+
+   "timestamp": "1445950617.953625" }
 }
 
-{ "getPriceResponse": { 
-   "heartbeat": { 
-      "security": [ "EUR_USD" ], 
-      "tinterface": [ "Baxter_CNX" ] }, 
-   "timestamp": "1445950618.953761" } 
+{ "getPriceResponse": {
+   "heartbeat": {
+      "security": [ "EUR_USD" ],
+      "tinterface": [ "Baxter_CNX" ] },
+   "timestamp": "1445950618.953761" }
 }
 
 ... more responses ...
 ```
 
-### Top of Book (TOB) polling request  
+### Top of Book (TOB) polling request
 
 ```javascript
 $ curl -i --data '{"getPrice":{"user":"demo","token":"927814C103AAF349D435659059BCCEAD9A91C8E9","security":["EUR_USD","EUR_GBP"]}}' http://demo.arthikatrading.com:81/fcgi-bin/IHFTRestAPI/getPrice --header 'Content-Type: application/json'
@@ -144,49 +144,49 @@ Server: Apache/2.4.7 (Ubuntu)
 Transfer-Encoding: chunked
 Content-Type: application/json;charset=iso-8859-1
 
-{ "getPriceResponse": { 
-   "tick": [ 
-      { "security": "EUR_USD", 
-        "tinterface": "Baxter_CNX", 
-        "price": 1.105680, 
-        "pips": 5, 
-        "liquidity": 1000000, 
-        "side": "ask" },  
-        
-      { "security": "EUR_USD", 
-        "tinterface": "Baxter_CNX", 
-        "price": 1.105850, 
-        "pips": 5, 
-        "liquidity": 10000000, 
-        "side": "bid" },  
-        
-      { "security": "EUR_GBP", 
-        "tinterface": "Baxter_CNX", 
-        "price": 0.721250, 
-        "pips": 5, 
-        "liquidity": 10000000, 
-        "side": "ask" },  
-        
-      { "security": "EUR_GBP", 
-        "tinterface": "Baxter_CNX", 
-        "price": 0.721220, 
-        "pips": 5, 
-        "liquidity": 1000000, 
-        "side": "bid" } ], 
-        
+{ "getPriceResponse": {
+   "tick": [
+      { "security": "EUR_USD",
+        "tinterface": "Baxter_CNX",
+        "price": 1.105680,
+        "pips": 5,
+        "liquidity": 1000000,
+        "side": "ask" },
+
+      { "security": "EUR_USD",
+        "tinterface": "Baxter_CNX",
+        "price": 1.105850,
+        "pips": 5,
+        "liquidity": 10000000,
+        "side": "bid" },
+
+      { "security": "EUR_GBP",
+        "tinterface": "Baxter_CNX",
+        "price": 0.721250,
+        "pips": 5,
+        "liquidity": 10000000,
+        "side": "ask" },
+
+      { "security": "EUR_GBP",
+        "tinterface": "Baxter_CNX",
+        "price": 0.721220,
+        "pips": 5,
+        "liquidity": 1000000,
+        "side": "bid" } ],
+
    "timestamp": "1445950414.901344" }
 }
 ```
 
 ## getPrice()
 
-###Request: getPrice  
+###Request: getPrice
 
 * **user**: 		Required.	Strategy login assigned by the backend administrator.
 * **token**: 		*Required*.	Token obtained during the [authentication procedure](https://github.com/Arthika/API-REST/wiki/Authentication).
 * **security**: 	Required.	List of securities/instruments whose prices will be returned.
 * **tinterface**:	Optional.	List of trading interfaces whose prices will be returned. _Default value_: All
-* **granularity**: 	Optional.	Aggregation level of the prices: "tob" (top of book) "fab" (full aggregated book). _Default value_: "tob" (top-of-book).  
+* **granularity**: 	Optional.	Aggregation level of the prices: "tob" (top of book) "fab" (full aggregated book). _Default value_: "tob" (top-of-book).
 
    * When TOB granularity is set, single level ASK and BID level are returned.
    * When FAB granularity is set, ASK price levels and BID price levels are streamed on any price/liquidity change for selected levels.
@@ -194,11 +194,11 @@ Content-Type: application/json;charset=iso-8859-1
 * **levels**: 		Optional.	Number of prices levels to be returned for ASK and BID rates when a full book granularity is set. _Default value_: 3
 * **interval**: 	Optional.	Only available for streaming service. Inter-message time interval (in milliseconds). When defined streamed prices are sent at a given rate to prevent high throughputs and overkilling a mobile data plan. Minimum value: 100, Maximum value: 10000. If a zero value is set, real-time pricing is returned. _Default value_: 0  (prices are streamed in real-time).
 
-### Response: getPriceResponse  
+### Response: getPriceResponse
 
 getPriceResponse objects can contain a 'tick', a 'heartbeat' and a 'timestamp' object. Heartbeat objects are only returned on streaming services.
 
-* **tick:** Price tick object that includes a list of prices with following fields:  
+* **tick:** Price tick object that includes a list of prices with following fields:
 
   * **security:** 	Instrument name.
   * **tinterface:**  	Trading intarface name where price has been reported. Please refer to getInterface() web-service.

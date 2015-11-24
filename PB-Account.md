@@ -1,13 +1,13 @@
 ## Prime Broker Account (PB Account)
 
 Account provided by a licensed brokerage where the trader deposits his funds (used for trading).
-PB Accounts are tipically defined by the backoffice administrator through a backoffice GUI:
+PB Accounts are typically defined by the backoffice administrator through a backoffice GUI:
 
 [[images/gui_accounts.png]]
 
 Each PB account is defined by some special parameters:
 
-* **Account Name** : Name used for defining the account (tipically used on REST API calls)
+* **Account Name** : Name used for defining the account (typically used on REST API calls)
 * **Prime Broker** : List of available licensed brokerages supported by the platform.
 * **Max. leverage** : Agreed maximum [leverage](https://github.com/Arthika/API-REST/wiki/Leverage) between the trader and the prime broker. This leverage allow a trader to open positions with a higher [total-risk](https://github.com/Arthika/API-REST/wiki/Total-Risk) than the equity deposited in the account.
 * **Instruments** : When platform executes an order (sent by a trading strategy), the resulting [trade](https://github.com/Arthika/API-REST/wiki/Trade) is settled depending on the instrument used by the market. Currently supported instruments are: [SPOT](https://github.com/Arthika/API-REST/wiki/Spot) and [SINGLE-SWAP](https://github.com/Arthika/API-REST/wiki/Single-Swap).

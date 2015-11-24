@@ -12,13 +12,13 @@ An order can be identified by the following parameters:
  * **Quantity**: 	Number of security items to be bought/sell.
  * **Side**: 	"buy" or "sell".
  * **Type**: 	"market" or "limit". A market order will be sent to the market instantly (instantly executed). A limit order might be executed instantly or could remain as a 'pending order' till some condition would match.
- * **Time-in-force**:	When an order is received by the venue, its execution might take some time. This parameter defines some conditions to control the execution of an order. Tipical time-in-force type are: "day", "good till cancel", "inmediate or cancel" or "fill or kill".
+ * **Time-in-force**:	When an order is received by the venue, its execution might take some time. This parameter defines some conditions to control the execution of an order. Typical time-in-force type are: "day", "good till cancel", "inmediate or cancel" or "fill or kill".
  * **price**: 	Defines the target price desired by the trader in the final transaction.
  * **expiration**: 	With some special time-in-force 'limit' orders, this field defines the maximum time in seconds that order can exist as 'pending'. When expiration time is reached, order is usually self-destroyed.
 
 When an order is executed, the resulting **trade** will have the following parameters:
 
-* **Temporary ID**:	When an order is sent, Arthika's trading platform will assign a temporary ID till the order will be executed. This temporary ID is tipically a number.
+* **Temporary ID**:	When an order is sent, Arthika's trading platform will assign a temporary ID till the order will be executed. This temporary ID is typically a number.
 * **Trade ID**:	ID assigned by Arthika's system to identify this trade. This ID is always the same after an order cancelation or modification ('cancelOrder' and 'modifyOrder' web services), so user can always identify uniquely.
 * **FIX ID**:	ID assined by the venue to this trade. This ID must be used to do a cancellation or replacement. The result of replacing a trade is another trade with a different 'FIX ID' but the same 'Trade ID'.
 * **Account**:	Name of the account where settlement whill be done after order execution.
@@ -29,7 +29,7 @@ When an order is executed, the resulting **trade** will have the following param
 * **Side**:		"buy" or "sell".
 * **Type**:		"market" or "limit". A market order will be sent to the market instantly (instantly executed). A limit order might be executed instantly or could remain as a 'pending order' till some condition would match.
 * **Limit price**:	Limit price assigned to a 'limit' order.
-* **Time-in-force**:	When an order is received by the venue, its execution might take some time. This parameter defines some conditions to control the execution of an order. Tipical time-in-force type are: "day", "good till cancel", "inmediate or cancel" or "fill or kill".
+* **Time-in-force**:	When an order is received by the venue, its execution might take some time. This parameter defines some conditions to control the execution of an order. Typical time-in-force type are: "day", "good till cancel", "inmediate or cancel" or "fill or kill".
 * **Finished price**:	Final negotiated price when the order was executed.
 * **Finished quantity**:	Final negotiated quantity when an order was executed. The finished quantity can differ from the requested amount in the original order depending on the time-in-force applied.
 * **Commission currency**:	Asset to be used to apply the commission ("EUR", "USD", ...)
