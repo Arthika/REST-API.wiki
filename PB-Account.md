@@ -16,3 +16,7 @@ Each PB account is defined by some special parameters:
 * **Backoffice information** : These parameters help a backoffice administrator to keep contact information of the prime broker's backoffice.
 
 [[images/gui_account_config.png]]
+
+#### Programming sample
+
+Arthika's Trading platform API offers several (JSON services)[https://github.com/Arthika/REST-API/wiki/Accounts-and-TIs] that can be used to retrieve all available PB accounts.
