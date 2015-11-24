@@ -15,5 +15,21 @@ An equity pool is typically formed by the following accounting units:
 
 Arthika's trading platform shows all the accounting information associated to each AU of the same EP different GUI screens:
 
+[[images/gui_accounting_strategies.png]]
 
+### Accounting information
+
+Each accounting unit will held the following information per each [prime broker account](https://github.com/Arthika/REST-API/wiki/PB-Account) defined in the platform:
+
+* **Opened security/swap positions** : When [PB account](https://github.com/Arthika/REST-API/wiki/PB-Account) is configured to operate in [swap markets](https://github.com/Arthika/REST-API/wiki/Single-Swap).
+
+* **Opened asset/cash positions** : When [PB account](https://github.com/Arthika/REST-API/wiki/PB-Account) is configured to operate in [spot markets](https://github.com/Arthika/REST-API/wiki/Spot).
+
+* **Total risk** : Combining all opened positions, Arthika's trading platform calculates the [total-risk](https://github.com/Arthika/REST-API/wiki/Total-Risk) generated on each [asset](https://github.com/Arthika/REST-API/wiki/Asset).
+
+* **Marked to market** (or M2M) : Once positions are opened (manually by the trader or programatically by a trading strategy), each opened position will have a value in the system's denomination currency according to market rates on each instant. Arthika's trading platform will calculate M2M of each accounting data in the AU.
+
+#### Programming
+
+Arthika's trading platform API offers several [JSON services](https://github.com/Arthika/REST-API/wiki/Position-and-Accounting) that can be used to retrieve all accounting information from AUs.
 
