@@ -5,6 +5,6 @@ In the spot market, or cash market financial, instruments or commodities are tra
 
 The settlement price (or rate) is called spot price (or spot rate). A spot contract is in contrast with a forward contract or futures contract where contract terms are agreed now but delivery and payment will occur at a future date.
 
-Spot positions (also called 'cash positions' or 'asset positions') can be easily cheked at Arthika's trading platform GUI:
+Spot positions (also called '**cash positions**' or '**asset positions**') can be easily cheked at Arthika's trading platform GUI:
 
 [[images/gui_au_cash.png]]
