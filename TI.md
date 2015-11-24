@@ -16,6 +16,6 @@ Each TI has different parameters:
 * **FIX parameters** : All protocol information required to establish both FIX connections (streaming and trading sessions) : Host, port, account, username, password, senderCompId, targetCompId, SenderSubID, ...
 * **[Securities](https://github.com/Arthika/REST-API/wiki/Security)** that should be subscribed in order to receive prices from.
 
-#### Programming sample
+### Programming
 
 Arthika's trading platform API offers several [JSON services](https://github.com/Arthika/REST-API/wiki/Accounts-and-TIs) that can be used to retrieve all available PB accounts.
