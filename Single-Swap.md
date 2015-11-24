@@ -6,9 +6,9 @@ The simplest swap structure is to exchange only the principal (base asset) with 
 
 A foreign exchange swap has two legs—a spot transaction and a forward transaction—that are executed simultaneously for the same quantity, and therefore offset each other.
 
-In Arthika's trading platform a 'single swap' conforms a unique foreign exchange swap, linked to a specific security, which is recalculated when a new swap is opened at the same security.    
+At Arthika's trading platform a 'single swap' conforms a unique foreign exchange swap, linked to a specific security, which is recalculated when a new swap is opened at the same security.
 
-Opened single-swaps can be easily checked at Arthka's Trading Platform GUI:
+Opened single-swaps can be easily checked at Arthika's trading platform GUI:
 
 [[images/gui_au_swap.png]]
 

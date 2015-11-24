@@ -1,6 +1,6 @@
 ## Orders and Trades
 
-Orders and trades are similar concepts to identify a buy/sell operation that a trader performs in a market.    
+Orders and trades are similar concepts to identify a buy/sell operation that a trader performs in a market.
 
 An **order** is what a trader (or trading strategy) wants to do.
 A **trade** is the result of executing an order in the market (a completed transaction)
@@ -18,7 +18,7 @@ An order can be identified by the following parameters:
 
 When an order is executed, the resulting **trade** will have the following parameters:
 
-* **Temporary ID**:	When an order is sent, Arthika's platform will assign a temporary ID till the order will be executed. This temporary ID is tipically a number.
+* **Temporary ID**:	When an order is sent, Arthika's trading platform will assign a temporary ID till the order will be executed. This temporary ID is tipically a number.
 * **Trade ID**:	ID assigned by Arthika's system to identify this trade. This ID is always the same after an order cancelation or modification ('cancelOrder' and 'modifyOrder' web services), so user can always identify uniquely.
 * **FIX ID**:	ID assined by the venue to this trade. This ID must be used to do a cancellation or replacement. The result of replacing a trade is another trade with a different 'FIX ID' but the same 'Trade ID'.
 * **Account**:	Name of the account where settlement whill be done after order execution.
@@ -40,7 +40,7 @@ When an order is executed, the resulting **trade** will have the following param
 
 #### Example
 
-A trader sent the following order:   
-    
+A trader sent the following order:
 
-The resulting trade (extracted from the blotter) was:    
+
+The resulting trade (extracted from the blotter) was:

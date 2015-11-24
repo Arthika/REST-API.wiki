@@ -19,4 +19,4 @@ Each PB account is defined by some special parameters:
 
 #### Programming sample
 
-Arthika's Trading platform API offers several [JSON services](https://github.com/Arthika/REST-API/wiki/Accounts-and-TIs) that can be used to retrieve all available PB accounts.
+Arthika's trading platform API offers several [JSON services](https://github.com/Arthika/REST-API/wiki/Accounts-and-TIs) that can be used to retrieve all available PB accounts.
