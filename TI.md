@@ -14,4 +14,8 @@ Each TI has many parameters:
 * **Commissions mode** : Each time a [trade](https://github.com/Arthika/REST-API/wiki/Trade) is executed a commission will be charged. This field defines how commission is settled: Using system's denomination currency, in the base/term [asset](https://github.com/Arthika/REST-API/wiki/Asset) of the traded [security](https://github.com/Arthika/REST-API/wiki/Security) or in a specific asset (usually USD).    
 * **Venue** : Exchange market access provider (known as '[venue](https://github.com/Arthika/REST-API/wiki/Venue)'). Underlying FIX protocol depends on this field.
 * **FIX parameters** : All protocol information required to establish both FIX connections (streaming and trading sessions) : Host, port, account, username, password, senderCompId, targetCompId, SenderSubID, ...
-* **[Securities](https://github.com/Arthika/REST-API/wiki/Security)** that should be subscribed to receive prices from
+* **[Securities](https://github.com/Arthika/REST-API/wiki/Security)** that should be subscribed in order to receive prices from.
+
+#### Programming sample
+
+Arthika's trading platform API offers several [JSON services](https://github.com/Arthika/REST-API/wiki/Accounts-and-TIs) that can be used to retrieve all available PB accounts.
