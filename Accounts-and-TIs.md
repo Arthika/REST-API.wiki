@@ -1,4 +1,4 @@
-## General Information:
+## General Information
 
 * These services provides global information about available [prime broker accounts](https://github.com/Arthika/REST-API/wiki/PB-Account) in the system, as well all available trading interfaces (TIs) which can be used for trading purposes.
 * Rest of web-services objects in the API will refer to these accounts and TIs, therefore these services will be tipically called at the beginning of the execution.
