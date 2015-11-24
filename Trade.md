@@ -37,10 +37,6 @@ When an order is executed, the resulting **trade** will have the following param
 * **Status**:	Status of the order or trade: "invalid", "in flux", "pending", "indetermined", "executed", "canceled", "rejected", "error while sending", "replaced to a new order", "replaced to cancel status" or "cancelled by user".
 * **Reason**:	Descriptive message indicating why the order reached defined 'status'.
 
+### Programming
 
-#### Example
-
-A trader sent the following order:
-
-
-The resulting trade (extracted from the blotter) was:
+Arthika's trading platform API offers several [JSON services](https://github.com/Arthika/REST-API/wiki/Orders) that can be used to retrieve all available PB accounts.
