@@ -7,8 +7,10 @@ Different [securities](https://github.com/Arthika/REST-API/wiki/Security) can be
 
 A security price, is typically a pair of rates between the **base** and the **term** [asset](https://github.com/Arthika/REST-API/wiki/Asset) of the security:
 
-* **ASK rate** : Price used when security is bought.
-* **BID rate** : Price used when security is sold.
+* **BID price** : Amount that a buyer is willing to pay for a particular security.
+* **ASK price** : Amount that a seller wants for that security.
+
+Ask price it is always a little higher than the bid price. The difference between the bid and ask prices is what is called the **'bid-ask spread'** and this difference represents a profit for the broker or specialist handling the transaction.
 
 A [trading interface](https://github.com/Arthika/REST-API/wiki/TI) can be configured to receive only the best pair of rates (ASK/BID) for each security (this mode is called **'top-of-book'**), or different prices where trading is possible (this mode is called **'full-book'**).
 
