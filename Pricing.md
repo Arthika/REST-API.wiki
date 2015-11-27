@@ -218,6 +218,22 @@ It includes a list with all securities associated to the streaming with followin
 
 ## getHistoricalPrice()
 
+### Historical price request:
+
+```javascript
+$ curl -i --data '{"getHistoricalPrice":{"user":"demo","token":"927814C103AAF349D435659059BCCEAD9A91C8E9","security":["EUR_USD","EUR_GBP"],"tinterface":"TI1","granularity":"s1","side":"ask","number":5}}' http://demo.arthikatrading.com:81/fcgi-bin/IHFTRestAPI/getHistoricalPrice --header 'Content-Type: application/json'
+
+HTTP/1.1 200 OK
+Date: Wed, 01 Jul 2015 00:00:00 GMT
+Server: Apache/2.4.7 (Ubuntu)
+Transfer-Encoding: chunked
+Content-Type: application/json;charset=iso-8859-1
+
+
+
+... more responses ...
+```
+
 ###Request: getHistoricalPrice
 
 * **user**: 		Required.	Strategy login assigned by the backend administrator.
