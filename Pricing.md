@@ -2,6 +2,7 @@
 
 * Streaming pricing/rates service provides a constant flow of ticks when there is a change in the price of selected securities.
 * Polling (non-streaming) pricing/rates service provides most current pricing for all selected securities.
+* An historical price service provides candles for latest prices.
 * The first streaming response will be a message with all prices (a snapshot), so user does not need to call previously the polling service (initial prices).
 * Trading strategies should open a single stream to receive all ticks from different trading interfaces.
 * Minimum latency is provided by this service to increase execution probability and minimize tick-to-trade time.
@@ -212,5 +213,36 @@ It includes a list with all securities associated to the streaming with followin
 
   * **security**: 	List of instrument names.
   * **tinterface**: 	List of trading intarface names where prices are being reported.
+
+* **timestamp**: Epoch time of the tick or heartbeat. Decimals define the number of micro-seconds. Integer part represents the seconds from "epoch" time.
+
+## getHistoricalPrice()
+
+###Request: getHistoricalPrice
+
+* **user**: 		Required.	Strategy login assigned by the backend administrator.
+* **token**: 		*Required*.	Token obtained during the [authentication procedure](https://github.com/Arthika/API-REST/wiki/Authentication).
+* **security**: 	Required.	List of securities/instruments whose prices will be returned.
+* **tinterface**:	Optional.	List of trading interfaces whose prices will be returned. _Default value_: All
+* **granularity**: 	Optional.	Type of candles to request: "S1", "S5", "S10", "S30", "M1", "M5", "M10", "M30", "H1", "H2" and "H6".
+* **side**: 		Optional.	"ask", "bid" or "both".
+* **number**: 		Optional.	Number of candles to be returned (from newer to oldest). _Default value_: 128
+* **interval**: 	Optional.	Only available for streaming service. Inter-message time interval (in milliseconds). When defined streamed prices are sent at a given rate to prevent high throughputs and overkilling a mobile data plan. Minimum value: 100, Maximum value: 10000. If a zero value is set, real-time pricing is returned. _Default value_: 0  (prices are streamed in real-time).
+
+### Response: getHistoricalPriceResponse
+
+getHistoricalPriceResponse objects will contain a 'candle' and a 'timestamp' object.
+
+* **candle:** Price candle object that includes a list of candles with following fields:
+
+  * **security:** 	Instrument name.
+  * **tinterface:**  	Trading intarface name where price has been reported. Please refer to getInterface() web-service.
+  * **timestamp:**  	Candle refers to this 'epoch' time (in seconds).
+  * **side:** 		"ask" or "bid".
+  * **open:** 		Open price in the candle interval.
+  * **high:** 		Highest price in the candle interval.
+  * **low:** 		Lowest price in the candle interval.
+  * **close:** 		Close price in the candle interval.
+  * **ticks:** 		Number of price ticks inside candle interval.
 
 * **timestamp**: Epoch time of the tick or heartbeat. Decimals define the number of micro-seconds. Integer part represents the seconds from "epoch" time.
