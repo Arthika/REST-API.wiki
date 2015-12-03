@@ -1,17 +1,17 @@
-## General Information:  
+## General Information:
 
 * Order/trading services allow a trading strategy to send buy or sell orders, modify (replace) or cancel them or check the status of any order.
 * Any order can be accepted (before generating a 'trade') or refused by many reasons (not enough margin, invalid trading interface or security, ...) After an order is accepted, it will remain in a 'pending order' state, till it will be executed.
 * Once an order is accepted, it can be modified or cancelled by the trading strategy.
 * The result of executing an order is a 'trade'. Any trade object has much more properties than the original order sent by the strategy.
 * A startegy can try to execute several order on a single request to improve lantecy.
- 
-## Examples  
 
-*  Sending a 100,000 EUR-USD 'Buy' order of type market, using a given trading interface (TI):  
+## Examples
+
+*  Sending a 100,000 EUR-USD 'Buy' order of type market, using a given trading interface (TI):
 
 ```javascript
-$ curl -i --data '{"setOrder":{"user":"demo","token":"927814C103AAF349D435659059BCCEAD9A91C8E9","order":[{"security":"EUR_USD","tinterface":"Baxter_CNX","quantity":100000,"side":"buy","type":"market"}]}}' http://demo.arthikatrading.com:81/fcgi-bin/IHFTRestAPI/setOrder --header 'Content-Type: application/json'
+$ curl -i --data '{"setOrder":{"user":"demo","token":"927814C103AAF349D435659059BCCEAD9A91C8E9","order":[{"security":"EUR_USD","tinterface":"TI1","quantity":100000,"side":"buy","type":"market"}]}}' http://demo.arthikatrading.com:81/fcgi-bin/IHFTRestAPI/setOrder --header 'Content-Type: application/json'
 
 HTTP/1.1 200 OK
 Date: Thu, 02 Jul 2015 00:00:00 GMT
@@ -19,24 +19,24 @@ Server: Apache/2.4.7 (Ubuntu)
 Transfer-Encoding: chunked
 Content-Type: application/json;charset=iso-8859-1
 
-{ "setOrderResponse": { 
-   "order": [ 
-      { "security": "EUR_USD", 
-        "tinterface": "Baxter_CNX", 
-        "quantity": 100000, 
-        "side": "buy", 
+{ "setOrderResponse": {
+   "order": [
+      { "security": "EUR_USD",
+        "tinterface": "TI1",
+        "quantity": 100000,
+        "side": "buy",
         "type": "market",
-        "timeinforce": "fill or kill", 
-        "tempid": 233, 
-        "result": "order requested" } ], 
-   "timestamp": "1445961592.763712" } 
+        "timeinforce": "fill or kill",
+        "tempid": 233,
+        "result": "order requested" } ],
+   "timestamp": "1445961592.763712" }
 }
 ```
 
 *  Sending a 100,000 EUR-USD 'Sell' order of type market, using a given trading interface (TI):
 
 ```javascript
-$ curl -i --data '{"setOrder":{"user":"demo","token":"927814C103AAF349D435659059BCCEAD9A91C8E9","order":[{"security":"EUR_USD","tinterface":"Baxter_CNX","quantity":100000,"side":"sell","type":"market"}]}}' http://demo.arthikatrading.com:81/fcgi-bin/IHFTRestAPI/setOrder --header 'Content-Type: application/json'
+$ curl -i --data '{"setOrder":{"user":"demo","token":"927814C103AAF349D435659059BCCEAD9A91C8E9","order":[{"security":"EUR_USD","tinterface":"TI1","quantity":100000,"side":"sell","type":"market"}]}}' http://demo.arthikatrading.com:81/fcgi-bin/IHFTRestAPI/setOrder --header 'Content-Type: application/json'
 
 HTTP/1.1 200 OK
 Date: Thu, 02 Jul 2015 00:00:00 GMT
@@ -44,17 +44,17 @@ Server: Apache/2.4.7 (Ubuntu)
 Transfer-Encoding: chunked
 Content-Type: application/json;charset=iso-8859-1
 
-{ "setOrderResponse": { 
-   "order": [ 
-      { "security": "EUR_USD", 
-        "tinterface": "Baxter_CNX", 
-        "quantity": 100000, 
-        "side": "sell", 
-        "type": "market", 
-        "timeinforce": "fill or kill", 
-        "tempid": 234, 
-        "result": "order requested" } ], 
-   "timestamp": "1445961770.890986" } 
+{ "setOrderResponse": {
+   "order": [
+      { "security": "EUR_USD",
+        "tinterface": "TI1",
+        "quantity": 100000,
+        "side": "sell",
+        "type": "market",
+        "timeinforce": "fill or kill",
+        "tempid": 234,
+        "result": "order requested" } ],
+   "timestamp": "1445961770.890986" }
 }
 ```
 

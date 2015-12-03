@@ -10,7 +10,7 @@
 * Typically a trading strategy will cancel a 'pending order' on a price change if order would be 'unexecutable' because of a far price.
 * Cancelling pending orders will give more margin for trading.
 
-## Examples  
+## Examples
 
 ### Order status request, polling
 ```javascript
@@ -22,30 +22,28 @@ Server: Apache/2.4.7 (Ubuntu)
 Transfer-Encoding: chunked
 Content-Type: application/json;charset=iso-8859-1
 
-{ "getOrderResponse": { 
-   "order": [ 
-   { "tempid": 189, 
-     "orderid": "TRD_20151027132250498_0127", 
-     "fixid": "TRD_20151027132250498_0127", 
-     "account": "Baxter", 
-     "tinterface": 
-     "Baxter_CNX", 
-     "security": 
-     "EUR_USD", 
-     "pips": 5, 
-     "quantity": 100000, 
-     "side": "buy", 
-     "type": "limit", 
-     "limitprice": 1.100000, 
-     "maxshowquantity": 4045, 
-     "timeinforce": "good till cancel", 
-     "seconds": 4016, 
-     "milliseconds": 0, 
-     "priceatstart": 1.106150, 
-     "userparam": 0, 
-     "status": "pending" } ], 
-     
-   "timestamp": "1445952093.991207" } 
+{ "getOrderResponse": {
+   "order": [
+   { "tempid": 189,
+     "orderid": "TRD_20151027132250498_0127",
+     "fixid": "TRD_20151027132250498_0127",
+     "account": "AC1",
+     "tinterface": "TI1",
+     "security": "EUR_USD",
+     "pips": 5,
+     "quantity": 100000,
+     "side": "buy",
+     "type": "limit",
+     "limitprice": 1.100000,
+     "maxshowquantity": 4045,
+     "timeinforce": "good till cancel",
+     "seconds": 4016,
+     "milliseconds": 0,
+     "priceatstart": 1.106150,
+     "userparam": 0,
+     "status": "pending" } ],
+
+   "timestamp": "1445952093.991207" }
 }
 ```
 
@@ -59,53 +57,53 @@ Server: Apache/2.4.7 (Ubuntu)
 Transfer-Encoding: chunked
 Content-Type: application/json;charset=iso-8859-1
 
-{ "getOrderResponse": { 
-   "heartbeat": { 
-      "security": [ "AUD_CAD", ..., "ZAR_JPY" ], 
-      "tinterface": [ "Baxter_CNX", "Cantor_CNX_3" ] },
-   "timestamp": "1445952272.783983" } 
+{ "getOrderResponse": {
+   "heartbeat": {
+      "security": [ "AUD_CAD", ..., "ZAR_JPY" ],
+      "tinterface": [ "TI1", "TI2" ] },
+   "timestamp": "1445952272.783983" }
 }
 
-{ "getOrderResponse": { 
-   "order": [ 
-   
-      { "tempid": 190, 
-        "orderid": "TRD_20151027132551451_0126", 
-        "fixid": "TRD_20151027132551451_0126", 
-        "account": "Baxter", 
-        "tinterface": "Baxter_CNX", 
-        "security": "EUR_USD", 
-        "pips": 5, 
-        "quantity": 100000, 
-        "side": "buy", 
-        "type": "market", 
-        "finishedprice": 1.105090, 
-        "finishedquantity": 100000, 
-        "commcurrency": "USD", 
-        "commission": 15.000000, 
-        "priceatstart": 1.105090, 
-        "userparam": 0, 
-        "status": "executed" } ], 
-        
-   "timestamp": "1445952273.659753" } 
+{ "getOrderResponse": {
+   "order": [
+
+      { "tempid": 190,
+        "orderid": "TRD_20151027132551451_0126",
+        "fixid": "TRD_20151027132551451_0126",
+        "account": "AC1",
+        "tinterface": "TI1",
+        "security": "EUR_USD",
+        "pips": 5,
+        "quantity": 100000,
+        "side": "buy",
+        "type": "market",
+        "finishedprice": 1.105090,
+        "finishedquantity": 100000,
+        "commcurrency": "USD",
+        "commission": 15.000000,
+        "priceatstart": 1.105090,
+        "userparam": 0,
+        "status": "executed" } ],
+
+   "timestamp": "1445952273.659753" }
 }
 
-{ "getOrderResponse": { 
-   "heartbeat": { 
-      "security": [ "AUD_CAD", ..., "ZAR_JPY" ], 
-      "tinterface": [ "Baxter_CNX", "Cantor_CNX_3" ] },
-   "timestamp": "1445952272.783983" } 
+{ "getOrderResponse": {
+   "heartbeat": {
+      "security": [ "AUD_CAD", ..., "ZAR_JPY" ],
+      "tinterface": [ "TI1", "TI2" ] },
+   "timestamp": "1445952272.783983" }
 }
 
 ... more responses ...
 ```
-## getOrder web-service:  
+## getOrder web-service:
 
 ###Request: getOrder
 getOrder takes the following input parameters:
 * **user**: 		*Required*.	Strategy login assigned by the backend administrator.
 * **token**: 		*Required*.	Token obtained during the [authentication procedure](https://github.com/Arthika/API-REST/wiki/Authentication).
-* **security**: 	*Optional*.	List of securities whose order changes will be streamed. Default value: All securities.	
+* **security**: 	*Optional*.	List of securities whose order changes will be streamed. Default value: All securities.
 * **tinterface**: 	*Optional*.	List of trading interfaces whose order changes will be streamed. Default value: All trading interfaces.
 * **type**:             *Optional*.     List of types that will be streamed. It can be "pending", "indetermined", "executed", "canceled" and "rejected". For example: To stream only executed order, set 'type' to 'executed'. Default value: All defined types.
 * **interval**:         *Optional*.     Inter-message time interval (in milliseconds). When defined streamed orders are sent at a given rate to prevent high throughputs and overkilling a mobile data plan. Default value: Orders are streamed in real-time (no interval is defined) when any change in an order is detected.

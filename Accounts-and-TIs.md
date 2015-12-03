@@ -17,13 +17,13 @@ Content-Type: application/json;charset=iso-8859-1
 
 { "getAccountResponse": {
    "account": [
-      { "name": "Cantor",
+      { "name": "AC1",
         "style": "treasury",
         "leverage": 40,
         "rollover": "daily",
         "settlement": "single swap" },
 
-      { "name": "Baxter",
+      { "name": "AC2",
         "style": "treasury",
         "leverage": 40,
         "rollover": "daily",
@@ -45,12 +45,12 @@ Content-Type: application/json;charset=iso-8859-1
 
 { "getInterfaceResponse": {
    "tinterface": [
-      { "name": "Baxter_CNX",
-        "account": "Baxter",
+      { "name": "TI1",
+        "account": "AC1",
         "commissions": "charged in USD" },
 
-      { "name": "Cantor_CNX_3",
-        "account": "Cantor",
+      { "name": "TI2",
+        "account": "AC2",
         "commissions": "charged in USD" } ],
 
    "timestamp": "1445946191.976977" }

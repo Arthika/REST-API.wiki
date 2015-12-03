@@ -21,69 +21,69 @@ Server: Apache/2.4.7 (Ubuntu)
 Transfer-Encoding: chunked
 Content-Type: application/json;charset=iso-8859-1
 
-{ "getPositionResponse": { 
+{ "getPositionResponse": {
 
-   "accounting": { 
-   
-      "m2mcurrency": "EUR", 
-      "strategyPL": 9.049119, 
-      "totalequity": 9.049119, 
-      "usedmargin": 2499.773772, 
-      "freemargin": -2490.724653 }, 
+   "accounting": {
 
-   "assetposition": [ 
-   
-      { "account": "Baxter", 
-        "asset": "EUR", 
-        "exposure": 0.000000, 
+      "m2mcurrency": "EUR",
+      "strategyPL": 9.049119,
+      "totalequity": 9.049119,
+      "usedmargin": 2499.773772,
+      "freemargin": -2490.724653 },
+
+   "assetposition": [
+
+      { "account": "AC1",
+        "asset": "EUR",
+        "exposure": 0.000000,
         "totalrisk": 100000.000000,
-        "pl": 100000.000000 }, 
-        
-      { "account": "<AGGREGATED>", 
-        "asset": "EUR", 
-        "exposure": 0.000000, 
+        "pl": 100000.000000 },
+
+      { "account": "<AGGREGATED>",
+        "asset": "EUR",
+        "exposure": 0.000000,
         "totalrisk": 100000.000000,
-        "pl": 100000.000000 }, 
-        
-      { "account": "Baxter", 
-        "asset": "USD", 
-        "exposure": 21.000000, 
-        "totalrisk": -110498.000000,
-        "pl": -103285.242458 }, 
-        
-      { "account": "<AGGREGATED>", 
-        "asset": "USD", 
-        "exposure": 21.000000, 
-        "totalrisk": -110498.000000,
-        "pl": -103285.242458 } ], 
+        "pl": 100000.000000 },
 
-   "securityposition": [ 
-   
-      { "account": "Baxter", 
-        "security": "EUR_USD", 
-        "exposure": 100000.000000, 
-        "side": "buy", 
-        "price": 1.105190, 
-        "pips": 5,
-        "pl": -12.348273 }, 
-        
-      { "account": "<AGGREGATED>", 
-        "security": "EUR_USD", 
-        "exposure": 100000.000000, 
-        "side": "buy", 
-        "price": 1.105190, 
-        "pips": 5,
-        "pl": -12.348273 } ], 
+      { "account": "AC1",
+        "asset": "USD",
+        "exposure": 21.000000,
+        "totalrisk": -110498.000000,
+        "pl": -103285.242458 },
 
-   "timestamp": "1445962494.648742" } 
+      { "account": "<AGGREGATED>",
+        "asset": "USD",
+        "exposure": 21.000000,
+        "totalrisk": -110498.000000,
+        "pl": -103285.242458 } ],
+
+   "securityposition": [
+
+      { "account": "AC1",
+        "security": "EUR_USD",
+        "exposure": 100000.000000,
+        "side": "buy",
+        "price": 1.105190,
+        "pips": 5,
+        "pl": -12.348273 },
+
+      { "account": "<AGGREGATED>",
+        "security": "EUR_USD",
+        "exposure": 100000.000000,
+        "side": "buy",
+        "price": 1.105190,
+        "pips": 5,
+        "pl": -12.348273 } ],
+
+   "timestamp": "1445962494.648742" }
 }
 
-{ "getPositionResponse": { 
-   "heartbeat": { 
-      "asset": [ "AED", ..., "ZAR" ], 
-      "security": [ "AUD_CAD", ..., "ZAR_JPY" ], 
-      "account": [ "Cantor", "Baxter", "Velocity", "LCG", "FXCM Pro" ] }, 
-   "timestamp": "1445962495.648981" } 
+{ "getPositionResponse": {
+   "heartbeat": {
+      "asset": [ "AED", ..., "ZAR" ],
+      "security": [ "AUD_CAD", ..., "ZAR_JPY" ],
+      "account": [ "AC1", "AC2" ] },
+   "timestamp": "1445962495.648981" }
 }
 ```
 
@@ -107,14 +107,14 @@ Content-Type: application/json;charset=iso-8859-1
     * **usedmargin**:	Equity used in open positions (considering all asset and security positions).
     * **freemargin**:	Equity available for trading (this equals to 'totalequity' minus 'usedmargin'). All strategies of the same user share the equity (and therefore the 'freemargin').
 
-* **assetposition**: 	Object that includes a list of open 'cash' positions with following fields:	
+* **assetposition**: 	Object that includes a list of open 'cash' positions with following fields:
     * **account**:	Account name of the prime broker account where position is opened.
     * **asset**:	Name of the asset with the opened 'cash' position.
     * **exposure**:	Total amount of the opened position (in 'asset' units).
     * **totalrisk**:    Total position amount considering the asset exposure and all security positions based on this asset (see 'securityposition' object).
     * **pl**:		Mark2market of this position calculated in the 'denomiation currency'.
 
-* **securityposition**: Object that includes a list 'swap' positions with following fields:	
+* **securityposition**: Object that includes a list 'swap' positions with following fields:
     * **account**:	Account name of the prime broker account where position is opened. A special '<AGGREGATED>' account will be provided with the sum of all account positions.
     * **security**:	Name of the security with the opened 'swap' position.
     * **exposure**:	Total amount of the opened position.

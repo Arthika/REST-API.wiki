@@ -17,7 +17,7 @@ If a trading interface is configured in 'top of book' subscription mode, receive
 ### Top of Book (TOB) streaming request
 
 ```javascript
-$ curl -i --data '{"getPrice":{"user":"demo","token":"927814C103AAF349D435659059BCCEAD9A91C8E9","security":["EUR_USD","EUR_GBP"],"tinterface":"Baxter_CNX"}}' http://demo.arthikatrading.com:81/cgi-bin/IHFTRestStreamer/getPrice --header 'Content-Type: application/json'
+$ curl -i --data '{"getPrice":{"user":"demo","token":"927814C103AAF349D435659059BCCEAD9A91C8E9","security":["EUR_USD","EUR_GBP"],"tinterface":"TI1"}}' http://demo.arthikatrading.com:81/cgi-bin/IHFTRestStreamer/getPrice --header 'Content-Type: application/json'
 
 Date: Wed, 01 Jul 2015 00:00:00 GMT
 Server: Apache/2.4.7 (Ubuntu)
@@ -27,28 +27,28 @@ Content-Type: application/json;charset=iso-8859-1
 { "getPriceResponse": {
    "tick": [
       { "security": "EUR_USD",
-        "tinterface": "Baxter_CNX",
+        "tinterface": "TI1",
         "price": 1.105680,
         "pips": 5,
         "liquidity": 1000000,
         "side": "ask" },
 
       { "security": "EUR_USD",
-        "tinterface": "Baxter_CNX",
+        "tinterface": "TI1",
         "price": 1.105850,
         "pips": 5,
         "liquidity": 10000000,
         "side": "bid" },
 
       { "security": "EUR_GBP",
-        "tinterface": "Baxter_CNX",
+        "tinterface": "TI1",
         "price": 0.721250,
         "pips": 5,
         "liquidity": 10000000,
         "side": "ask" },
 
       { "security": "EUR_GBP",
-        "tinterface": "Baxter_CNX",
+        "tinterface": "TI1",
         "price": 0.721220,
         "pips": 5,
         "liquidity": 1000000,
@@ -60,7 +60,7 @@ Content-Type: application/json;charset=iso-8859-1
 { "getPriceResponse": {
    "heartbeat": {
       "security": [ "EUR_USD", "EUR_GBP" ],
-      "tinterface": [ "Baxter_CNX" ] },
+      "tinterface": [ "TI1" ] },
    "timestamp": "1445950415.901413" }
 }
 
@@ -69,7 +69,7 @@ Content-Type: application/json;charset=iso-8859-1
 
 ### Full Aggregated Book (FAB) streaming request:
 ```javascript
-$ curl -i --data '{"getPrice":{"user":"demo","token":"927814C103AAF349D435659059BCCEAD9A91C8E9","security":["EUR_USD"],"tinterface":"Baxter_CNX","granularity":"fab","levels":3}}' http://demo.arthikatrading.com:81/cgi-bin/IHFTRestStreamer/getPrice --header 'Content-Type: application/json'
+$ curl -i --data '{"getPrice":{"user":"demo","token":"927814C103AAF349D435659059BCCEAD9A91C8E9","security":["EUR_USD"],"tinterface":"TI1","granularity":"fab","levels":3}}' http://demo.arthikatrading.com:81/cgi-bin/IHFTRestStreamer/getPrice --header 'Content-Type: application/json'
 
 HTTP/1.1 200 OK
 Date: Wed, 01 Jul 2015 00:00:00 GMT
@@ -80,43 +80,42 @@ Content-Type: application/json;charset=iso-8859-1
 { "getPriceResponse":
    { "tick": [
       { "security": "EUR_USD",
-        "tinterface":
-        "Baxter_CNX",
+        "tinterface": "TI1",
         "price": 1.105760,
         "pips": 5,
         "liquidity": 1000000,
         "side": "ask" },
 
       { "security": "EUR_USD",
-        "tinterface": "Baxter_CNX",
+        "tinterface": "TI1",
         "price": 1.105770,
         "pips": 5,
         "liquidity": 1000000,
         "side": "ask" },
 
       { "security": "EUR_USD",
-        "tinterface": "Baxter_CNX",
+        "tinterface": "TI1",
         "price": 1.105780,
         "pips": 5,
         "liquidity": 5000000,
         "side": "ask" },
 
       { "security": "EUR_USD",
-        "tinterface": "Baxter_CNX",
+        "tinterface": "TI1",
         "price": 1.105850,
         "pips": 5,
         "liquidity": 10000000,
         "side": "bid" },
 
       { "security": "EUR_USD",
-        "tinterface" : "Baxter_CNX",
+        "tinterface" : "TI1",
         "price": 1.105800,
         "pips": 5,
         "liquidity": 10000000,
         "side": "bid" },
 
       { "security": "EUR_USD",
-        "tinterface": "Baxter_CNX",
+        "tinterface": "TI1",
         "price": 1.105690,
         "pips": 5,
         "liquidity": 1000000,
@@ -128,7 +127,7 @@ Content-Type: application/json;charset=iso-8859-1
 { "getPriceResponse": {
    "heartbeat": {
       "security": [ "EUR_USD" ],
-      "tinterface": [ "Baxter_CNX" ] },
+      "tinterface": [ "TI1" ] },
    "timestamp": "1445950618.953761" }
 }
 
@@ -148,28 +147,28 @@ Content-Type: application/json;charset=iso-8859-1
 { "getPriceResponse": {
    "tick": [
       { "security": "EUR_USD",
-        "tinterface": "Baxter_CNX",
+        "tinterface": "TI1",
         "price": 1.105680,
         "pips": 5,
         "liquidity": 1000000,
         "side": "ask" },
 
       { "security": "EUR_USD",
-        "tinterface": "Baxter_CNX",
+        "tinterface": "TI1",
         "price": 1.105850,
         "pips": 5,
         "liquidity": 10000000,
         "side": "bid" },
 
       { "security": "EUR_GBP",
-        "tinterface": "Baxter_CNX",
+        "tinterface": "TI1",
         "price": 0.721250,
         "pips": 5,
         "liquidity": 10000000,
         "side": "ask" },
 
       { "security": "EUR_GBP",
-        "tinterface": "Baxter_CNX",
+        "tinterface": "TI1",
         "price": 0.721220,
         "pips": 5,
         "liquidity": 1000000,
