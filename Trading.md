@@ -11,7 +11,7 @@
 *  Sending a 100,000 EUR-USD 'Buy' order of type market, using a given trading interface (TI):
 
 ```javascript
-$ curl -i --data '{"setOrder":{"user":"demo","token":"927814C103AAF349D435659059BCCEAD9A91C8E9","order":[{"security":"EUR_USD","tinterface":"TI1","quantity":100000,"side":"buy","type":"market"}]}}' http://demo.arthikatrading.com:81/fcgi-bin/IHFTRestAPI/setOrder --header 'Content-Type: application/json'
+$ curl -i --data '{"setOrder":{"user":"demo","token":"E79133C6902B63D2E5F5D9E9F1E658019F143675","order":[{"security":"EUR_USD","tinterface":"TI1","quantity":100000,"side":"buy","type":"market"}]}}' http://demo.arthikatrading.com:81/fcgi-bin/IHFTRestAPI/setOrder --header 'Content-Type: application/json'
 
 HTTP/1.1 200 OK
 Date: Thu, 02 Jul 2015 00:00:00 GMT
@@ -36,7 +36,7 @@ Content-Type: application/json;charset=iso-8859-1
 *  Sending a 100,000 EUR-USD 'Sell' order of type market, using a given trading interface (TI):
 
 ```javascript
-$ curl -i --data '{"setOrder":{"user":"demo","token":"927814C103AAF349D435659059BCCEAD9A91C8E9","order":[{"security":"EUR_USD","tinterface":"TI1","quantity":100000,"side":"sell","type":"market"}]}}' http://demo.arthikatrading.com:81/fcgi-bin/IHFTRestAPI/setOrder --header 'Content-Type: application/json'
+$ curl -i --data '{"setOrder":{"user":"demo","token":"E79133C6902B63D2E5F5D9E9F1E658019F143675","order":[{"security":"EUR_USD","tinterface":"TI1","quantity":100000,"side":"sell","type":"market"}]}}' http://demo.arthikatrading.com:81/fcgi-bin/IHFTRestAPI/setOrder --header 'Content-Type: application/json'
 
 HTTP/1.1 200 OK
 Date: Thu, 02 Jul 2015 00:00:00 GMT

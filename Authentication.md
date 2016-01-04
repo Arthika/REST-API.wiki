@@ -16,7 +16,7 @@ Authentication calculation sample for user 'demo' and password 'demo':
     * Returned challenge : 8508C8D20447C2F5008FB6276DEB30CA73B57AE0
     * Challenge response : SHA1 ( 8508C8D20447C2F5008FB6276DEB30CA73B57AE0 concatenated with 64656D6F )
                          = D211D1D54391DA4C00538DA273F38E400D597527
-    * Returned token     : 927814C103AAF349D435659059BCCEAD9A91C8E9
+    * Returned token     : E79133C6902B63D2E5F5D9E9F1E658019F143675
 
 Challenge response can be easily calculated with this online tool:  <http://cnp-wireless.com/Tools/sha1-luhn.php>
 
@@ -50,7 +50,7 @@ Transfer-Encoding: chunked
 Content-Type: application/json;charset=iso-8859-1
 
 { "getAuthorizationTokenResponse": {
-   "token": "927814C103AAF349D435659059BCCEAD9A91C8E9",
+   "token": "E79133C6902B63D2E5F5D9E9F1E658019F143675",
    "timestamp": "1445959820.963816" }
 }
 ```

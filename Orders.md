@@ -14,7 +14,7 @@
 
 ### Order status request, polling
 ```javascript
-$ curl -i --data '{"getOrder":{"user":"demo","token":"927814C103AAF349D435659059BCCEAD9A91C8E9"}}' http://demo.arthikatrading.com:81/fcgi-bin/IHFTRestAPI/getOrder --header 'Content-Type: application/json'
+$ curl -i --data '{"getOrder":{"user":"demo","token":"E79133C6902B63D2E5F5D9E9F1E658019F143675"}}' http://demo.arthikatrading.com:81/fcgi-bin/IHFTRestAPI/getOrder --header 'Content-Type: application/json'
 
 HTTP/1.1 200 OK
 Date: Thu, 02 Jul 2015 00:00:00 GMT
@@ -49,7 +49,7 @@ Content-Type: application/json;charset=iso-8859-1
 
 ### Order status request, streaming (only changes)
 ```javascript
-$ curl -i --data '{"getOrder":{"user":"demo","token":"927814C103AAF349D435659059BCCEAD9A91C8E9"}}' http://demo.arthikatrading.com:81/cgi-bin/IHFTRestStreamer/getOrder --header 'Content-Type: application/json'
+$ curl -i --data '{"getOrder":{"user":"demo","token":"E79133C6902B63D2E5F5D9E9F1E658019F143675"}}' http://demo.arthikatrading.com:81/cgi-bin/IHFTRestStreamer/getOrder --header 'Content-Type: application/json'
 
 HTTP/1.1 200 OK
 Date: Thu, 02 Jul 2015 00:00:00 GMT

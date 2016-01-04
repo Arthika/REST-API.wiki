@@ -8,7 +8,7 @@
 ### Account list request:
 
 ```javascript
-$ curl -i --data '{"getAccount":{"user":"demo","token":"927814C103AAF349D435659059BCCEAD9A91C8E9"}}' http://demo.arthikatrading.com:81/fcgi-bin/IHFTRestAPI/getAccount --header 'Content-Type: application/json'
+$ curl -i --data '{"getAccount":{"user":"demo","token":"E79133C6902B63D2E5F5D9E9F1E658019F143675"}}' http://demo.arthikatrading.com:81/fcgi-bin/IHFTRestAPI/getAccount --header 'Content-Type: application/json'
 
 Date: Wed, 01 Jul 2015 00:00:00 GMT
 Server: Apache/2.4.7 (Ubuntu)
@@ -35,7 +35,7 @@ Content-Type: application/json;charset=iso-8859-1
 ### Trading interface (TI) list request:
 
 ```javascript
-$ curl -i --data '{"getInterface":{"user":"demo","token":"927814C103AAF349D435659059BCCEAD9A91C8E9"}}' http://demo.arthikatrading.com:81/fcgi-bin/IHFTRestAPI/getInterface --header 'Content-Type: application/json'
+$ curl -i --data '{"getInterface":{"user":"demo","token":"E79133C6902B63D2E5F5D9E9F1E658019F143675"}}' http://demo.arthikatrading.com:81/fcgi-bin/IHFTRestAPI/getInterface --header 'Content-Type: application/json'
 
 HTTP/1.1 200 OK
 Date: Wed, 01 Jul 2015 00:00:00 GMT

@@ -17,7 +17,7 @@ If a trading interface is configured in 'top of book' subscription mode, receive
 ### Top of Book (TOB) streaming request
 
 ```javascript
-$ curl -i --data '{"getPrice":{"user":"demo","token":"927814C103AAF349D435659059BCCEAD9A91C8E9","security":["EUR_USD","EUR_GBP"],"tinterface":"TI1"}}' http://demo.arthikatrading.com:81/cgi-bin/IHFTRestStreamer/getPrice --header 'Content-Type: application/json'
+$ curl -i --data '{"getPrice":{"user":"demo","token":"E79133C6902B63D2E5F5D9E9F1E658019F143675","security":["EUR_USD","EUR_GBP"],"tinterface":"TI1"}}' http://demo.arthikatrading.com:81/cgi-bin/IHFTRestStreamer/getPrice --header 'Content-Type: application/json'
 
 Date: Wed, 01 Jul 2015 00:00:00 GMT
 Server: Apache/2.4.7 (Ubuntu)
@@ -69,7 +69,7 @@ Content-Type: application/json;charset=iso-8859-1
 
 ### Full Aggregated Book (FAB) streaming request:
 ```javascript
-$ curl -i --data '{"getPrice":{"user":"demo","token":"927814C103AAF349D435659059BCCEAD9A91C8E9","security":["EUR_USD"],"tinterface":"TI1","granularity":"fab","levels":3}}' http://demo.arthikatrading.com:81/cgi-bin/IHFTRestStreamer/getPrice --header 'Content-Type: application/json'
+$ curl -i --data '{"getPrice":{"user":"demo","token":"E79133C6902B63D2E5F5D9E9F1E658019F143675","security":["EUR_USD"],"tinterface":"TI1","granularity":"fab","levels":3}}' http://demo.arthikatrading.com:81/cgi-bin/IHFTRestStreamer/getPrice --header 'Content-Type: application/json'
 
 HTTP/1.1 200 OK
 Date: Wed, 01 Jul 2015 00:00:00 GMT
@@ -137,7 +137,7 @@ Content-Type: application/json;charset=iso-8859-1
 ### Top of Book (TOB) polling request
 
 ```javascript
-$ curl -i --data '{"getPrice":{"user":"demo","token":"927814C103AAF349D435659059BCCEAD9A91C8E9","security":["EUR_USD","EUR_GBP"]}}' http://demo.arthikatrading.com:81/fcgi-bin/IHFTRestAPI/getPrice --header 'Content-Type: application/json'
+$ curl -i --data '{"getPrice":{"user":"demo","token":"E79133C6902B63D2E5F5D9E9F1E658019F143675","security":["EUR_USD","EUR_GBP"]}}' http://demo.arthikatrading.com:81/fcgi-bin/IHFTRestAPI/getPrice --header 'Content-Type: application/json'
 
 Date: Wed, 01 Jul 2015 00:00:00 GMT
 Server: Apache/2.4.7 (Ubuntu)
@@ -220,7 +220,7 @@ It includes a list with all securities associated to the streaming with followin
 ### Historical price request:
 
 ```javascript
-$ curl -i --data '{"getHistoricalPrice":{"user":"demo","token":"927814C103AAF349D435659059BCCEAD9A91C8E9","security":["EUR_USD","EUR_GBP"],"tinterface":"TI1","granularity":"s1","side":"ask","number":5}}' http://demo.arthikatrading.com:81/fcgi-bin/IHFTRestAPI/getHistoricalPrice --header 'Content-Type: application/json'
+$ curl -i --data '{"getHistoricalPrice":{"user":"demo","token":"E79133C6902B63D2E5F5D9E9F1E658019F143675","security":["EUR_USD","EUR_GBP"],"tinterface":"TI1","granularity":"s1","side":"ask","number":5}}' http://demo.arthikatrading.com:81/fcgi-bin/IHFTRestAPI/getHistoricalPrice --header 'Content-Type: application/json'
 
 HTTP/1.1 200 OK
 Date: Wed, 01 Jul 2015 00:00:00 GMT

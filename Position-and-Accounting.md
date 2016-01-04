@@ -13,7 +13,7 @@
 ## Examples
 
 ```javascript
-$ curl -i --data '{"getPosition":{"user":"demo","token":"927814C103AAF349D435659059BCCEAD9A91C8E9"}}' http://demo.arthikatrading.com:81/cgi-bin/IHFTRestStreamer/getPosition --header 'Content-Type: application/json'
+$ curl -i --data '{"getPosition":{"user":"demo","token":"E79133C6902B63D2E5F5D9E9F1E658019F143675"}}' http://demo.arthikatrading.com:81/cgi-bin/IHFTRestStreamer/getPosition --header 'Content-Type: application/json'
 
 HTTP/1.1 200 OK
 Date: Thu, 02 Jul 2015 15:16:05 GMT
