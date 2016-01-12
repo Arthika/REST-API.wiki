@@ -1,7 +1,6 @@
-Welcome to Arthika's API-REST Reference wiki
+Welcome to Arthika's REST-API Reference wiki
 
 ### Table of Contents:
-[0. Home](https://github.com/Arthika/API-REST/wiki/Authentication) (This file)          
 [1. Authentication](https://github.com/Arthika/API-REST/wiki/Authentication)    
 [2. Accounts and trading interfaces](https://github.com/Arthika/API-REST/wiki/Accounts-and-TIs)    
 [3. Pricing](https://github.com/Arthika/API-REST/wiki/Pricing)    
@@ -9,7 +8,7 @@ Welcome to Arthika's API-REST Reference wiki
 [5. Trading](https://github.com/Arthika/API-REST/wiki/Trading)    
 [6. Position and accounting](https://github.com/Arthika/API-REST/wiki/Position-and-Accounting)    
 
-### General API considerations
+### General REST API considerations
 
 * This API conforms a group of web-services that can be called according to a REST architecture by using JSON objects (for requests and replies).
 * Services can be requested in streaming mode and non-streaming (polling) mode.
