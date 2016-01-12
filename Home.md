@@ -1,7 +1,7 @@
-Welcome to Arthika's API-REST Reference wiki!
+Welcome to Arthika's API-REST Reference wiki
 
 ### Table of Contents:
-    
+[0. Home](https://github.com/Arthika/API-REST/wiki/Authentication) (This file)          
 [1. Authentication](https://github.com/Arthika/API-REST/wiki/Authentication)    
 [2. Accounts and trading interfaces](https://github.com/Arthika/API-REST/wiki/Accounts-and-TIs)    
 [3. Pricing](https://github.com/Arthika/API-REST/wiki/Pricing)    
