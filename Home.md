@@ -1,7 +1,7 @@
 Welcome to Arthika's REST-API Reference wiki
 
 ### Table of Contents:
-[1. Authentication](https://github.com/Arthika/API-REST/wiki/1--Authentication)    
+[1. Authentication](https://github.com/Arthika/API-REST/wiki/1.-Authentication)    
 [2. Accounts and trading interfaces](https://github.com/Arthika/API-REST/wiki/Accounts-and-TIs)    
 [3. Pricing](https://github.com/Arthika/API-REST/wiki/Pricing)    
 [4. Order status](https://github.com/Arthika/API-REST/wiki/Orders)    
