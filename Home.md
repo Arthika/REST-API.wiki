@@ -8,4 +8,4 @@ Welcome to Arthika's REST-API Reference wiki
 [5. Trading](https://github.com/Arthika/API-REST/wiki/5.-Trading)    
 [6. Position and accounting](https://github.com/Arthika/API-REST/wiki/6.-Position-and-Accounting)      
 
-[Addendum 1: REST API Generic considerations](https://github.com/Arthika/API-REST/wiki/6.-Position-and-Accounting) 
+[Addendum 1: REST API Generic considerations]( ) 
