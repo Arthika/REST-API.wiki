@@ -1,4 +1,3 @@
-### Generic REST API considerations
 
 * This API conforms a group of web-services that can be called according to a REST architecture by using JSON objects (for requests and replies).
 * Services can be requested in streaming mode and non-streaming (polling) mode.
